@@ -577,6 +577,14 @@ body[data-page="10c-glossary.html"] .chapter-toc a:hover { border-color: var(--a
   gap: 8px 12px;
   font: 500 0.875rem/1.4 var(--sans);
 }
+.figure-controls .figure-range {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+  white-space: nowrap;
+}
+.figure-controls .figure-range input { min-width: 0; }
 .book-figure button, .book-figure select {
   min-height: 44px;
   max-width: 100%;

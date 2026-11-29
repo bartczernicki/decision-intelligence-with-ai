@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="253" viewBox="0 0 400 253" role="img" aria-labelledby="title">
-  <title id="title">Illustrative evidence value falls below a 30-point cost after four pieces</title>
+  <title id="title">At 30 points per research step, take four steps and skip step 5</title>
   <style>
     svg {
       color-scheme: light dark;
@@ -31,20 +31,33 @@
   <path d="M49 24v135h325" fill="none" stroke="var(--ink)"/>
   <path d="M49 37.5L89.63 67.88 130.25 90.66 170.88 107.74 211.5 120.56 252.13 130.17 292.75 137.38 333.38 142.78 374 146.84" fill="none" stroke="var(--accent)" stroke-width="3"/>
   <path d="M49 118.5h325" stroke="var(--figure-series-b)" stroke-width="2" stroke-dasharray="6 4"/>
+  <g fill="var(--accent)" stroke="var(--accent)" stroke-width="2">
+    <circle cx="49" cy="37.5" r="3.5"/>
+    <circle cx="89.63" cy="67.88" r="3.5"/>
+    <circle cx="130.25" cy="90.66" r="3.5"/>
+    <circle cx="170.88" cy="107.74" r="3.5"/>
+  </g>
+  <g fill="var(--panel)" stroke="var(--accent)" stroke-width="2">
+    <circle cx="252.13" cy="130.17" r="3.5"/>
+    <circle cx="292.75" cy="137.38" r="3.5"/>
+    <circle cx="333.38" cy="142.78" r="3.5"/>
+    <circle cx="374" cy="146.84" r="3.5"/>
+  </g>
   <path d="M211.5 114.56l6 6-6 6-6-6z" fill="var(--figure-series-b)" stroke="var(--panel)" stroke-width="1.5"/>
   <g font-size="13" text-anchor="end">
     <text x="43" y="28">100</text><text x="43" y="62">75</text><text x="43" y="95">50</text>
     <text x="43" y="129">25</text><text x="43" y="163">0</text>
   </g>
   <g font-size="14" text-anchor="middle">
-    <text x="49" y="176">0</text><text x="130.25" y="176">2</text><text x="211.5" y="176">4</text>
-    <text x="292.75" y="176">6</text><text x="374" y="176">8</text>
-    <text x="211.5" y="196">Pieces already gathered</text>
+    <text x="49" y="176">1</text><text x="89.63" y="176">2</text><text x="130.25" y="176">3</text>
+    <text x="170.88" y="176">4</text><text x="211.5" y="176">5</text><text x="252.13" y="176">6</text>
+    <text x="292.75" y="176">7</text><text x="333.38" y="176">8</text><text x="374" y="176">9</text>
+    <text x="211.5" y="196">Research step</text>
   </g>
   <path d="M39 217h17" stroke="var(--accent)" stroke-width="3"/>
-  <text x="62" y="221" font-size="14">Value of next piece</text>
+  <text x="62" y="221" font-size="14">Value of each step</text>
   <path d="M214 217h17" stroke="var(--figure-series-b)" stroke-width="2" stroke-dasharray="6 4"/>
   <text x="237" y="221" font-size="14">30-point cost</text>
   <path d="M47.5 232l5.5 5.5-5.5 5.5-5.5-5.5z" fill="var(--figure-series-b)"/>
-  <text x="62" y="243" font-size="14" font-weight="700">Stop after 4 pieces</text>
+  <text x="62" y="243" font-size="14" font-weight="700">Skip step 5</text>
 </svg>
