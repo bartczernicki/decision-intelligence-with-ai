@@ -1,0 +1,21 @@
+@if (AsHeading)
+{
+    <h3 class="contents-group-heading" id="@Id">
+        @if (Logo is not null) { <img src="@($"/Images/{Logo}")" alt="" aria-hidden="true" /> }
+        <span>@Name</span>
+    </h3>
+}
+else
+{
+    <div class="chapter-group">
+        @if (Logo is not null) { <img src="@($"/Images/{Logo}")" alt="" aria-hidden="true" /> }
+        <span>@Name</span>
+    </div>
+}
+
+@code {
+    [Parameter] public string Name { get; set; } = "";
+    [Parameter] public string? Logo { get; set; }
+    [Parameter] public string? Id { get; set; }
+    [Parameter] public bool AsHeading { get; set; }
+}

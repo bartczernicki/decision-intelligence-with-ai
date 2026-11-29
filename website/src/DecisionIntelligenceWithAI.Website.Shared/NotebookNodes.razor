@@ -1,0 +1,44 @@
+@foreach (var node in Nodes)
+{
+    if (!node.IsSection)
+    {
+        @((MarkupString)node.Html)
+    }
+    else
+    {
+        <section class="notebook-section" data-level="@node.Level" @key="node.BodyId">
+            <div class="cell border-box-sizing text_cell rendered" id="@node.CellId" data-source-cell="@node.SourceCell">
+                <div class="prompt input_prompt"></div>
+                <div class="inner_cell">
+                    <div class="text_cell_render rendered_html">
+                        @((MarkupString)node.DividerHtml)
+                        <SectionHeading Node="node" State="State" />
+                    </div>
+                </div>
+            </div>
+            @if (node.HiddenCellCount > 0)
+            {
+                <button type="button" class="section-hidden-count" data-pagefind-ignore="all"
+                        aria-controls="@node.BodyId" aria-expanded="@(State.IsExpanded(node) ? "true" : "false")"
+                        aria-label="@($"Expand {node.HeadingText}: {CountLabel(node)}")"
+                        hidden="@State.IsExpanded(node)" @onclick="() => State.SetExpanded(node, true)"
+                        @onkeydown="args => OnCountKeyDown(node, args)">@CountLabel(node)</button>
+            }
+            <div class="section-body" id="@node.BodyId" hidden="@(node.HiddenCellCount > 0 && !State.IsExpanded(node))">
+                <NotebookNodes Nodes="node.Children" State="State" />
+            </div>
+        </section>
+    }
+}
+
+@code {
+    [Parameter, EditorRequired] public List<BookNode> Nodes { get; set; } = [];
+    [Parameter, EditorRequired] public ReaderState State { get; set; } = new();
+    private static string CountLabel(BookNode node) => $"{node.HiddenCellCount} {(node.HiddenCellCount == 1 ? "cell" : "cells")} hidden";
+    private Task OnCountKeyDown(BookNode node, KeyboardEventArgs args) => args.Key switch
+    {
+        "ArrowLeft" => State.SetExpanded(node, false),
+        "ArrowRight" => State.SetExpanded(node, true),
+        _ => Task.CompletedTask
+    };
+}

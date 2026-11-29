@@ -1,0 +1,324 @@
+{
+  "source": "Actual Waterfox print-to-PDF captures of local .NET site with parent1b section folded and expanded; provenance supplied by root native UI run.",
+  "inspection": "Offline macOS PDFKit text extraction and100DPI PNG rendering; all18 unique page images visually inspected. Original PDFs not altered.",
+  "engine": "macOS PDFKit/CoreGraphics, offline",
+  "documents": [
+    {
+      "file": "print-folded-1b.pdf",
+      "pdfSha256": "b52712945b37487f9c4311266b9bac56ec4029865d2a874f80f282fd169c3ff6",
+      "pageCount": 18,
+      "textLength": 35850,
+      "normalizedTextSha256": "d24b1f8d766d26040e071a81d0f289ad911d23e8e809ad08574f77933e612460",
+      "markers": [
+        {
+          "name": "Taxonomy heading",
+          "pages": [
+            12
+          ],
+          "present": true
+        },
+        {
+          "name": "Taxonomy Time Horizon row",
+          "pages": [
+            13
+          ],
+          "present": true
+        },
+        {
+          "name": "Taxonomy Adverse Selection row",
+          "pages": [
+            13
+          ],
+          "present": true
+        },
+        {
+          "name": "AI framing fourth technique",
+          "pages": [
+            17
+          ],
+          "present": true
+        },
+        {
+          "name": "AI team section",
+          "pages": [
+            17
+          ],
+          "present": true
+        },
+        {
+          "name": "Final AI framing paragraph",
+          "pages": [
+            18
+          ],
+          "present": true
+        }
+      ],
+      "uiControlsAbsent": true
+    },
+    {
+      "file": "print-expanded-1b.pdf",
+      "pdfSha256": "3033aebb91608b1caab65bf862fd53580b2de7873c332de29af5e98ddf10d566",
+      "pageCount": 18,
+      "textLength": 35850,
+      "normalizedTextSha256": "d24b1f8d766d26040e071a81d0f289ad911d23e8e809ad08574f77933e612460",
+      "markers": [
+        {
+          "name": "Taxonomy heading",
+          "pages": [
+            12
+          ],
+          "present": true
+        },
+        {
+          "name": "Taxonomy Time Horizon row",
+          "pages": [
+            13
+          ],
+          "present": true
+        },
+        {
+          "name": "Taxonomy Adverse Selection row",
+          "pages": [
+            13
+          ],
+          "present": true
+        },
+        {
+          "name": "AI framing fourth technique",
+          "pages": [
+            17
+          ],
+          "present": true
+        },
+        {
+          "name": "AI team section",
+          "pages": [
+            17
+          ],
+          "present": true
+        },
+        {
+          "name": "Final AI framing paragraph",
+          "pages": [
+            18
+          ],
+          "present": true
+        }
+      ],
+      "uiControlsAbsent": true
+    }
+  ],
+  "pageCountsEqual": true,
+  "normalizedTextEqual": true,
+  "allRenderedPagesIdentical": true,
+  "renderPairs": [
+    {
+      "page": 1,
+      "folded": "print-render/folded-01.png",
+      "expanded": "print-render/expanded-01.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "f2010822722b612ae6e6460827f7658be83873129ef8005bed7d423513f34449"
+    },
+    {
+      "page": 2,
+      "folded": "print-render/folded-02.png",
+      "expanded": "print-render/expanded-02.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "fc4e7b65a4a3f31ceacb37f48e24a4b32056f22c687b1aceaa5ec6af429e7a71"
+    },
+    {
+      "page": 3,
+      "folded": "print-render/folded-03.png",
+      "expanded": "print-render/expanded-03.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "626d07f38c19018e9617e23dbd1340fcb177fc15b0a4b4dbafad4e27fdd124cd"
+    },
+    {
+      "page": 4,
+      "folded": "print-render/folded-04.png",
+      "expanded": "print-render/expanded-04.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "37f305cc905b41c38a3b94e2251bc12d2e8e7213d800af3591b9500b4f5d5e6c"
+    },
+    {
+      "page": 5,
+      "folded": "print-render/folded-05.png",
+      "expanded": "print-render/expanded-05.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "9c96561062fd6e636ea67989618f9f04ea906a54b928f64ac7fed7559c2b2a3a"
+    },
+    {
+      "page": 6,
+      "folded": "print-render/folded-06.png",
+      "expanded": "print-render/expanded-06.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "3f99cf9f9b183f8447bdd66c7d086f0671c38151638a139702c76ecb6c86803e"
+    },
+    {
+      "page": 7,
+      "folded": "print-render/folded-07.png",
+      "expanded": "print-render/expanded-07.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "ff3fa6b212236128b292b784776bf6328e1c27e16b4a01071f6bd46d424e0ed3"
+    },
+    {
+      "page": 8,
+      "folded": "print-render/folded-08.png",
+      "expanded": "print-render/expanded-08.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "aa7a166895da56a2dc79ab0b03c904292c7f972d2e9e45fdc6f26f7ff1ac6603"
+    },
+    {
+      "page": 9,
+      "folded": "print-render/folded-09.png",
+      "expanded": "print-render/expanded-09.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "fda30d4fda371e764c3cbabfdf9977ed9edae0d0ecf904cd5e3ede2445247cad"
+    },
+    {
+      "page": 10,
+      "folded": "print-render/folded-10.png",
+      "expanded": "print-render/expanded-10.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "1d17568e0e3064a6a1ee15e612ae426d508e24a30763a37b96a746cc0144882f"
+    },
+    {
+      "page": 11,
+      "folded": "print-render/folded-11.png",
+      "expanded": "print-render/expanded-11.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "d4b9d4d3f46ccda30ed7423ec6fdebb67eb98d4240b3e70c599fc325776efa1f"
+    },
+    {
+      "page": 12,
+      "folded": "print-render/folded-12.png",
+      "expanded": "print-render/expanded-12.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "3e5118472fa4928df86b425d48f3044072d19309e26c29934fb360b99f8b0b30"
+    },
+    {
+      "page": 13,
+      "folded": "print-render/folded-13.png",
+      "expanded": "print-render/expanded-13.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "dee7813bd8b2f26be9822879798dcdc2aaf7a620d4e89490a019330ae59ee16c"
+    },
+    {
+      "page": 14,
+      "folded": "print-render/folded-14.png",
+      "expanded": "print-render/expanded-14.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "34361b9fe44ffb7ee63ef142541e34765f401ef668eaf6b1f0471ed5b4239621"
+    },
+    {
+      "page": 15,
+      "folded": "print-render/folded-15.png",
+      "expanded": "print-render/expanded-15.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "609e2f7bdf6c91f17beb837e7ef679cee0fac416c5eff8ee10a4ddb2a941e8c8"
+    },
+    {
+      "page": 16,
+      "folded": "print-render/folded-16.png",
+      "expanded": "print-render/expanded-16.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "723e33fbbaa6005dcc191118e712b646168a1fc2beebf6661b93c1307bd96f94"
+    },
+    {
+      "page": 17,
+      "folded": "print-render/folded-17.png",
+      "expanded": "print-render/expanded-17.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "84203ea9efd9f6746b71faf17ff5b12416266acedf5735afd162f8774b222c0a"
+    },
+    {
+      "page": 18,
+      "folded": "print-render/folded-18.png",
+      "expanded": "print-render/expanded-18.png",
+      "pixelWidth": 850,
+      "pixelHeight": 1100,
+      "byteIdentical": true,
+      "pngSha256": "783359ae0804e78537272029f1704fd8f228352500f88de2f9d372d788bede3c"
+    }
+  ],
+  "contentFindings": [
+    "Folded and expanded printouts both contain the complete actuarial Taxonomy heading/introduction/page12 and9-rowtable/page13.",
+    "Both printouts contain final AI framing techniques and the final Framing Teams with AI Members section through page18.",
+    "Sidebar, navigation, folding buttons/counts and Copy link controls are absent from extracted print text and inspected content. Browser-generated title/URL/date/page headers/footers remain."
+  ],
+  "layoutObservations": [
+    {
+      "issue": "Illustrations split across page boundaries",
+      "pageBoundaries": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          15,
+          16
+        ]
+      ],
+      "detail": "Most visibly, How Decision Framing Expands Your Options is divided across pages2–3; the upside-down plaque across4–5; the Kahneman success/failure figure leaves a footer strip on8; and cognitive-bias illustration spans15–16. Present identically in folded and expanded captures."
+    },
+    {
+      "issue": "Large whitespace before kept-together table",
+      "pages": [
+        12,
+        13
+      ],
+      "detail": "Taxonomy introduction ends near upper half of12 and the table starts intact on13; table text is readable without column overlap."
+    }
+  ],
+  "limits": [
+    "No original live-site print PDF was supplied, so these pagination artifacts cannot be classified as migration regressions.",
+    "This proves the captured folded/expanded chapter1b print behavior, not printing of every chapter.",
+    "Print content preservation is verified; the observed illustration fragmentation prevents a claim of flawless print layout."
+  ]
+}

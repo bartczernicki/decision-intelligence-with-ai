@@ -1,0 +1,32 @@
+{
+  "phase": "initial-review-before-corrected-recaptures",
+  "browser": "Waterfox native UI, Responsive Design Mode",
+  "imagesInspected": 48,
+  "pairsInspected": 24,
+  "comparablePairs": 22,
+  "comparisonMethod": "Human inspection of all pairs in labeled side-by-side contact sheets derived from original PNGs, plus full-resolution desktop code images.",
+  "observedLayoutRegressions": [],
+  "findings": [
+    {
+      "id": "desktop-home-capture-mismatch",
+      "kind": "invalid-capture",
+      "files": ["1440x900-home-light-replacement.png", "1440x900-home-dark-replacement.png"],
+      "observation": "Both replacement images show chapter 1B content rather than the home page.",
+      "status": "requires-recapture"
+    },
+    {
+      "id": "csharp-token-colors",
+      "kind": "visual-regression",
+      "severity": "minor",
+      "views": ["1440x900 code-output light", "1440x900 code-output dark", "768x1024 code-output light", "768x1024 code-output dark"],
+      "observation": "Raw-string prose and method/member syntax colors differ from the original; code block geometry matches.",
+      "sourceCorrection": "Ported former ordered CSharpLexer rules to .NET; all 59 saved code cells match baseline token text and CSS token runs.",
+      "status": "source-corrected-awaiting-browser-recapture"
+    }
+  ],
+  "limitations": [
+    "The mobile code-output images contain prose only; code and saved outputs are below the viewport.",
+    "Four representative views are covered, not every chapter or full-page content.",
+    "Screenshot inspection does not establish interaction, overlay, print or runtime correctness."
+  ]
+}

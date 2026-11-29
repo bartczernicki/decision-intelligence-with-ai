@@ -1,0 +1,1360 @@
+{
+  "method": "Decoded RGB pixels at identical viewport dimensions; thresholds use maximum channel difference (0–255). No image altered. Vertical alignment is a sampled ±80-device-pixel diagnostic, not a corrected image or pass criterion.",
+  "caveat": "Metrics cannot prove intended route/scroll/state provenance. Byte-identical PNGs require capture provenance and human review; equality alone is not a blanket parity pass. Every metric is tied to the recorded PNG SHA-256 values.",
+  "pairCount": 24,
+  "byteIdenticalPairCount": 18,
+  "pairs": [
+    {
+      "page": "home",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "baseline": "1440x900-home-light-baseline.png",
+      "replacement": "1440x900-home-light-replacement.png",
+      "byteIdentical": false,
+      "baselineSha256": "9cd40530049390b4d466879f9c17e8bd94e7b2e0c150234b61f05737558dc2fc",
+      "replacementSha256": "7a54b9a0b5600a2a11111ddac6003760f234084fc1656425eb70888c0dcdd954",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 16.383868,
+        "rgbRootMeanSquareError": 51.036019,
+        "exactPixelPercent": 78.926601,
+        "changedOver8Percent": 18.488445,
+        "changedOver32Percent": 10.456539,
+        "changedOver8BoundingBoxCss": [
+          0,
+          0,
+          1286,
+          900
+        ],
+        "changedRowRangesCss": [
+          [
+            0,
+            97
+          ],
+          [
+            104.5,
+            163
+          ],
+          [
+            169.5,
+            229.5
+          ],
+          [
+            243,
+            329
+          ],
+          [
+            342.5,
+            359.5
+          ],
+          [
+            388.5,
+            458
+          ],
+          [
+            468.5,
+            751
+          ],
+          [
+            765,
+            784.5
+          ],
+          [
+            796.5,
+            797.5
+          ],
+          [
+            820,
+            872.5
+          ],
+          [
+            886.5,
+            900
+          ]
+        ]
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 20.131732,
+        "rgbRootMeanSquareError": 56.963931,
+        "exactPixelPercent": 75.743013,
+        "changedOver8Percent": 20.983096,
+        "changedOver32Percent": 12.999129,
+        "changedOver8BoundingBoxCss": [
+          445.5,
+          4,
+          1286,
+          900
+        ],
+        "changedRowRangesCss": [
+          [
+            4,
+            97
+          ],
+          [
+            104.5,
+            163
+          ],
+          [
+            169,
+            229.5
+          ],
+          [
+            243,
+            270
+          ],
+          [
+            276.5,
+            329
+          ],
+          [
+            342,
+            359.5
+          ],
+          [
+            388.5,
+            457
+          ],
+          [
+            468.5,
+            751
+          ],
+          [
+            765,
+            784.5
+          ],
+          [
+            796.5,
+            797.5
+          ],
+          [
+            820,
+            872.5
+          ],
+          [
+            886.5,
+            900
+          ]
+        ]
+      },
+      "fixedSidebar": {
+        "rgbMeanAbsoluteError": 1.635949,
+        "rgbRootMeanSquareError": 9.38267,
+        "exactPixelPercent": 91.238965,
+        "changedOver8Percent": 8.761035,
+        "changedOver32Percent": 0.479452,
+        "changedOver8BoundingBoxCss": [
+          0,
+          0,
+          292,
+          458
+        ],
+        "changedRowRangesCss": [
+          [
+            0,
+            2
+          ],
+          [
+            256,
+            300
+          ],
+          [
+            414,
+            458
+          ]
+        ]
+      },
+      "verticalAlignment": {
+        "offsetDevicePixels": -46,
+        "sampledRgbMae": 19.338352,
+        "unalignedSampledRgbMae": 20.018684,
+        "searchDevicePixelLimit": 80
+      }
+    },
+    {
+      "page": "home",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "baseline": "1440x900-home-dark-baseline.png",
+      "replacement": "1440x900-home-dark-replacement.png",
+      "byteIdentical": false,
+      "baselineSha256": "a83f5637546ad6fca5d5532b00d377db36d1c42c8d2c09b3d6997bab67ff6e1d",
+      "replacementSha256": "c0e366d940c97d46831edcb94213245a369d562275460d2e110b007956fcbe56",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 46.776045,
+        "rgbRootMeanSquareError": 91.72636,
+        "exactPixelPercent": 67.359279,
+        "changedOver8Percent": 30.422936,
+        "changedOver32Percent": 28.255459,
+        "changedOver8BoundingBoxCss": [
+          0,
+          0,
+          1286,
+          895.5
+        ],
+        "changedRowRangesCss": [
+          [
+            0,
+            22.5
+          ],
+          [
+            56.5,
+            456.5
+          ],
+          [
+            468.5,
+            762.5
+          ],
+          [
+            776.5,
+            797.5
+          ],
+          [
+            809.5,
+            829
+          ],
+          [
+            836,
+            862.5
+          ],
+          [
+            876,
+            895.5
+          ]
+        ]
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 58.931583,
+        "rgbRootMeanSquareError": 103.097589,
+        "exactPixelPercent": 61.134963,
+        "changedOver8Percent": 38.311693,
+        "changedOver32Percent": 35.591977,
+        "changedOver8BoundingBoxCss": [
+          445.5,
+          4,
+          1286,
+          895.5
+        ],
+        "changedRowRangesCss": [
+          [
+            4,
+            22.5
+          ],
+          [
+            56.5,
+            456.5
+          ],
+          [
+            468.5,
+            762.5
+          ],
+          [
+            776.5,
+            797.5
+          ],
+          [
+            809.5,
+            829
+          ],
+          [
+            836,
+            862.5
+          ],
+          [
+            876,
+            895.5
+          ]
+        ]
+      },
+      "fixedSidebar": {
+        "rgbMeanAbsoluteError": 0.914826,
+        "rgbRootMeanSquareError": 7.703374,
+        "exactPixelPercent": 90.567732,
+        "changedOver8Percent": 0.65097,
+        "changedOver32Percent": 0.554699,
+        "changedOver8BoundingBoxCss": [
+          0,
+          0,
+          292,
+          458
+        ],
+        "changedRowRangesCss": [
+          [
+            0,
+            2
+          ],
+          [
+            126.5,
+            145.5
+          ],
+          [
+            256,
+            300
+          ],
+          [
+            414,
+            458
+          ]
+        ]
+      },
+      "verticalAlignment": {
+        "offsetDevicePixels": -76,
+        "sampledRgbMae": 56.174142,
+        "unalignedSampledRgbMae": 58.079275,
+        "searchDevicePixelLimit": 80
+      }
+    },
+    {
+      "page": "narrative",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "baseline": "1440x900-narrative-light-baseline.png",
+      "replacement": "1440x900-narrative-light-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "bbb1fac1acfb28cdf3702743edb456851533126040fd1e671896ed857c8913f9",
+      "replacementSha256": "bbb1fac1acfb28cdf3702743edb456851533126040fd1e671896ed857c8913f9",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "fixedSidebar": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "narrative",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "baseline": "1440x900-narrative-dark-baseline.png",
+      "replacement": "1440x900-narrative-dark-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "cc728e96bcac40034c05deea3cff71534b64f832bfd2914b2bacf9790050c40c",
+      "replacementSha256": "cc728e96bcac40034c05deea3cff71534b64f832bfd2914b2bacf9790050c40c",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "fixedSidebar": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "code-output",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "baseline": "1440x900-code-output-light-baseline.png",
+      "replacement": "1440x900-code-output-light-replacement.png",
+      "byteIdentical": false,
+      "baselineSha256": "9bf3498641949f3f0daa62932b7842e61b72dd4578e15d66bef840c1e3de5bd2",
+      "replacementSha256": "22062579f9b701ce14a073da799a25581422ebda2a5ffc4fec028897874e55f0",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0.421693,
+        "rgbRootMeanSquareError": 5.281299,
+        "exactPixelPercent": 99.151157,
+        "changedOver8Percent": 0.812211,
+        "changedOver32Percent": 0.729321,
+        "changedOver8BoundingBoxCss": [
+          464.5,
+          520,
+          1286,
+          821
+        ],
+        "changedRowRangesCss": [
+          [
+            520,
+            525
+          ],
+          [
+            538,
+            552
+          ],
+          [
+            560.5,
+            574.5
+          ],
+          [
+            605.5,
+            619.5
+          ],
+          [
+            628,
+            639.5
+          ],
+          [
+            661,
+            661.5
+          ],
+          [
+            718,
+            731.5
+          ],
+          [
+            740.5,
+            751.5
+          ],
+          [
+            806.5,
+            821
+          ]
+        ]
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0.534106,
+        "rgbRootMeanSquareError": 5.943691,
+        "exactPixelPercent": 98.924877,
+        "changedOver8Percent": 1.028726,
+        "changedOver32Percent": 0.92374,
+        "changedOver8BoundingBoxCss": [
+          464.5,
+          520,
+          1286,
+          821
+        ],
+        "changedRowRangesCss": [
+          [
+            520,
+            525
+          ],
+          [
+            538,
+            552
+          ],
+          [
+            560.5,
+            574.5
+          ],
+          [
+            605.5,
+            619.5
+          ],
+          [
+            628,
+            639.5
+          ],
+          [
+            653,
+            662.5
+          ],
+          [
+            718,
+            731.5
+          ],
+          [
+            740.5,
+            752.5
+          ],
+          [
+            806.5,
+            821
+          ]
+        ]
+      },
+      "fixedSidebar": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "verticalAlignment": {
+        "offsetDevicePixels": 0,
+        "sampledRgbMae": 0.559664,
+        "unalignedSampledRgbMae": 0.559664,
+        "searchDevicePixelLimit": 80
+      }
+    },
+    {
+      "page": "code-output",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "baseline": "1440x900-code-output-dark-baseline.png",
+      "replacement": "1440x900-code-output-dark-replacement.png",
+      "byteIdentical": false,
+      "baselineSha256": "57947bf60bbe6b936d04b594c450934e6c753a5f56848285120ee3731f8c7aaf",
+      "replacementSha256": "e090301626ba3337793d313650a6f50df2c6a21a091a73de3f9f75aa51120d6d",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0.421693,
+        "rgbRootMeanSquareError": 5.281299,
+        "exactPixelPercent": 99.151157,
+        "changedOver8Percent": 0.812211,
+        "changedOver32Percent": 0.729321,
+        "changedOver8BoundingBoxCss": [
+          464.5,
+          520,
+          1286,
+          821
+        ],
+        "changedRowRangesCss": [
+          [
+            520,
+            525
+          ],
+          [
+            538,
+            552
+          ],
+          [
+            560.5,
+            574.5
+          ],
+          [
+            605.5,
+            619.5
+          ],
+          [
+            628,
+            639.5
+          ],
+          [
+            661,
+            661.5
+          ],
+          [
+            718,
+            731.5
+          ],
+          [
+            740.5,
+            751.5
+          ],
+          [
+            806.5,
+            821
+          ]
+        ]
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0.534106,
+        "rgbRootMeanSquareError": 5.943691,
+        "exactPixelPercent": 98.924877,
+        "changedOver8Percent": 1.028726,
+        "changedOver32Percent": 0.92374,
+        "changedOver8BoundingBoxCss": [
+          464.5,
+          520,
+          1286,
+          821
+        ],
+        "changedRowRangesCss": [
+          [
+            520,
+            525
+          ],
+          [
+            538,
+            552
+          ],
+          [
+            560.5,
+            574.5
+          ],
+          [
+            605.5,
+            619.5
+          ],
+          [
+            628,
+            639.5
+          ],
+          [
+            653,
+            662.5
+          ],
+          [
+            718,
+            731.5
+          ],
+          [
+            740.5,
+            752.5
+          ],
+          [
+            806.5,
+            821
+          ]
+        ]
+      },
+      "fixedSidebar": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "verticalAlignment": {
+        "offsetDevicePixels": 0,
+        "sampledRgbMae": 0.559664,
+        "unalignedSampledRgbMae": 0.559664,
+        "searchDevicePixelLimit": 80
+      }
+    },
+    {
+      "page": "glossary",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "baseline": "1440x900-glossary-light-baseline.png",
+      "replacement": "1440x900-glossary-light-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "f08d7b21d123ba298ef6c5ae9882705a6030347fccfbd51bddaf6563af5facd4",
+      "replacementSha256": "f08d7b21d123ba298ef6c5ae9882705a6030347fccfbd51bddaf6563af5facd4",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "fixedSidebar": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "glossary",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "baseline": "1440x900-glossary-dark-baseline.png",
+      "replacement": "1440x900-glossary-dark-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "a48549805d73d635ee8c66300a3d4b040ee543f8159e6f941ed53a8b3e8c3225",
+      "replacementSha256": "a48549805d73d635ee8c66300a3d4b040ee543f8159e6f941ed53a8b3e8c3225",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "fixedSidebar": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "home",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "baseline": "768x1024-home-light-baseline.png",
+      "replacement": "768x1024-home-light-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "ab8bfef41f1e655907e331164636b469c42d337a811fad67867139dbd05f2729",
+      "replacementSha256": "ab8bfef41f1e655907e331164636b469c42d337a811fad67867139dbd05f2729",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "home",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "baseline": "768x1024-home-dark-baseline.png",
+      "replacement": "768x1024-home-dark-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "99b3a39141ccdd5dc3a8826cdc2d48460d58936e289483e54a7c0b55bdbb5737",
+      "replacementSha256": "99b3a39141ccdd5dc3a8826cdc2d48460d58936e289483e54a7c0b55bdbb5737",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "narrative",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "baseline": "768x1024-narrative-light-baseline.png",
+      "replacement": "768x1024-narrative-light-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "5ce949697ffc12abf085392a055a535d4e2848c1d3c8e2ee8eddf5ce5e4cf79e",
+      "replacementSha256": "5ce949697ffc12abf085392a055a535d4e2848c1d3c8e2ee8eddf5ce5e4cf79e",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "narrative",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "baseline": "768x1024-narrative-dark-baseline.png",
+      "replacement": "768x1024-narrative-dark-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "529dc2718e15a3ce6782d824ae52222824e01298248eef222bb269612a12bfb4",
+      "replacementSha256": "529dc2718e15a3ce6782d824ae52222824e01298248eef222bb269612a12bfb4",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "code-output",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "baseline": "768x1024-code-output-light-baseline.png",
+      "replacement": "768x1024-code-output-light-replacement.png",
+      "byteIdentical": false,
+      "baselineSha256": "1fe1f9536b5c4d50dff9edf05efbf580ab9c2121d71e9c019fee71f27c723e71",
+      "replacementSha256": "4c1584f5144ee7de5e76944d4affa748bb143fad91218c68fee549df504de3cf",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0.653118,
+        "rgbRootMeanSquareError": 6.557314,
+        "exactPixelPercent": 98.681927,
+        "changedOver8Percent": 1.265208,
+        "changedOver32Percent": 1.134904,
+        "changedOver8BoundingBoxCss": [
+          49.5,
+          648,
+          737.5,
+          949.5
+        ],
+        "changedRowRangesCss": [
+          [
+            648,
+            653
+          ],
+          [
+            666.5,
+            680.5
+          ],
+          [
+            689,
+            703
+          ],
+          [
+            734,
+            748
+          ],
+          [
+            756,
+            770
+          ],
+          [
+            781.5,
+            791.5
+          ],
+          [
+            846,
+            860
+          ],
+          [
+            868.5,
+            879.5
+          ],
+          [
+            935,
+            949.5
+          ]
+        ]
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0.660842,
+        "rgbRootMeanSquareError": 6.595975,
+        "exactPixelPercent": 98.666339,
+        "changedOver8Percent": 1.280171,
+        "changedOver32Percent": 1.148326,
+        "changedOver8BoundingBoxCss": [
+          49.5,
+          648,
+          737.5,
+          949.5
+        ],
+        "changedRowRangesCss": [
+          [
+            648,
+            653
+          ],
+          [
+            666.5,
+            680.5
+          ],
+          [
+            689,
+            703
+          ],
+          [
+            734,
+            748
+          ],
+          [
+            756,
+            770
+          ],
+          [
+            781.5,
+            791.5
+          ],
+          [
+            846,
+            860
+          ],
+          [
+            868.5,
+            879.5
+          ],
+          [
+            935,
+            949.5
+          ]
+        ]
+      },
+      "verticalAlignment": {
+        "offsetDevicePixels": 0,
+        "sampledRgbMae": 0.710153,
+        "unalignedSampledRgbMae": 0.710153,
+        "searchDevicePixelLimit": 80
+      }
+    },
+    {
+      "page": "code-output",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "baseline": "768x1024-code-output-dark-baseline.png",
+      "replacement": "768x1024-code-output-dark-replacement.png",
+      "byteIdentical": false,
+      "baselineSha256": "9444adefa8225569ab8dfe66357594682b9639fd06a0b4273a12d69fc3590bd6",
+      "replacementSha256": "c7a0545d3562ecdfea7839918cd5f424716495bf0b25d38299f08cdfc8093aa9",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0.653118,
+        "rgbRootMeanSquareError": 6.557314,
+        "exactPixelPercent": 98.681927,
+        "changedOver8Percent": 1.265208,
+        "changedOver32Percent": 1.134904,
+        "changedOver8BoundingBoxCss": [
+          49.5,
+          648,
+          737.5,
+          949.5
+        ],
+        "changedRowRangesCss": [
+          [
+            648,
+            653
+          ],
+          [
+            666.5,
+            680.5
+          ],
+          [
+            689,
+            703
+          ],
+          [
+            734,
+            748
+          ],
+          [
+            756,
+            770
+          ],
+          [
+            781.5,
+            791.5
+          ],
+          [
+            846,
+            860
+          ],
+          [
+            868.5,
+            879.5
+          ],
+          [
+            935,
+            949.5
+          ]
+        ]
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0.660842,
+        "rgbRootMeanSquareError": 6.595975,
+        "exactPixelPercent": 98.666339,
+        "changedOver8Percent": 1.280171,
+        "changedOver32Percent": 1.148326,
+        "changedOver8BoundingBoxCss": [
+          49.5,
+          648,
+          737.5,
+          949.5
+        ],
+        "changedRowRangesCss": [
+          [
+            648,
+            653
+          ],
+          [
+            666.5,
+            680.5
+          ],
+          [
+            689,
+            703
+          ],
+          [
+            734,
+            748
+          ],
+          [
+            756,
+            770
+          ],
+          [
+            781.5,
+            791.5
+          ],
+          [
+            846,
+            860
+          ],
+          [
+            868.5,
+            879.5
+          ],
+          [
+            935,
+            949.5
+          ]
+        ]
+      },
+      "verticalAlignment": {
+        "offsetDevicePixels": 0,
+        "sampledRgbMae": 0.710153,
+        "unalignedSampledRgbMae": 0.710153,
+        "searchDevicePixelLimit": 80
+      }
+    },
+    {
+      "page": "glossary",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "baseline": "768x1024-glossary-light-baseline.png",
+      "replacement": "768x1024-glossary-light-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "42a857998eb9be7139df791d9db7408482f955f2bfb59fa81be3b83537eeee2c",
+      "replacementSha256": "42a857998eb9be7139df791d9db7408482f955f2bfb59fa81be3b83537eeee2c",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "glossary",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "baseline": "768x1024-glossary-dark-baseline.png",
+      "replacement": "768x1024-glossary-dark-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "8270c4a9b6819fa0357ba5f25aaad5ab8214660a3340af43e5e7c2eda99125e1",
+      "replacementSha256": "8270c4a9b6819fa0357ba5f25aaad5ab8214660a3340af43e5e7c2eda99125e1",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "home",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "baseline": "390x844-home-light-baseline.png",
+      "replacement": "390x844-home-light-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "2802dc45377bbb2d0e6791cee0a1a6a18844b091fbd14f8dd6dcc16ba8da7af3",
+      "replacementSha256": "2802dc45377bbb2d0e6791cee0a1a6a18844b091fbd14f8dd6dcc16ba8da7af3",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "home",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "baseline": "390x844-home-dark-baseline.png",
+      "replacement": "390x844-home-dark-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "5925e6c5dd0e4e104167e11075b61a04693e6e8d9367da39be03532a50ac45eb",
+      "replacementSha256": "5925e6c5dd0e4e104167e11075b61a04693e6e8d9367da39be03532a50ac45eb",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "narrative",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "baseline": "390x844-narrative-light-baseline.png",
+      "replacement": "390x844-narrative-light-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "808363e5960b5cc6cf1c67e0f38b01553ee1b5b18f486779eb5afc1fa87fc356",
+      "replacementSha256": "808363e5960b5cc6cf1c67e0f38b01553ee1b5b18f486779eb5afc1fa87fc356",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "narrative",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "baseline": "390x844-narrative-dark-baseline.png",
+      "replacement": "390x844-narrative-dark-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "d8bc0a65b701900fba76db5cc6887e4b9a355ed74e77e2e48ec9ce21f6c8082f",
+      "replacementSha256": "d8bc0a65b701900fba76db5cc6887e4b9a355ed74e77e2e48ec9ce21f6c8082f",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "code-output",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "baseline": "390x844-code-output-light-baseline.png",
+      "replacement": "390x844-code-output-light-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "475f9c452573970c10f5a6b9224fb230dbece462390ac5a0a650c3f90b303816",
+      "replacementSha256": "475f9c452573970c10f5a6b9224fb230dbece462390ac5a0a650c3f90b303816",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "code-output",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "baseline": "390x844-code-output-dark-baseline.png",
+      "replacement": "390x844-code-output-dark-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "26f88904909d4f3f81301c58354172cc20128afc370f2006af7421afbe542549",
+      "replacementSha256": "26f88904909d4f3f81301c58354172cc20128afc370f2006af7421afbe542549",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "glossary",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "baseline": "390x844-glossary-light-baseline.png",
+      "replacement": "390x844-glossary-light-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "56ccbab777498a733a4afafa000942debe74db71092f23ab782c03a1ec326221",
+      "replacementSha256": "56ccbab777498a733a4afafa000942debe74db71092f23ab782c03a1ec326221",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    },
+    {
+      "page": "glossary",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "baseline": "390x844-glossary-dark-baseline.png",
+      "replacement": "390x844-glossary-dark-replacement.png",
+      "byteIdentical": true,
+      "baselineSha256": "3311cd180e7376e36aa318f16f504564160ac56df65ba83cccae49022db928b3",
+      "replacementSha256": "3311cd180e7376e36aa318f16f504564160ac56df65ba83cccae49022db928b3",
+      "fullImage": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      },
+      "mainContent": {
+        "rgbMeanAbsoluteError": 0,
+        "rgbRootMeanSquareError": 0,
+        "exactPixelPercent": 100,
+        "changedOver8Percent": 0,
+        "changedOver32Percent": 0,
+        "changedOver8BoundingBoxCss": null,
+        "changedRowRangesCss": []
+      }
+    }
+  ]
+}

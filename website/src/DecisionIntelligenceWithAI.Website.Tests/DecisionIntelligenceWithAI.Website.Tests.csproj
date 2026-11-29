@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>DecisionIntelligenceWithAI.Website.Tests</RootNamespace>
+    <AssemblyName>DecisionIntelligenceWithAI.Website.Tests</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.0.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <ProjectReference Include="../DecisionIntelligenceWithAI.Website.Build/DecisionIntelligenceWithAI.Website.Build.csproj" />
+    <ProjectReference Include="../DecisionIntelligenceWithAI.Website.Shared/DecisionIntelligenceWithAI.Website.Shared.csproj" />
+  </ItemGroup>
+</Project>

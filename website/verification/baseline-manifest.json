@@ -1,0 +1,530 @@
+{
+  "source": "Tracked Python-generated website/dist before migration",
+  "liveReference": "https://www.decisionintelligencebook.ai/",
+  "pages": [
+    {
+      "file": "index.html",
+      "ids": [
+        "main-content",
+        "book-title",
+        "chapters",
+        "contents-title",
+        "group-decision-intelligence",
+        "group-workshop-setup",
+        "group-workshop-ai-extensions",
+        "group-decision-framing",
+        "group-gathering-intelligence",
+        "group-appendix"
+      ],
+      "title": "Decision Intelligence with AI | Decision Intelligence",
+      "description": "A practical Decision Intelligence with AI workshop covering decision framing, intelligence gathering, execution, communication, assurance, and generative AI decision workflows.",
+      "canonical": "https://www.decisionintelligencebook.ai/"
+    },
+    {
+      "file": "chapters/10a-book-resources.html",
+      "ids": [
+        "main-content",
+        "cell-id=dfef37d9",
+        "Decision-Intelligence---Book-Materials-to-Deepen-Your-Understanding",
+        "cell-id=8dfe7bb9",
+        "cell-id=fbd1a937",
+        "cell-id=c013ce06",
+        "cell-id=19e059a9",
+        "cell-id=a7b2c188",
+        "cell-id=8dfc3b72",
+        "cell-id=d2bf41a7",
+        "cell-id=009cbe8c",
+        "cell-id=61c46363",
+        "cell-id=1b68f2a0",
+        "cell-id=c0a48de7",
+        "cell-id=f8d29703",
+        "cell-id=e5f4dcd4",
+        "cell-id=db190d55",
+        "cell-id=9126a9f4",
+        "cell-id=19f7201c",
+        "cell-id=a86fcb91",
+        "cell-id=45019bbd",
+        "cell-id=bd9e6228",
+        "cell-id=105c561f",
+        "cell-id=6b2354a5",
+        "cell-id=6b0f2a31",
+        "cell-id=d94a0c5e",
+        "cell-id=f98e5d14",
+        "cell-id=c4a6bc76",
+        "cell-id=a3cd91e2",
+        "cell-id=7e7139d4",
+        "cell-id=ab4a729c",
+        "cell-id=c00af9e8",
+        "cell-id=e4b8f2c1",
+        "cell-id=bcfcde47",
+        "cell-id=f4cfc1d4",
+        "cell-id=dd6555ff",
+        "cell-id=48ca7d25"
+      ],
+      "title": "Book Resources | Decision Intelligence",
+      "description": "Static reading edition generated from the Book Resources notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/10a-book-resources.html"
+    },
+    {
+      "file": "chapters/10b-decision-quotes.html",
+      "ids": [
+        "main-content",
+        "cell-id=quotes-title",
+        "Appendix---Decision-Quotes",
+        "cell-id=framework-overview-heading",
+        "Framework-Overview",
+        "cell-id=bart-ai-quote",
+        "cell-id=deming-process-quote",
+        "cell-id=bart-debt-quote",
+        "cell-id=hubbard-process-quote",
+        "cell-id=eisenhower-urgent-quote",
+        "cell-id=decision-framing-heading",
+        "Decision-Framing",
+        "cell-id=henry-ford-frame-quote",
+        "cell-id=kahneman-8020-quote",
+        "cell-id=gathering-intelligence-heading",
+        "Gathering-Intelligence",
+        "cell-id=deming-data-quote",
+        "cell-id=barksdale-data-quote",
+        "cell-id=surowiecki-crowds-quote",
+        "cell-id=buffett-value-quote",
+        "cell-id=decision-execution-heading",
+        "Decision-Execution",
+        "cell-id=descartes-thinking-quote",
+        "cell-id=edison-execution-quote",
+        "cell-id=gigerenzer-risk-quote",
+        "cell-id=doerr-execution-quote",
+        "cell-id=peterson-competence-quote",
+        "cell-id=brady-criteria-quote",
+        "cell-id=will-rogers-wait-quote",
+        "cell-id=napoleon-action-quote",
+        "cell-id=decision-communication-heading",
+        "Decision-Communication",
+        "cell-id=grove-understood-quote"
+      ],
+      "title": "Decision Quotes | Decision Intelligence",
+      "description": "Static reading edition generated from the Decision Quotes notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/10b-decision-quotes.html"
+    },
+    {
+      "file": "chapters/10c-glossary.html",
+      "ids": [
+        "main-content",
+        "cell-id=glossary-0",
+        "cell-id=glossary-1",
+        "Appendix---Glossary",
+        "cell-id=glossary-2",
+        "A",
+        "cell-id=glossary-3",
+        "B",
+        "cell-id=glossary-4",
+        "C",
+        "cell-id=glossary-5",
+        "D",
+        "cell-id=glossary-6",
+        "E",
+        "cell-id=glossary-7",
+        "F",
+        "cell-id=glossary-8",
+        "G",
+        "cell-id=glossary-9",
+        "H",
+        "cell-id=glossary-10",
+        "I",
+        "cell-id=glossary-11",
+        "J",
+        "cell-id=glossary-12",
+        "K",
+        "cell-id=glossary-13",
+        "L",
+        "cell-id=glossary-14",
+        "M",
+        "cell-id=glossary-15",
+        "N",
+        "cell-id=glossary-16",
+        "O",
+        "cell-id=glossary-17",
+        "P",
+        "cell-id=glossary-18",
+        "Q",
+        "cell-id=glossary-19",
+        "R",
+        "cell-id=glossary-20",
+        "S",
+        "cell-id=glossary-21",
+        "T",
+        "cell-id=glossary-22",
+        "U",
+        "cell-id=glossary-23",
+        "V",
+        "cell-id=glossary-24",
+        "W",
+        "cell-id=glossary-25",
+        "Z"
+      ],
+      "title": "Glossary | Decision Intelligence",
+      "description": "Static reading edition generated from the Glossary notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/10c-glossary.html"
+    },
+    {
+      "file": "chapters/1a-introducing-the-decision-intelligence-framework.html",
+      "ids": [
+        "main-content",
+        "Introducing-Decisions",
+        "Total-Addressable-Market-of-Quality-Decision-Making",
+        "What-is-a-Quality-Decision?",
+        "Importance-of-Quality-Decisions",
+        "Your-Most-Important-Decision",
+        "Decision-Intelligence-Framework---Optimize-the-Quality-of-Important-Decisions",
+        "Decision-Intelligence-Framework---Enhanced-with-Generative-AI",
+        "Decision-Intelligence-Framework---How-Each-Step-is-Enhanced-with-Generative-AI",
+        "Decision-Intelligence-Framework---Example-of-Personalized-Decision-Making-using-Eisenhower-Decision-Prioritization",
+        "Intro-to-Eisenhower-Decision-Prioritization",
+        "Applying-the-Decision-Intelligence-Framework"
+      ],
+      "title": "Introducing the Decision Intelligence Framework | Decision Intelligence",
+      "description": "A readable introduction to decisions, decision quality, and the Decision Intelligence Framework.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1a-introducing-the-decision-intelligence-framework.html"
+    },
+    {
+      "file": "chapters/1b-decision-framing.html",
+      "ids": [
+        "main-content",
+        "Introducing-Decision-Framing",
+        "Reframing-with-Alternative-Decision-Frames",
+        "Decision-Framing---Systematic-Frameworks",
+        "Decision-Framing---Actuarial-Thinking",
+        "Actuarial-Decision-Framing-Taxonomy",
+        "Decision-Framing---Using-Generative-AI",
+        "1.-Reduce-Human-Biases-in-Decision-Framing",
+        "2.-Provide-Alternate-Decision-Frames",
+        "3.-Suggest-Systematic-Decision-Framing-Algorithms",
+        "4.-Apply-the-most-Appropriate-Decision-Frames",
+        "Framing-Teams-with-AI-Members-(Agents)"
+      ],
+      "title": "Decision Framing | Decision Intelligence",
+      "description": "How to shape the decision problem before evaluating options or recommendations.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1b-decision-framing.html"
+    },
+    {
+      "file": "chapters/1c-gathering-intelligence.html",
+      "ids": [
+        "main-content",
+        "Introducing-Gathering-Intelligence",
+        "Gathering-Perfect-Intelligence-(Information)",
+        "Historical-Example-of-Gathering-Intelligence",
+        "Access-to-Information-and-the-Importance-of-Analysis",
+        "Gathering-Intelligence---Using-Generative-AI"
+      ],
+      "title": "Gathering Intelligence | Decision Intelligence",
+      "description": "Reducing uncertainty with data, evidence, historical context, and generative AI support.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1c-gathering-intelligence.html"
+    },
+    {
+      "file": "chapters/1d-decision-execution.html",
+      "ids": [
+        "main-content",
+        "Introducing-Decision-Execution",
+        "Why-Optimization-of-Decision-Execution-Matters",
+        "Three-Forms-of-Decision-Execution",
+        "Three-Forms-of-Decision-Execution-Compared"
+      ],
+      "title": "Decision Execution | Decision Intelligence",
+      "description": "The bridge between choosing and acting, including forms of execution and accountability.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1d-decision-execution.html"
+    },
+    {
+      "file": "chapters/1e-decision-execution-with-intuition.html",
+      "ids": [
+        "main-content",
+        "Introducing-Decision-Execution-with-Intuition",
+        "Intuition---Scenario:-A-Firefighter's-Split-Second-Decision-Making",
+        "Intuition---When-We-Need-More-Powerful-Execution-Methods",
+        "Intuition---Generative-AI"
+      ],
+      "title": "Decision Execution with Intuition | Decision Intelligence",
+      "description": "When intuition helps, when it fails, and how it fits into systematic decision work.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1e-decision-execution-with-intuition.html"
+    },
+    {
+      "file": "chapters/1f-decision-execution-with-decision-rules.html",
+      "ids": [
+        "main-content",
+        "Introducing-Decision-Execution-with-Decision-Rules",
+        "Decision-Rules---Simple-Decision-Rules",
+        "Simple-Decision-Rules-In-Daily-Life---Scenario:-Exploration-vs-Exploitation",
+        "Simple-Decision-Rules-at-Work---Scenario:-Optimize-Sales-Performance-with-Price's-Law",
+        "Decision-Rules---Domain-(Industry)-Specific",
+        "Decision-Rules---Use-Data-for-Customized-Rules-Frameworks",
+        "Using-the-One-Rule-(OneR)-Algorithm-to-Create-the-simplest-Decision-Rule",
+        "Decision-Rules---When-to-Use-&amp;-Apply",
+        "Decision-Rules---Powered-by-Generative-AI-&amp;-Machine-Learning"
+      ],
+      "title": "Decision Execution with Decision Rules | Decision Intelligence",
+      "description": "Reusable rules, heuristics, and domain-specific patterns for consistent decisions.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1f-decision-execution-with-decision-rules.html"
+    },
+    {
+      "file": "chapters/1g-decision-execution-with-quantitative-methods.html",
+      "ids": [
+        "main-content",
+        "Introducing-Decision-Execution-with-Quantitative-Methods",
+        "Math-is-hard-for-Humans.-Like-Really-Hard!",
+        "When-a-Bigger-Burger-Looked-Smaller:-A&amp;W%E2%80%99s-Fraction-Problem",
+        "The-Value-of-Quantitative-Methods-(Performing-Math)",
+        "Quantifying-Uncertainty-(Working-with-Probabilities)",
+        "A-Probabilistic-Sports-Betting-Example",
+        "Arriving-at-Quantitative-Conclusions-using-Simulations",
+        "Simulations-in-Decision-Forecasting",
+        "Introducing-the-Monte-Carlo:-Running-Thousands-of-%22What-If%22-Decision-Scenarios",
+        "Decision-Scenario:-Monte-Carlo-to-Determine-Total-Cost-of-Car-Ownership"
+      ],
+      "title": "Decision Execution with Quantitative Methods | Decision Intelligence",
+      "description": "Using probability, measurement, and simulation to make better quantitative choices.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1g-decision-execution-with-quantitative-methods.html"
+    },
+    {
+      "file": "chapters/1h-decision-communication.html",
+      "ids": [
+        "main-content",
+        "Effective-Decision-Communication-Framework-Examples",
+        "Rasiah-Framework---Measure-Communication-Evasiveness",
+        "Minto-Pyramid---Top-Down-Communication-Structure",
+        "Situation-Behavior-Impact-Recommendation-(SBIR)---Judgement-Free-Difficult-Decisions",
+        "Audience-and-Stakeholder-Adaptation",
+        "Communicating-Uncertainty,-Confidence,-and-Trade-Offs",
+        "Uncertainty-&amp;-Risk-Communication-Examples",
+        "Decision-Communication-with-Generative-AI"
+      ],
+      "title": "Decision Communication | Decision Intelligence",
+      "description": "Communicating decisions so people understand the conclusion, rationale, and action.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1h-decision-communication.html"
+    },
+    {
+      "file": "chapters/1i-applying-the-decision-intelligence-framework.html",
+      "ids": [
+        "chapter-link"
+      ],
+      "title": "Applying the Decision Intelligence Framework has moved",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1k-applying-the-decision-intelligence-framework.html"
+    },
+    {
+      "file": "chapters/1i-decision-assurance.html",
+      "ids": [
+        "main-content",
+        "Introducing-Decision-Assurance",
+        "Three-Layers-of-Decision-Assurance",
+        "Reasonable-Confidence-and-Outcome-Bias",
+        "Build-an-Assurance-Ready-Decision-Record",
+        "Quantitative-Evidence-for-Decision-Assurance",
+        "Calibration---Does-Confidence-Match-Reality?",
+        "What-Calibration-Means",
+        "How-to-Read-the-Calibration-Charts",
+        "Calibrated-Decision-Forecasts",
+        "Overconfident-Decision-Forecasts",
+        "Underconfident-Decision-Forecasts",
+        "Compare-Decision-Forecasts-at-70%25",
+        "Use-Calibration-to-Improve-Future-Decision-Forecasts",
+        "Brier-Scores---Measuring-Probability-Errors",
+        "Log-Loss---The-Cost-of-Confident-Errors",
+        "Decision-Assurance-Scenario---Same-Accuracy,-Different-Probability-Quality",
+        "Calculating-the-Aggregate-Scores",
+        "Turning-Assurance-Evidence-into-Action",
+        "Decision-Assurance-with-Generative-AI"
+      ],
+      "title": "Decision Assurance | Decision Intelligence",
+      "description": "Building justified confidence through decision readiness, execution integrity, and outcome validation and learning.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1i-decision-assurance.html"
+    },
+    {
+      "file": "chapters/1j-enterprise-decision-intelligence.html",
+      "ids": [
+        "main-content",
+        "Enterprise-Decision-Intelligence",
+        "Decision-Support-System-(DSS)-Characteristics",
+        "Decision-Management-System-(DMS)-Characteristics",
+        "Core-Enterprise-Decision-Artifacts-and-Assets"
+      ],
+      "title": "Enterprise Decision Intelligence | Decision Intelligence",
+      "description": "How enterprise decision systems support decision readiness, execution integrity, and outcome validation and learning at scale.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1j-enterprise-decision-intelligence.html"
+    },
+    {
+      "file": "chapters/1k-applying-the-decision-intelligence-framework.html",
+      "ids": [
+        "main-content",
+        "Coming-to-a-Conclusion-using-the-Decision-Intelligence-Framework"
+      ],
+      "title": "Applying the Decision Intelligence Framework | Decision Intelligence",
+      "description": "An end-to-end example that brings all five framework components together, including Decision Assurance.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/1k-applying-the-decision-intelligence-framework.html"
+    },
+    {
+      "file": "chapters/2a-code-execution-requirements.html",
+      "ids": [
+        "main-content",
+        "Step-1---Configuration-Builder",
+        "Step-2---Test-Secrets-Configuration",
+        "Step-3---Install-&amp;-Instantiate-Microsoft-Extensions-AI"
+      ],
+      "title": "Code Execution Requirements | Decision Intelligence",
+      "description": "Static reading edition generated from the Code Execution Requirements notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/2a-code-execution-requirements.html"
+    },
+    {
+      "file": "chapters/2b-about-microsoft-ai-extensions.html",
+      "ids": [
+        "main-content"
+      ],
+      "title": "About Microsoft AI Extensions | Decision Intelligence",
+      "description": "Static reading edition generated from the About Microsoft AI Extensions notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/2b-about-microsoft-ai-extensions.html"
+    },
+    {
+      "file": "chapters/2c-microsoft-agent-framework.html",
+      "ids": [
+        "main-content",
+        "How-MAF-Builds-on-Microsoft.Extensions.AI-(MEAI)",
+        "Current-Microsoft-Resources"
+      ],
+      "title": "Microsoft Agent Framework | Decision Intelligence",
+      "description": "Static reading edition generated from the Microsoft Agent Framework notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/2c-microsoft-agent-framework.html"
+    },
+    {
+      "file": "chapters/3a-simple-decision-prompts.html",
+      "ids": [
+        "main-content",
+        "Step-1---Initialize-Configuration-Builder-&amp;-Build-the-AI-Orchestration",
+        "Step-2---Execute-a-Decision-Prompt",
+        "Step-3---Execute-a-Decision-Prompt-with-Streaming",
+        "Step-4---Execute-a-Decision-Prompt-with-Improved-Output-Formatting",
+        "Step-5---Execute-a-Decision-Prompt-with-a-Custom-Prompt-Execution-Configuration",
+        "Step-6---Execute-Decision-Prompts-with-a-System-Prompt-(AI-Decision-Persona)",
+        "Step-7---Execute-a-Decision-Scenario-with-a-System-Prompt-(Custom-AI-Persona)"
+      ],
+      "title": "Simple Decision Prompts | Decision Intelligence",
+      "description": "Static reading edition generated from the Simple Decision Prompts notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/3a-simple-decision-prompts.html"
+    },
+    {
+      "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+      "ids": [
+        "main-content",
+        "Step-1---Initialize-Configuration-Builder-&amp;-Build-the-AI-Orchestration",
+        "Step-2---Chat-Completions:-Decisions-with-Prompt-Execution-Settings",
+        "5-Decision-Frameworks",
+        "Step-3---Chat-Completions:-Decision-Chat-with-a-System-Prompt-&amp;-Chat-History",
+        "Step-4---Chat-Completions:-Decision-Conversation-with-a-Multi-Turn-Conversation-Scenario",
+        "Step-5---Chat-Completions:-Inspect-&amp;-Optimize-Gathered-Intelligence-of-Chat-Completion-History",
+        "What-worked-well",
+        "How-the-interaction-could-be-improved",
+        "1.-Ask-a-few-high-value-clarifying-questions-earlier",
+        "2.-Convert-preferences-into-measurable-requirements",
+        "3.-Present-a-comparison-matrix",
+        "4.-Distinguish-%E2%80%9Csleep-tracking%E2%80%9D-from-%E2%80%9Csleep-measurement%E2%80%9D",
+        "5.-Avoid-premature-closure",
+        "6.-Verify-current-and-model-specific-information",
+        "A-stronger-decision-process",
+        "Considerations-for-the-AI"
+      ],
+      "title": "Decisions with Chat Completions &amp; Responses APIs | Decision Intelligence",
+      "description": "Static reading edition generated from the Decisions with Chat Completions &amp; Responses APIs notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/3b-decisions-with-chat-completions-and-responses-apis.html"
+    },
+    {
+      "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+      "ids": [
+        "main-content",
+        "Step-1---Initialize-Configuration-Builder-&amp;-Build-the-AI-Extensions-Responses-API-Orchestration",
+        "Step-2---Create-an-AI-Extensions-Reusable-Prompt-Function",
+        "Step-3---AI-Extensions-Dynamic-Decision-Intelligence",
+        "Step-4---Decision-Scenario-with-Dynamic-Decision-Intelligence",
+        "Step-5---Create-a-Simple-Native-.NET-Function-with-AI-Extensions",
+        "Step-6---Create-a-Native-.NET-Function-with-Dynamic-Parameters",
+        "Step-7---Use-Native-.NET-Functions-To-Simulate-the-Uncertainty-of-a-Decision",
+        "Monte-Carlo-Distribution-(70%25-Success-Model)"
+      ],
+      "title": "Decisions with Reusable Prompts and Native .NET Functions | Decision Intelligence",
+      "description": "Static reading edition generated from the Decisions with Reusable Prompts and Native .NET Functions notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html"
+    },
+    {
+      "file": "chapters/3d-private-ai-decision-intelligence.html",
+      "ids": [
+        "main-content",
+        "Step-1---Get-Started-with-LMStudio-and-Local-Open-Source-AI-Models",
+        "Step-2---Initialize-ChatClient-using-OpenAI-libraries",
+        "Step-3---Open-Source-AI-with-Decision-Intelligence",
+        "Step-4---Open-Source-AI-with-Decision-Intelligence-(Advanced)",
+        "Step-5---Open-Source-AI-with-The-Ben-Franklin-Decision-Framework",
+        "Tom-Brady's-use-of-a-Decision-Framework",
+        "Steps-for-Ben-Franklin's-Decision-Framework",
+        "Decision-Scenario---Should-a-Family-Decide-to-Take-a-Luxury-Vacation?",
+        "Improving-the-Ben-Franklin's-Decision-Framework-with-Local-AI",
+        "Step-6---Higher-Reasoning-Effort-for-High-Stakes-Decisions",
+        "Step-7---Local-Open-Source-AI-&amp;-Cloud-Commercial-AI-Providers"
+      ],
+      "title": "Private AI Decision Intelligence | Decision Intelligence",
+      "description": "Static reading edition generated from the Private AI Decision Intelligence notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/3d-private-ai-decision-intelligence.html"
+    },
+    {
+      "file": "chapters/4a-six-thinking-hats.html",
+      "ids": [
+        "main-content",
+        "Step-1---Initialize-Configuration-Builder-&amp;-Build-the-AI-Extensions-Responses-API-Orchestration",
+        "Step-2---Decision-Frames-(Thinking-Hats)-Scenario-for-a-Major-Purchase",
+        "Step-3---Applying-the-Decision-Frame-to-a-Decision"
+      ],
+      "title": "Six Thinking Hats | Decision Intelligence",
+      "description": "Static reading edition generated from the Six Thinking Hats notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/4a-six-thinking-hats.html"
+    },
+    {
+      "file": "chapters/4x-premortem-what-if-decision-analysis.html",
+      "ids": [
+        "main-content",
+        "What-is-a-Premortem-(What-If-Analysis)",
+        "Example-Decision-Scenario---Purchasing-a-Car",
+        "Premortem-Outcome---Disaster",
+        "Premortem-Outcome---Success",
+        "Premortem-(What-If)-Decision-Analysis",
+        "Step-1---Initialize-Configuration-Builder-&amp;-Build-the-AI-Orchestration",
+        "Step-2---Premortem-Risk-Analysis-with-AI-Reasoning-Models",
+        "Step-3---Premortem-Analysis-for-Radio-Telescope-Operations",
+        "Decision-Scenario---Premortem-for-Radio-Telescope-Operations"
+      ],
+      "title": "Premortem (What-If) Decision Analysis | Decision Intelligence",
+      "description": "Static reading edition generated from the Premortem (What-If) Decision Analysis notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/4x-premortem-what-if-decision-analysis.html"
+    },
+    {
+      "file": "chapters/5b-collective-intelligence.html",
+      "ids": [
+        "main-content",
+        "Step-1---Initialize-Configuration-Builder-&amp;-Build-the-AI-Orchestration",
+        "Step-2---Chain-of-Thought-Reasoning-for-Decision-Intelligence",
+        "Step-3---Chain-of-Thought-Reasoning-Optimizations-for-Decision-Intelligence",
+        "Reasoning-Summary:",
+        "Answer:",
+        "Step-4---Comparing-Chain-of-Thought-Reasoning-Optimizations",
+        "Evaluation:",
+        "Step-5---Understanding-Collective-Intelligence-for-Decision-Intelligence",
+        "Collective-Intelligence---Pooling-Wisdom-of-Multiple-Opinions",
+        "Examples-of-%22Wisdom-of-the-Crowds%22-at-Scale",
+        "Statistics-Explains-why-Collective-Intelligence-Works",
+        "Step-6---Implementing-Collective-Intelligence-with-Generative-AI",
+        "Collective-Intelligence-with-AI-Scenario-Introduction",
+        "Single-Point-Estimates-with-Artificial-Intelligence",
+        "Evaluation:",
+        "Summary-Statistics:",
+        "Adding-variance-to-simulate-multiple-independent-estimates-with-Artifical-Intelligence",
+        "Conclusion"
+      ],
+      "title": "Collective Intelligence | Decision Intelligence",
+      "description": "Static reading edition generated from the Collective Intelligence notebook.",
+      "canonical": "https://www.decisionintelligencebook.ai/chapters/5b-collective-intelligence.html"
+    }
+  ]
+}

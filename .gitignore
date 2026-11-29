@@ -182,6 +182,9 @@ DocProject/Help/html
 # Click-Once directory
 publish/
 
+# Generated static website (rebuild with DecisionIntelligenceWithAI.Website.Build)
+/website/dist/
+
 # Publish Web Output
 *.[Pp]ublish.xml
 *.azurePubxml

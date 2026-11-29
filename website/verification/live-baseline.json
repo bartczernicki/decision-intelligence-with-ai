@@ -1,0 +1,174 @@
+{
+  "url": "https://www.decisionintelligencebook.ai/",
+  "capturedAt": "2026-11-29T00:39:17.105Z",
+  "files": [
+    {
+      "file": "index.html",
+      "liveSha256": "06bea1280753af158fc0c4b61e27f6077d269072e44b490b6248a97ad8678e4b",
+      "trackedSha256": "06bea1280753af158fc0c4b61e27f6077d269072e44b490b6248a97ad8678e4b",
+      "identical": true
+    },
+    {
+      "file": "chapters/10a-book-resources.html",
+      "liveSha256": "44e206e950ad014ddf2a2899de4ec1315614e2ab2366e438869f07a138809522",
+      "trackedSha256": "44e206e950ad014ddf2a2899de4ec1315614e2ab2366e438869f07a138809522",
+      "identical": true
+    },
+    {
+      "file": "chapters/10b-decision-quotes.html",
+      "liveSha256": "a4fd787b1f0773564f29f5e6d1d35faa9f9280bee8e2848b217eea466f1f1d14",
+      "trackedSha256": "a4fd787b1f0773564f29f5e6d1d35faa9f9280bee8e2848b217eea466f1f1d14",
+      "identical": true
+    },
+    {
+      "file": "chapters/10c-glossary.html",
+      "liveSha256": "50e27f6432fa47177e114a25362ddfc4d097ba0998c56bc306f12fd3ecd4589e",
+      "trackedSha256": "50e27f6432fa47177e114a25362ddfc4d097ba0998c56bc306f12fd3ecd4589e",
+      "identical": true
+    },
+    {
+      "file": "chapters/1a-introducing-the-decision-intelligence-framework.html",
+      "liveSha256": "d31ff2dcc39cf8350296e2f221f7e253f0c3dc644cd48b86467b838b5ffb734a",
+      "trackedSha256": "d31ff2dcc39cf8350296e2f221f7e253f0c3dc644cd48b86467b838b5ffb734a",
+      "identical": true
+    },
+    {
+      "file": "chapters/1b-decision-framing.html",
+      "liveSha256": "114bbf77ecd38ccff18e7a5c309544a1e5d507d72daf5a98a185769b7454e0ee",
+      "trackedSha256": "114bbf77ecd38ccff18e7a5c309544a1e5d507d72daf5a98a185769b7454e0ee",
+      "identical": true
+    },
+    {
+      "file": "chapters/1c-gathering-intelligence.html",
+      "liveSha256": "dc9ee776a7983a31a90caa251ea1433d015c17aaf2a9b5b125183a1289ce01b9",
+      "trackedSha256": "dc9ee776a7983a31a90caa251ea1433d015c17aaf2a9b5b125183a1289ce01b9",
+      "identical": true
+    },
+    {
+      "file": "chapters/1d-decision-execution.html",
+      "liveSha256": "0635723a944a33df712b77d9c3d8aab11d878e398a78dd88c495f13d4fe36580",
+      "trackedSha256": "0635723a944a33df712b77d9c3d8aab11d878e398a78dd88c495f13d4fe36580",
+      "identical": true
+    },
+    {
+      "file": "chapters/1e-decision-execution-with-intuition.html",
+      "liveSha256": "9577a8f62dd5e18f50168d7802c56d5aa6d3b1a4d919ef6309a83f0b8b6c31df",
+      "trackedSha256": "9577a8f62dd5e18f50168d7802c56d5aa6d3b1a4d919ef6309a83f0b8b6c31df",
+      "identical": true
+    },
+    {
+      "file": "chapters/1f-decision-execution-with-decision-rules.html",
+      "liveSha256": "a9cfe856920b3bc7cc576876d6cb47d45c9f998d2659bfb065f59a42d97a1704",
+      "trackedSha256": "a9cfe856920b3bc7cc576876d6cb47d45c9f998d2659bfb065f59a42d97a1704",
+      "identical": true
+    },
+    {
+      "file": "chapters/1g-decision-execution-with-quantitative-methods.html",
+      "liveSha256": "8610a1f72764a46e99662b6b85180edfb2afcfbe9f4a2115a033729875dad757",
+      "trackedSha256": "8610a1f72764a46e99662b6b85180edfb2afcfbe9f4a2115a033729875dad757",
+      "identical": true
+    },
+    {
+      "file": "chapters/1h-decision-communication.html",
+      "liveSha256": "664213a8ea256a6be732d0f203cbf6038729bd3ffa6a92709e6331367035e310",
+      "trackedSha256": "664213a8ea256a6be732d0f203cbf6038729bd3ffa6a92709e6331367035e310",
+      "identical": true
+    },
+    {
+      "file": "chapters/1i-applying-the-decision-intelligence-framework.html",
+      "liveSha256": "686037a43b9d25b35ba010f07c33bf38155e9563e3b0768395393011cf08e33e",
+      "trackedSha256": "686037a43b9d25b35ba010f07c33bf38155e9563e3b0768395393011cf08e33e",
+      "identical": true
+    },
+    {
+      "file": "chapters/1i-decision-assurance.html",
+      "liveSha256": "3db3269a38be7fd12003fd2e3e7a4da609bc818e0edc511e077cfdbc1c13091b",
+      "trackedSha256": "3db3269a38be7fd12003fd2e3e7a4da609bc818e0edc511e077cfdbc1c13091b",
+      "identical": true
+    },
+    {
+      "file": "chapters/1j-enterprise-decision-intelligence.html",
+      "liveSha256": "e0a26818a79b38cec0f10e7e25fef98095c18259581c329b4f017a7953275562",
+      "trackedSha256": "e0a26818a79b38cec0f10e7e25fef98095c18259581c329b4f017a7953275562",
+      "identical": true
+    },
+    {
+      "file": "chapters/1k-applying-the-decision-intelligence-framework.html",
+      "liveSha256": "4e7616a5986c1c475440996c15b3c5e28b5fc6537fb638a4f6e4ea6b6784a7b7",
+      "trackedSha256": "4e7616a5986c1c475440996c15b3c5e28b5fc6537fb638a4f6e4ea6b6784a7b7",
+      "identical": true
+    },
+    {
+      "file": "chapters/2a-code-execution-requirements.html",
+      "liveSha256": "736729cf495e39daa5c489c80b502d40ba27742990127711ab7d8b0991e1fcfe",
+      "trackedSha256": "736729cf495e39daa5c489c80b502d40ba27742990127711ab7d8b0991e1fcfe",
+      "identical": true
+    },
+    {
+      "file": "chapters/2b-about-microsoft-ai-extensions.html",
+      "liveSha256": "eac5704de8b8b7e100bd984526ba80db2f8df43fc09a5d1ae7b78330fd271eac",
+      "trackedSha256": "eac5704de8b8b7e100bd984526ba80db2f8df43fc09a5d1ae7b78330fd271eac",
+      "identical": true
+    },
+    {
+      "file": "chapters/2c-microsoft-agent-framework.html",
+      "liveSha256": "31b3d210c345263f16541fda7dcb20189f6bb9d380c075a478da91be0e22009c",
+      "trackedSha256": "31b3d210c345263f16541fda7dcb20189f6bb9d380c075a478da91be0e22009c",
+      "identical": true
+    },
+    {
+      "file": "chapters/3a-simple-decision-prompts.html",
+      "liveSha256": "53815ec23e09d84302e819a6b8df814e4e09b5d5f67cab1eea5775e481a0f167",
+      "trackedSha256": "53815ec23e09d84302e819a6b8df814e4e09b5d5f67cab1eea5775e481a0f167",
+      "identical": true
+    },
+    {
+      "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+      "liveSha256": "29e323e7db44995003904760f6aef6cfd9e0cc57c8a241e49269a93970fd64e0",
+      "trackedSha256": "29e323e7db44995003904760f6aef6cfd9e0cc57c8a241e49269a93970fd64e0",
+      "identical": true
+    },
+    {
+      "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+      "liveSha256": "19c6502775b94b6359609b525ee59afe5b7fee4d86ef43e2496100a2ad5f5265",
+      "trackedSha256": "19c6502775b94b6359609b525ee59afe5b7fee4d86ef43e2496100a2ad5f5265",
+      "identical": true
+    },
+    {
+      "file": "chapters/3d-private-ai-decision-intelligence.html",
+      "liveSha256": "331cf92d44e8d49a84917be76f86998f41794a29d7f3e550ec4c084ddea64755",
+      "trackedSha256": "331cf92d44e8d49a84917be76f86998f41794a29d7f3e550ec4c084ddea64755",
+      "identical": true
+    },
+    {
+      "file": "chapters/4a-six-thinking-hats.html",
+      "liveSha256": "b329243f6b379a75405a65f3f23250cfe2a7f0a3871c8545d79a9e0cbae436dd",
+      "trackedSha256": "b329243f6b379a75405a65f3f23250cfe2a7f0a3871c8545d79a9e0cbae436dd",
+      "identical": true
+    },
+    {
+      "file": "chapters/4x-premortem-what-if-decision-analysis.html",
+      "liveSha256": "d39b25349ddc38a48c21027cd3b1521a0f626708432ad284232e051d810ba657",
+      "trackedSha256": "d39b25349ddc38a48c21027cd3b1521a0f626708432ad284232e051d810ba657",
+      "identical": true
+    },
+    {
+      "file": "chapters/5b-collective-intelligence.html",
+      "liveSha256": "5c4f2655fc9720bc8a259030bdf15ce31a79a0132295ecb2cde7efe6bb242f6b",
+      "trackedSha256": "5c4f2655fc9720bc8a259030bdf15ce31a79a0132295ecb2cde7efe6bb242f6b",
+      "identical": true
+    },
+    {
+      "file": "assets/site.css",
+      "liveSha256": "67716650fd04dbac4c45bfbc04903851e2b9d8676c7b4106477f0d2baafaa1d1",
+      "trackedSha256": "67716650fd04dbac4c45bfbc04903851e2b9d8676c7b4106477f0d2baafaa1d1",
+      "identical": true
+    },
+    {
+      "file": "assets/site.js",
+      "liveSha256": "5cef2b4ff7f9510838fa4abc859510cb1c66160764100b371d68947c4f24d236",
+      "trackedSha256": "5cef2b4ff7f9510838fa4abc859510cb1c66160764100b371d68947c4f24d236",
+      "identical": true
+    }
+  ]
+}

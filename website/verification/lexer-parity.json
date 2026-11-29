@@ -1,0 +1,916 @@
+{
+  "comparison": "Original saved nbconvert/Pygments code-cell HTML versus isolated .NET NotebookRenderer output",
+  "status": "passed-published-artifact-comparison",
+  "baseline": "Pre-migration website/dist snapshot at /private/tmp/decision-book-before",
+  "recordedRun": {
+    "command": "dotnet run --project /private/tmp/di-renderer-harness/RendererHarness.csproj --no-restore --disable-build-servers -p:UseSharedCompilation=false",
+    "exitCode": 0,
+    "stdout": "Compared 59 saved code cells; mismatches=0\n",
+    "chaptersScanned": 24,
+    "codeCellsCompared": 59,
+    "tokenRunMismatches": 0
+  },
+  "method": {
+    "selection": ".code_cell .input_area .highlight pre, in original notebook order",
+    "comparison": "Exact ordered equality of decoded text and CSS classes on direct pre children; adjacent equal-class runs merged and empty spans ignored.",
+    "includes": [
+      "keywords",
+      "identifiers",
+      "namespace/method classes",
+      "historical raw-string treatment",
+      "numbers",
+      "operators",
+      "punctuation",
+      "whitespace and newlines"
+    ],
+    "isolatedComparerSourceSha256": "78ccc1351f96c6058fc8f37cb762217905794abb87d041765ad560b4a493335d",
+    "rendererSourceSha256AtReport": "872d2abf3a5ed84b08078c03e5b2243aa37dd498aaa23467d64537a063e87b03"
+  },
+  "retainedActualCodeFixture": {
+    "path": "website/src/DecisionIntelligenceWithAI.Website.Tests/Fixtures/raw-string-highlighting.json",
+    "sha256": "66655c8c396f4f975780e2f95cbfd0560b93262f55ec10a31412584baa439ab5",
+    "baselineFile": "chapters/3a-simple-decision-prompts.html",
+    "tokenRuns": 156,
+    "regressionTest": "ActualRawStringExampleRetainsOriginalPygmentsTokenRuns"
+  },
+  "chapterCodeCellInventory": [
+    {
+      "notebook": "1a - Decision Intelligence - Introducing the Decision Intelligence Framework.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "1b - Decision Intelligence - Decision Framing.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "1c - Decision Intelligence - Gathering Intelligence.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "1d - Decision Intelligence - Decision Execution.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "1e - Decision Intelligence - Decision Execution with Intuition.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "1f - Decision Intelligence - Decision Execution with Decision Rules.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "1g - Decision Intelligence - Decision Execution with Quantitative Methods.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "1h - Decision Intelligence - Decision Communication.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "1i - Decision Intelligence - Decision Assurance.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "1j - Decision Intelligence - Enterprise Decision Intelligence.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "1k - Decision Intelligence - Applying the Decision Intelligence Framework.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "2a - Workshop (Setup) - Code Execution Requirements.ipynb",
+      "codeCellsInComparedChapter": 4
+    },
+    {
+      "notebook": "2b - Workshop (Setup) - About Microsoft AI Extensions.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "2c - Workshop (Setup) - Microsoft Agent Framework.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "3a - Workshop (AI Extensions) - Simple Decision Prompts.ipynb",
+      "codeCellsInComparedChapter": 8
+    },
+    {
+      "notebook": "3b - Workshop (AI Extensions) - Decisions with Chat Completions & Responses APIs.ipynb",
+      "codeCellsInComparedChapter": 10
+    },
+    {
+      "notebook": "3c - Workshop (AI Extensions) - Decisions with Reusable Prompts and Native .NET Functions.ipynb",
+      "codeCellsInComparedChapter": 10
+    },
+    {
+      "notebook": "3d - Workshop (AI Extensions) - Private AI Decision Intelligence.ipynb",
+      "codeCellsInComparedChapter": 9
+    },
+    {
+      "notebook": "4x - Workshop (AI Extensions) - Premortem (What-If) Decision Analysis.ipynb",
+      "codeCellsInComparedChapter": 5
+    },
+    {
+      "notebook": "4a - Decision Framing - Six Thinking Hats.ipynb",
+      "codeCellsInComparedChapter": 5
+    },
+    {
+      "notebook": "5b - Gathering Intelligence - Collective Intelligence.ipynb",
+      "codeCellsInComparedChapter": 8
+    },
+    {
+      "notebook": "10a - Appendix - Book Resources.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "10b - Appendix - Decision Quotes.ipynb",
+      "codeCellsInComparedChapter": 0
+    },
+    {
+      "notebook": "10c - Appendix - Glossary.ipynb",
+      "codeCellsInComparedChapter": 0
+    }
+  ],
+  "limits": [
+    "The isolated harness historical result is retained alongside the comparison of the published HTML artifacts.",
+    "Token parity does not establish screenshot or browser-runtime equivalence. Corrected code screenshots remain pending."
+  ],
+  "publishedArtifactComparison": {
+    "baseline": "/private/tmp/decision-book-before/chapters",
+    "replacement": "website/dist/chapters",
+    "analysis": "Python standard-library HTMLParser file-only QA; no browser, build, notebook execution, test runner or package installation.",
+    "canonicalHashInput": "UTF-8 JSON arrays [css,text], ensure_ascii=false and compact separators, decoded HTML text with adjacent identical CSS classes merged; empty spans ignored.",
+    "codeCellsCompared": 59,
+    "tokenRunMismatches": 0,
+    "cellCountErrors": [],
+    "cells": [
+      {
+        "chapter": "2a",
+        "notebook": "2a - Workshop (Setup) - Code Execution Requirements.ipynb",
+        "file": "chapters/2a-code-execution-requirements.html",
+        "sourceCell": 4,
+        "codeCellIndex": 0,
+        "sourceSha256": "43a2928dae3fa3d6ec615f2d37d5c36504aabfa946f13ba2f7eaaaa3fa057593",
+        "baselineTokenRunCount": 7,
+        "publishedTokenRunCount": 7,
+        "baselineTokenRunsSha256": "85ae51d38345e178ffe3d4c9a20d53daaf7cbb4f6c66c629c5217ac467cda0b6",
+        "publishedTokenRunsSha256": "85ae51d38345e178ffe3d4c9a20d53daaf7cbb4f6c66c629c5217ac467cda0b6",
+        "equal": true
+      },
+      {
+        "chapter": "2a",
+        "notebook": "2a - Workshop (Setup) - Code Execution Requirements.ipynb",
+        "file": "chapters/2a-code-execution-requirements.html",
+        "sourceCell": 5,
+        "codeCellIndex": 1,
+        "sourceSha256": "4ebe9a7d50777e29de91238bc9215e4b474211f5dc76a6b237c912c58c0a29e8",
+        "baselineTokenRunCount": 183,
+        "publishedTokenRunCount": 183,
+        "baselineTokenRunsSha256": "84352dc08bc02ca2ce8aff5830d585bb2975725867fecdf80afef6037220e518",
+        "publishedTokenRunsSha256": "84352dc08bc02ca2ce8aff5830d585bb2975725867fecdf80afef6037220e518",
+        "equal": true
+      },
+      {
+        "chapter": "2a",
+        "notebook": "2a - Workshop (Setup) - Code Execution Requirements.ipynb",
+        "file": "chapters/2a-code-execution-requirements.html",
+        "sourceCell": 7,
+        "codeCellIndex": 2,
+        "sourceSha256": "f4c5530e57669b2b0bc197179a1269117ae23dc4dc15b7e22841fd53bfbf0db9",
+        "baselineTokenRunCount": 47,
+        "publishedTokenRunCount": 47,
+        "baselineTokenRunsSha256": "cd3f43bc1c513bbdda8e5732e8a9e9b2f12f34478f716248f8a1b3c7cf834dae",
+        "publishedTokenRunsSha256": "cd3f43bc1c513bbdda8e5732e8a9e9b2f12f34478f716248f8a1b3c7cf834dae",
+        "equal": true
+      },
+      {
+        "chapter": "2a",
+        "notebook": "2a - Workshop (Setup) - Code Execution Requirements.ipynb",
+        "file": "chapters/2a-code-execution-requirements.html",
+        "sourceCell": 9,
+        "codeCellIndex": 3,
+        "sourceSha256": "b5d4043c806127ec2dabe9ebe456ad5398d78c964f24e46f77e9bb2fb117fb0d",
+        "baselineTokenRunCount": 204,
+        "publishedTokenRunCount": 204,
+        "baselineTokenRunsSha256": "c9f42127bfa6e6c776d5b51a4b7bcfb5006bcd974ace7dd9945448749fbe33ce",
+        "publishedTokenRunsSha256": "c9f42127bfa6e6c776d5b51a4b7bcfb5006bcd974ace7dd9945448749fbe33ce",
+        "equal": true
+      },
+      {
+        "chapter": "3a",
+        "notebook": "3a - Workshop (AI Extensions) - Simple Decision Prompts.ipynb",
+        "file": "chapters/3a-simple-decision-prompts.html",
+        "sourceCell": 4,
+        "codeCellIndex": 0,
+        "sourceSha256": "56a8ac52ce4f4c3f12a4642a22b0b2ce28e001f4d678ef537279c9f30013e5b1",
+        "baselineTokenRunCount": 192,
+        "publishedTokenRunCount": 192,
+        "baselineTokenRunsSha256": "ac4ddf8c40e9f108ba673a869ef77ce5e7ad0dc9fd9ca218e6fbb6898c5acc92",
+        "publishedTokenRunsSha256": "ac4ddf8c40e9f108ba673a869ef77ce5e7ad0dc9fd9ca218e6fbb6898c5acc92",
+        "equal": true
+      },
+      {
+        "chapter": "3a",
+        "notebook": "3a - Workshop (AI Extensions) - Simple Decision Prompts.ipynb",
+        "file": "chapters/3a-simple-decision-prompts.html",
+        "sourceCell": 5,
+        "codeCellIndex": 1,
+        "sourceSha256": "ec855dcdb2c10a4571cdddae1449d42c82492d20106c0b235b3279b7b5ce0288",
+        "baselineTokenRunCount": 223,
+        "publishedTokenRunCount": 223,
+        "baselineTokenRunsSha256": "4c62e7b2c80c9220c244065578ad2ce16115f1acf1feb3c978be52e8e352bd43",
+        "publishedTokenRunsSha256": "4c62e7b2c80c9220c244065578ad2ce16115f1acf1feb3c978be52e8e352bd43",
+        "equal": true
+      },
+      {
+        "chapter": "3a",
+        "notebook": "3a - Workshop (AI Extensions) - Simple Decision Prompts.ipynb",
+        "file": "chapters/3a-simple-decision-prompts.html",
+        "sourceCell": 8,
+        "codeCellIndex": 2,
+        "sourceSha256": "baf4fcb87d8dc4721c06cf42f4924f5d6b65f9b7af4325c0cf64127c81f955ef",
+        "baselineTokenRunCount": 116,
+        "publishedTokenRunCount": 116,
+        "baselineTokenRunsSha256": "bc82813e51cc211dd4e8780fb1af3f6864141361bef889a2cea076307ab2ba70",
+        "publishedTokenRunsSha256": "bc82813e51cc211dd4e8780fb1af3f6864141361bef889a2cea076307ab2ba70",
+        "equal": true
+      },
+      {
+        "chapter": "3a",
+        "notebook": "3a - Workshop (AI Extensions) - Simple Decision Prompts.ipynb",
+        "file": "chapters/3a-simple-decision-prompts.html",
+        "sourceCell": 11,
+        "codeCellIndex": 3,
+        "sourceSha256": "d2bb68de4dfbe54922a6ccc52804a4d20f66fb9ed4be9d43b3d8c3b1fce0bc5e",
+        "baselineTokenRunCount": 32,
+        "publishedTokenRunCount": 32,
+        "baselineTokenRunsSha256": "25380440b7153c6f1f23b11fc1eb9775a8377849a52c4246f69fe7b00b9be725",
+        "publishedTokenRunsSha256": "25380440b7153c6f1f23b11fc1eb9775a8377849a52c4246f69fe7b00b9be725",
+        "equal": true
+      },
+      {
+        "chapter": "3a",
+        "notebook": "3a - Workshop (AI Extensions) - Simple Decision Prompts.ipynb",
+        "file": "chapters/3a-simple-decision-prompts.html",
+        "sourceCell": 14,
+        "codeCellIndex": 4,
+        "sourceSha256": "4efcbbe616e00aa6138aa53601f3a2f3c20c6bd3927bf4da7b4900e544467ca5",
+        "baselineTokenRunCount": 156,
+        "publishedTokenRunCount": 156,
+        "baselineTokenRunsSha256": "d0d86f0bc62cc9c02e8a8c741ca7ac82c1178ca3a73f96b6a35aa7504257d1ad",
+        "publishedTokenRunsSha256": "d0d86f0bc62cc9c02e8a8c741ca7ac82c1178ca3a73f96b6a35aa7504257d1ad",
+        "equal": true
+      },
+      {
+        "chapter": "3a",
+        "notebook": "3a - Workshop (AI Extensions) - Simple Decision Prompts.ipynb",
+        "file": "chapters/3a-simple-decision-prompts.html",
+        "sourceCell": 18,
+        "codeCellIndex": 5,
+        "sourceSha256": "a380b9bd66a85bb8a8ab776b46e1a16306d2eaeb67e9fa2d297dc7682fbaeeac",
+        "baselineTokenRunCount": 156,
+        "publishedTokenRunCount": 156,
+        "baselineTokenRunsSha256": "e97a9db46d3a78113dfd8d8c29bac412c03a0e6386e3dc0f0e65405ba2671d91",
+        "publishedTokenRunsSha256": "e97a9db46d3a78113dfd8d8c29bac412c03a0e6386e3dc0f0e65405ba2671d91",
+        "equal": true
+      },
+      {
+        "chapter": "3a",
+        "notebook": "3a - Workshop (AI Extensions) - Simple Decision Prompts.ipynb",
+        "file": "chapters/3a-simple-decision-prompts.html",
+        "sourceCell": 21,
+        "codeCellIndex": 6,
+        "sourceSha256": "7721f4c45dcee348586b1f07ae5f46bbc4b5cbd05e1ef084fc787b023c0b5d5c",
+        "baselineTokenRunCount": 462,
+        "publishedTokenRunCount": 462,
+        "baselineTokenRunsSha256": "bc0b3b74ef2206a6f3ed69b3e8576ba64cad84533823e7a9bc28db209b63143e",
+        "publishedTokenRunsSha256": "bc0b3b74ef2206a6f3ed69b3e8576ba64cad84533823e7a9bc28db209b63143e",
+        "equal": true
+      },
+      {
+        "chapter": "3a",
+        "notebook": "3a - Workshop (AI Extensions) - Simple Decision Prompts.ipynb",
+        "file": "chapters/3a-simple-decision-prompts.html",
+        "sourceCell": 25,
+        "codeCellIndex": 7,
+        "sourceSha256": "021a258edd7d9ca5b373584c2f641e601ad2ad110809ecd3de4a9e76cb81cc52",
+        "baselineTokenRunCount": 1146,
+        "publishedTokenRunCount": 1146,
+        "baselineTokenRunsSha256": "201529420d0037a1c19d994bf4d9d9c549ca1d02c5b6616e9fa556da228bfc9a",
+        "publishedTokenRunsSha256": "201529420d0037a1c19d994bf4d9d9c549ca1d02c5b6616e9fa556da228bfc9a",
+        "equal": true
+      },
+      {
+        "chapter": "3b",
+        "notebook": "3b - Workshop (AI Extensions) - Decisions with Chat Completions & Responses APIs.ipynb",
+        "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+        "sourceCell": 6,
+        "codeCellIndex": 0,
+        "sourceSha256": "c3d43e116e62b37bbb157d5a4888583b559072d494944e16e38ac1eb2e847dbf",
+        "baselineTokenRunCount": 193,
+        "publishedTokenRunCount": 193,
+        "baselineTokenRunsSha256": "ceee3e6484cb2d3008a82bc5fe9cd5ec40f4da4f7e45b0b9b099661b63615298",
+        "publishedTokenRunsSha256": "ceee3e6484cb2d3008a82bc5fe9cd5ec40f4da4f7e45b0b9b099661b63615298",
+        "equal": true
+      },
+      {
+        "chapter": "3b",
+        "notebook": "3b - Workshop (AI Extensions) - Decisions with Chat Completions & Responses APIs.ipynb",
+        "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+        "sourceCell": 7,
+        "codeCellIndex": 1,
+        "sourceSha256": "5703d5943ba1cabce7be4f2ff372634fdc3977e0c7e05ea5365e2515448dc4db",
+        "baselineTokenRunCount": 218,
+        "publishedTokenRunCount": 218,
+        "baselineTokenRunsSha256": "28c9552609e26de593303290d7ea0798a57035b1fa7a4f9644f1cde91865273f",
+        "publishedTokenRunsSha256": "28c9552609e26de593303290d7ea0798a57035b1fa7a4f9644f1cde91865273f",
+        "equal": true
+      },
+      {
+        "chapter": "3b",
+        "notebook": "3b - Workshop (AI Extensions) - Decisions with Chat Completions & Responses APIs.ipynb",
+        "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+        "sourceCell": 10,
+        "codeCellIndex": 2,
+        "sourceSha256": "c0d254140775fc17834e164d5a17a157ccfd14332be76466188eb8406d9f6625",
+        "baselineTokenRunCount": 242,
+        "publishedTokenRunCount": 242,
+        "baselineTokenRunsSha256": "9afe3701eb52bdf066e19defe6a3c9d1d679e3f2035e5ccb266daca0de05bfe9",
+        "publishedTokenRunsSha256": "9afe3701eb52bdf066e19defe6a3c9d1d679e3f2035e5ccb266daca0de05bfe9",
+        "equal": true
+      },
+      {
+        "chapter": "3b",
+        "notebook": "3b - Workshop (AI Extensions) - Decisions with Chat Completions & Responses APIs.ipynb",
+        "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+        "sourceCell": 13,
+        "codeCellIndex": 3,
+        "sourceSha256": "92be19571c9d82dd07da7d538d5ee3e7b8f19b9c036ee2a7698a01cacd6522fc",
+        "baselineTokenRunCount": 450,
+        "publishedTokenRunCount": 450,
+        "baselineTokenRunsSha256": "e1471a62f39731314bd76fc16e232d065fb7aab2c7740ef47659b78abe50ea0d",
+        "publishedTokenRunsSha256": "e1471a62f39731314bd76fc16e232d065fb7aab2c7740ef47659b78abe50ea0d",
+        "equal": true
+      },
+      {
+        "chapter": "3b",
+        "notebook": "3b - Workshop (AI Extensions) - Decisions with Chat Completions & Responses APIs.ipynb",
+        "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+        "sourceCell": 15,
+        "codeCellIndex": 4,
+        "sourceSha256": "9cb682cd6e41cd7e2fc827a22e30475efe1f3475d891807d23cb88e80270903c",
+        "baselineTokenRunCount": 167,
+        "publishedTokenRunCount": 167,
+        "baselineTokenRunsSha256": "eea72aa83b24bfd32f2861949c2a8da6667e21a85b79bc797622cd1fcfd939ee",
+        "publishedTokenRunsSha256": "eea72aa83b24bfd32f2861949c2a8da6667e21a85b79bc797622cd1fcfd939ee",
+        "equal": true
+      },
+      {
+        "chapter": "3b",
+        "notebook": "3b - Workshop (AI Extensions) - Decisions with Chat Completions & Responses APIs.ipynb",
+        "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+        "sourceCell": 19,
+        "codeCellIndex": 5,
+        "sourceSha256": "7c76be40297f755f42beb7f496eb04a6999687f01731651349631fe2ef0d8dac",
+        "baselineTokenRunCount": 1209,
+        "publishedTokenRunCount": 1209,
+        "baselineTokenRunsSha256": "f8bb37bf380dca84868be40322f52fd43c9b975c11f6e98d45a267eb759205aa",
+        "publishedTokenRunsSha256": "f8bb37bf380dca84868be40322f52fd43c9b975c11f6e98d45a267eb759205aa",
+        "equal": true
+      },
+      {
+        "chapter": "3b",
+        "notebook": "3b - Workshop (AI Extensions) - Decisions with Chat Completions & Responses APIs.ipynb",
+        "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+        "sourceCell": 21,
+        "codeCellIndex": 6,
+        "sourceSha256": "3bd45ea44c952e363d0c22b1a3a899aeb6ffaa06b9e3d65c313067c0b805b6a8",
+        "baselineTokenRunCount": 166,
+        "publishedTokenRunCount": 166,
+        "baselineTokenRunsSha256": "10bc1a68db8aa71df6970247842b9b33f32d77ddef37381dfea6493b4e34c1e1",
+        "publishedTokenRunsSha256": "10bc1a68db8aa71df6970247842b9b33f32d77ddef37381dfea6493b4e34c1e1",
+        "equal": true
+      },
+      {
+        "chapter": "3b",
+        "notebook": "3b - Workshop (AI Extensions) - Decisions with Chat Completions & Responses APIs.ipynb",
+        "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+        "sourceCell": 25,
+        "codeCellIndex": 7,
+        "sourceSha256": "9230056fc167af1e19b0d726d889b02e7eb1e4cdde16b87b0d9f652404849280",
+        "baselineTokenRunCount": 84,
+        "publishedTokenRunCount": 84,
+        "baselineTokenRunsSha256": "c30cc872259b08f85be52fea42a7ad6312114ca55fd16d42a78363c186bb9934",
+        "publishedTokenRunsSha256": "c30cc872259b08f85be52fea42a7ad6312114ca55fd16d42a78363c186bb9934",
+        "equal": true
+      },
+      {
+        "chapter": "3b",
+        "notebook": "3b - Workshop (AI Extensions) - Decisions with Chat Completions & Responses APIs.ipynb",
+        "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+        "sourceCell": 27,
+        "codeCellIndex": 8,
+        "sourceSha256": "f0a524b211a2af9404f70d4f34d33a2027ead3e922510f7640c0f5b7d199cb34",
+        "baselineTokenRunCount": 84,
+        "publishedTokenRunCount": 84,
+        "baselineTokenRunsSha256": "10d41d31b1711d6f3f93ed607122a73d147a1fb4f1720748e6a3e7c02f347ea6",
+        "publishedTokenRunsSha256": "10d41d31b1711d6f3f93ed607122a73d147a1fb4f1720748e6a3e7c02f347ea6",
+        "equal": true
+      },
+      {
+        "chapter": "3b",
+        "notebook": "3b - Workshop (AI Extensions) - Decisions with Chat Completions & Responses APIs.ipynb",
+        "file": "chapters/3b-decisions-with-chat-completions-and-responses-apis.html",
+        "sourceCell": 29,
+        "codeCellIndex": 9,
+        "sourceSha256": "1afddba9e52b4ebaa368db22a6fc07b07885317f56db1b2cc3b62dc76ead73e8",
+        "baselineTokenRunCount": 157,
+        "publishedTokenRunCount": 157,
+        "baselineTokenRunsSha256": "93dcae08e4802ac1ccc31213310f56890924d6fc2b98c071cbb7e7c2cee09818",
+        "publishedTokenRunsSha256": "93dcae08e4802ac1ccc31213310f56890924d6fc2b98c071cbb7e7c2cee09818",
+        "equal": true
+      },
+      {
+        "chapter": "3c",
+        "notebook": "3c - Workshop (AI Extensions) - Decisions with Reusable Prompts and Native .NET Functions.ipynb",
+        "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+        "sourceCell": 5,
+        "codeCellIndex": 0,
+        "sourceSha256": "c3d43e116e62b37bbb157d5a4888583b559072d494944e16e38ac1eb2e847dbf",
+        "baselineTokenRunCount": 193,
+        "publishedTokenRunCount": 193,
+        "baselineTokenRunsSha256": "ceee3e6484cb2d3008a82bc5fe9cd5ec40f4da4f7e45b0b9b099661b63615298",
+        "publishedTokenRunsSha256": "ceee3e6484cb2d3008a82bc5fe9cd5ec40f4da4f7e45b0b9b099661b63615298",
+        "equal": true
+      },
+      {
+        "chapter": "3c",
+        "notebook": "3c - Workshop (AI Extensions) - Decisions with Reusable Prompts and Native .NET Functions.ipynb",
+        "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+        "sourceCell": 6,
+        "codeCellIndex": 1,
+        "sourceSha256": "e3bc6fcbdf5aaf52eb24e2361251aec1f4718c8ae78b2ce1694407eda3cef3f9",
+        "baselineTokenRunCount": 672,
+        "publishedTokenRunCount": 672,
+        "baselineTokenRunsSha256": "55ebdaa065c8b237fbdaea6ecd7594ab5696bd9081fb00aab91ea4c57ce558e2",
+        "publishedTokenRunsSha256": "55ebdaa065c8b237fbdaea6ecd7594ab5696bd9081fb00aab91ea4c57ce558e2",
+        "equal": true
+      },
+      {
+        "chapter": "3c",
+        "notebook": "3c - Workshop (AI Extensions) - Decisions with Reusable Prompts and Native .NET Functions.ipynb",
+        "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+        "sourceCell": 10,
+        "codeCellIndex": 2,
+        "sourceSha256": "a8c1cc6da728e554e869570d65904672a7b1197ff092a4a392106a42840d3069",
+        "baselineTokenRunCount": 333,
+        "publishedTokenRunCount": 333,
+        "baselineTokenRunsSha256": "65b0ca7546e4de96249e99afaf9ce0aacb1278dbb90351addbe9ab12e7b6406e",
+        "publishedTokenRunsSha256": "65b0ca7546e4de96249e99afaf9ce0aacb1278dbb90351addbe9ab12e7b6406e",
+        "equal": true
+      },
+      {
+        "chapter": "3c",
+        "notebook": "3c - Workshop (AI Extensions) - Decisions with Reusable Prompts and Native .NET Functions.ipynb",
+        "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+        "sourceCell": 14,
+        "codeCellIndex": 3,
+        "sourceSha256": "c6252e777f97ba44fd6c076fde18231bf811303ddc3e6af23293c6d11b66a0e9",
+        "baselineTokenRunCount": 473,
+        "publishedTokenRunCount": 473,
+        "baselineTokenRunsSha256": "601c0897f4fc66217ef39e875f3ba69b632b6c07040f81ebb70551f3433fdf81",
+        "publishedTokenRunsSha256": "601c0897f4fc66217ef39e875f3ba69b632b6c07040f81ebb70551f3433fdf81",
+        "equal": true
+      },
+      {
+        "chapter": "3c",
+        "notebook": "3c - Workshop (AI Extensions) - Decisions with Reusable Prompts and Native .NET Functions.ipynb",
+        "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+        "sourceCell": 16,
+        "codeCellIndex": 4,
+        "sourceSha256": "c464d5fe294842e9f62c1fb22e6b5f7b1e81a395af8aa825cc92cea184ab84cf",
+        "baselineTokenRunCount": 53,
+        "publishedTokenRunCount": 53,
+        "baselineTokenRunsSha256": "f645abfc73736e10fde40d2db0a4d532faa06ee7eb8d22395a6dc02c30f22cfa",
+        "publishedTokenRunsSha256": "f645abfc73736e10fde40d2db0a4d532faa06ee7eb8d22395a6dc02c30f22cfa",
+        "equal": true
+      },
+      {
+        "chapter": "3c",
+        "notebook": "3c - Workshop (AI Extensions) - Decisions with Reusable Prompts and Native .NET Functions.ipynb",
+        "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+        "sourceCell": 19,
+        "codeCellIndex": 5,
+        "sourceSha256": "2382417bc1cee5c747ef3a5d3177069b93526a7cfd08f2eb5589a3ed53bb0771",
+        "baselineTokenRunCount": 683,
+        "publishedTokenRunCount": 683,
+        "baselineTokenRunsSha256": "acac91b65cfdc57e6517afc9c09bad9cab9e9ed1198f5c3e18dcb851c168860d",
+        "publishedTokenRunsSha256": "acac91b65cfdc57e6517afc9c09bad9cab9e9ed1198f5c3e18dcb851c168860d",
+        "equal": true
+      },
+      {
+        "chapter": "3c",
+        "notebook": "3c - Workshop (AI Extensions) - Decisions with Reusable Prompts and Native .NET Functions.ipynb",
+        "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+        "sourceCell": 22,
+        "codeCellIndex": 6,
+        "sourceSha256": "c4e3270db07b6096292227966634bf318156a0a92837285dca372461975eed5d",
+        "baselineTokenRunCount": 80,
+        "publishedTokenRunCount": 80,
+        "baselineTokenRunsSha256": "00e505900ef534c2ea6087585bc6e0d961223b7fc7fd279f9dd73f48b1656b8c",
+        "publishedTokenRunsSha256": "00e505900ef534c2ea6087585bc6e0d961223b7fc7fd279f9dd73f48b1656b8c",
+        "equal": true
+      },
+      {
+        "chapter": "3c",
+        "notebook": "3c - Workshop (AI Extensions) - Decisions with Reusable Prompts and Native .NET Functions.ipynb",
+        "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+        "sourceCell": 25,
+        "codeCellIndex": 7,
+        "sourceSha256": "badc2a99e083cca6e52df0ab36650168986cba8f83f0f71e0b4dbe5ff38378b6",
+        "baselineTokenRunCount": 144,
+        "publishedTokenRunCount": 144,
+        "baselineTokenRunsSha256": "39607489656e20c7a39ed2de94569b0d3fa8e5bc4b3770c9cbd575bb6c2a00cf",
+        "publishedTokenRunsSha256": "39607489656e20c7a39ed2de94569b0d3fa8e5bc4b3770c9cbd575bb6c2a00cf",
+        "equal": true
+      },
+      {
+        "chapter": "3c",
+        "notebook": "3c - Workshop (AI Extensions) - Decisions with Reusable Prompts and Native .NET Functions.ipynb",
+        "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+        "sourceCell": 29,
+        "codeCellIndex": 8,
+        "sourceSha256": "add22958c25e7598a164d6ff5c727dac5a68d4ad6ac1b7be9c1f17ad5b7c30ac",
+        "baselineTokenRunCount": 644,
+        "publishedTokenRunCount": 644,
+        "baselineTokenRunsSha256": "f7a81b83e2bf4849d4b88a9e5518f1cca98f2e99c898547b76d8acc2fbafc16f",
+        "publishedTokenRunsSha256": "f7a81b83e2bf4849d4b88a9e5518f1cca98f2e99c898547b76d8acc2fbafc16f",
+        "equal": true
+      },
+      {
+        "chapter": "3c",
+        "notebook": "3c - Workshop (AI Extensions) - Decisions with Reusable Prompts and Native .NET Functions.ipynb",
+        "file": "chapters/3c-decisions-with-reusable-prompts-and-native-net-functions.html",
+        "sourceCell": 31,
+        "codeCellIndex": 9,
+        "sourceSha256": "487be3f77fc2cda8e338ac67e53ef66bff7cc9d10717b7d4c77b6a9d48bc8392",
+        "baselineTokenRunCount": 97,
+        "publishedTokenRunCount": 97,
+        "baselineTokenRunsSha256": "0111545d7b6ae1b01d5b71ccb0051299da3d330f2f11578c407a9eaa29fe2ab6",
+        "publishedTokenRunsSha256": "0111545d7b6ae1b01d5b71ccb0051299da3d330f2f11578c407a9eaa29fe2ab6",
+        "equal": true
+      },
+      {
+        "chapter": "3d",
+        "notebook": "3d - Workshop (AI Extensions) - Private AI Decision Intelligence.ipynb",
+        "file": "chapters/3d-private-ai-decision-intelligence.html",
+        "sourceCell": 9,
+        "codeCellIndex": 0,
+        "sourceSha256": "365514b01aef879e063d9e7284708d9945c53a04f15f78c2cc6229a332fb065e",
+        "baselineTokenRunCount": 178,
+        "publishedTokenRunCount": 178,
+        "baselineTokenRunsSha256": "f7887a9d31565f4461cecf6dc6938981c2792e0daf88ec830d3369fc218b3a63",
+        "publishedTokenRunsSha256": "f7887a9d31565f4461cecf6dc6938981c2792e0daf88ec830d3369fc218b3a63",
+        "equal": true
+      },
+      {
+        "chapter": "3d",
+        "notebook": "3d - Workshop (AI Extensions) - Private AI Decision Intelligence.ipynb",
+        "file": "chapters/3d-private-ai-decision-intelligence.html",
+        "sourceCell": 10,
+        "codeCellIndex": 1,
+        "sourceSha256": "1f3207ed80244b6c2a9b18f740e2d4d5a7fb602b8253e8d8365f1342be71fbd6",
+        "baselineTokenRunCount": 123,
+        "publishedTokenRunCount": 123,
+        "baselineTokenRunsSha256": "d87c9f65aab2805e2c1d9b5505fb9059d6025921ec092a4515050003d1b28ca4",
+        "publishedTokenRunsSha256": "d87c9f65aab2805e2c1d9b5505fb9059d6025921ec092a4515050003d1b28ca4",
+        "equal": true
+      },
+      {
+        "chapter": "3d",
+        "notebook": "3d - Workshop (AI Extensions) - Private AI Decision Intelligence.ipynb",
+        "file": "chapters/3d-private-ai-decision-intelligence.html",
+        "sourceCell": 13,
+        "codeCellIndex": 2,
+        "sourceSha256": "e3edeb55ca73bd4095f1173c21f05dc3ba1f31f9295863932db5f544587d52d3",
+        "baselineTokenRunCount": 530,
+        "publishedTokenRunCount": 530,
+        "baselineTokenRunsSha256": "882203b64003df5dd92189ab27a4489c9c04e4f4ac9e35ffcd31dbf627c3512e",
+        "publishedTokenRunsSha256": "882203b64003df5dd92189ab27a4489c9c04e4f4ac9e35ffcd31dbf627c3512e",
+        "equal": true
+      },
+      {
+        "chapter": "3d",
+        "notebook": "3d - Workshop (AI Extensions) - Private AI Decision Intelligence.ipynb",
+        "file": "chapters/3d-private-ai-decision-intelligence.html",
+        "sourceCell": 17,
+        "codeCellIndex": 3,
+        "sourceSha256": "a7238ebf5b14473ad1a543b6c9c1572da5a6d7ad33acc08b352453fd85674a35",
+        "baselineTokenRunCount": 905,
+        "publishedTokenRunCount": 905,
+        "baselineTokenRunsSha256": "1155a702d8a7b93777ce3846471d7b84577a5cba73d484b11e1f715110bc8190",
+        "publishedTokenRunsSha256": "1155a702d8a7b93777ce3846471d7b84577a5cba73d484b11e1f715110bc8190",
+        "equal": true
+      },
+      {
+        "chapter": "3d",
+        "notebook": "3d - Workshop (AI Extensions) - Private AI Decision Intelligence.ipynb",
+        "file": "chapters/3d-private-ai-decision-intelligence.html",
+        "sourceCell": 28,
+        "codeCellIndex": 4,
+        "sourceSha256": "1e2fe6c8040390ad4476e5cb13b503d8a8c84a1c5d9e42e2e4d16f3c3351c49d",
+        "baselineTokenRunCount": 607,
+        "publishedTokenRunCount": 607,
+        "baselineTokenRunsSha256": "43fb2141388d4d6855c44ec5dd8b607c4445808abe292fac7b47aff7ae9f425f",
+        "publishedTokenRunsSha256": "43fb2141388d4d6855c44ec5dd8b607c4445808abe292fac7b47aff7ae9f425f",
+        "equal": true
+      },
+      {
+        "chapter": "3d",
+        "notebook": "3d - Workshop (AI Extensions) - Private AI Decision Intelligence.ipynb",
+        "file": "chapters/3d-private-ai-decision-intelligence.html",
+        "sourceCell": 31,
+        "codeCellIndex": 5,
+        "sourceSha256": "5f9e538979dbcaf4079025ec961fce7c6d346f2855e1aeb5b7e90b2e2938da2e",
+        "baselineTokenRunCount": 1223,
+        "publishedTokenRunCount": 1223,
+        "baselineTokenRunsSha256": "807273fbe446f9850fc18fa7447bf83404ef09477bbbf28bc19bacf12f7be84b",
+        "publishedTokenRunsSha256": "807273fbe446f9850fc18fa7447bf83404ef09477bbbf28bc19bacf12f7be84b",
+        "equal": true
+      },
+      {
+        "chapter": "3d",
+        "notebook": "3d - Workshop (AI Extensions) - Private AI Decision Intelligence.ipynb",
+        "file": "chapters/3d-private-ai-decision-intelligence.html",
+        "sourceCell": 33,
+        "codeCellIndex": 6,
+        "sourceSha256": "947e9e54eb5d588c5150c88ec0a4eb7b99b0160a9d38540acfa0d19bf57496a9",
+        "baselineTokenRunCount": 1428,
+        "publishedTokenRunCount": 1428,
+        "baselineTokenRunsSha256": "d447add15126458019ec83dede77bd32d68431ed52dc7fbb8da137c17b5215fa",
+        "publishedTokenRunsSha256": "d447add15126458019ec83dede77bd32d68431ed52dc7fbb8da137c17b5215fa",
+        "equal": true
+      },
+      {
+        "chapter": "3d",
+        "notebook": "3d - Workshop (AI Extensions) - Private AI Decision Intelligence.ipynb",
+        "file": "chapters/3d-private-ai-decision-intelligence.html",
+        "sourceCell": 37,
+        "codeCellIndex": 7,
+        "sourceSha256": "4ae07b1ccb382189a2f55524366942c221230d446c9733fdabb6292ae03c2f8d",
+        "baselineTokenRunCount": 237,
+        "publishedTokenRunCount": 237,
+        "baselineTokenRunsSha256": "61be1ec4dbfc0ed23eb1870cb0df20997170196c94dc787dc7e72869a124ddf8",
+        "publishedTokenRunsSha256": "61be1ec4dbfc0ed23eb1870cb0df20997170196c94dc787dc7e72869a124ddf8",
+        "equal": true
+      },
+      {
+        "chapter": "3d",
+        "notebook": "3d - Workshop (AI Extensions) - Private AI Decision Intelligence.ipynb",
+        "file": "chapters/3d-private-ai-decision-intelligence.html",
+        "sourceCell": 40,
+        "codeCellIndex": 8,
+        "sourceSha256": "fcaca9b943df3cd08d25b8e8d1de242186940b41d93ace2b90638df3baad0b86",
+        "baselineTokenRunCount": 438,
+        "publishedTokenRunCount": 438,
+        "baselineTokenRunsSha256": "b64a8dc7f2068dbdb5739e2cf4a4f0eaa1454fc75eefea32074b8151177b9b14",
+        "publishedTokenRunsSha256": "b64a8dc7f2068dbdb5739e2cf4a4f0eaa1454fc75eefea32074b8151177b9b14",
+        "equal": true
+      },
+      {
+        "chapter": "4x",
+        "notebook": "4x - Workshop (AI Extensions) - Premortem (What-If) Decision Analysis.ipynb",
+        "file": "chapters/4x-premortem-what-if-decision-analysis.html",
+        "sourceCell": 15,
+        "codeCellIndex": 0,
+        "sourceSha256": "fc9726fa1dd981ac7e9284ca09a1f49915e93b1f66d81e3f1e283968ecc4b541",
+        "baselineTokenRunCount": 171,
+        "publishedTokenRunCount": 171,
+        "baselineTokenRunsSha256": "cbb1253b42e186e95779d675f73758d1d7a11abb12f365a99ede00025158262e",
+        "publishedTokenRunsSha256": "cbb1253b42e186e95779d675f73758d1d7a11abb12f365a99ede00025158262e",
+        "equal": true
+      },
+      {
+        "chapter": "4x",
+        "notebook": "4x - Workshop (AI Extensions) - Premortem (What-If) Decision Analysis.ipynb",
+        "file": "chapters/4x-premortem-what-if-decision-analysis.html",
+        "sourceCell": 16,
+        "codeCellIndex": 1,
+        "sourceSha256": "9b5dc405a976885d3a0b685aae7df9e66a45f2939a936ec7144e29663e11dd6e",
+        "baselineTokenRunCount": 257,
+        "publishedTokenRunCount": 257,
+        "baselineTokenRunsSha256": "cbd18a1f789a4c50157cbf007aebca2ebaa798d35de4491dc6ded0db2233637f",
+        "publishedTokenRunsSha256": "cbd18a1f789a4c50157cbf007aebca2ebaa798d35de4491dc6ded0db2233637f",
+        "equal": true
+      },
+      {
+        "chapter": "4x",
+        "notebook": "4x - Workshop (AI Extensions) - Premortem (What-If) Decision Analysis.ipynb",
+        "file": "chapters/4x-premortem-what-if-decision-analysis.html",
+        "sourceCell": 20,
+        "codeCellIndex": 2,
+        "sourceSha256": "32fa5fc769cfc7a0f2918c2e7e56ad94744e4e947f97640dc03001decde144c2",
+        "baselineTokenRunCount": 1039,
+        "publishedTokenRunCount": 1039,
+        "baselineTokenRunsSha256": "e5051e06f8167917843fbc4ff0d3782989f63c95f9b3d0451d004b2c798b8b77",
+        "publishedTokenRunsSha256": "e5051e06f8167917843fbc4ff0d3782989f63c95f9b3d0451d004b2c798b8b77",
+        "equal": true
+      },
+      {
+        "chapter": "4x",
+        "notebook": "4x - Workshop (AI Extensions) - Premortem (What-If) Decision Analysis.ipynb",
+        "file": "chapters/4x-premortem-what-if-decision-analysis.html",
+        "sourceCell": 23,
+        "codeCellIndex": 3,
+        "sourceSha256": "e13ea0e8caf25302c7f50e4c41a197aa46a67646d5a48c97f3678269ce37d09b",
+        "baselineTokenRunCount": 409,
+        "publishedTokenRunCount": 409,
+        "baselineTokenRunsSha256": "e3ea0d53a6344fc2124dd262e3bbc2600e7107772a010d758cb31104db6970dc",
+        "publishedTokenRunsSha256": "e3ea0d53a6344fc2124dd262e3bbc2600e7107772a010d758cb31104db6970dc",
+        "equal": true
+      },
+      {
+        "chapter": "4x",
+        "notebook": "4x - Workshop (AI Extensions) - Premortem (What-If) Decision Analysis.ipynb",
+        "file": "chapters/4x-premortem-what-if-decision-analysis.html",
+        "sourceCell": 29,
+        "codeCellIndex": 4,
+        "sourceSha256": "63dfe33e7478b6ed46119bd9f77eb222c74bab63fc88ea9e69f89fee3b5e8d61",
+        "baselineTokenRunCount": 1698,
+        "publishedTokenRunCount": 1698,
+        "baselineTokenRunsSha256": "241155148afdf7d92f5467e64705241a0840c394745229087ddd314c064ebe2f",
+        "publishedTokenRunsSha256": "241155148afdf7d92f5467e64705241a0840c394745229087ddd314c064ebe2f",
+        "equal": true
+      },
+      {
+        "chapter": "4a",
+        "notebook": "4a - Decision Framing - Six Thinking Hats.ipynb",
+        "file": "chapters/4a-six-thinking-hats.html",
+        "sourceCell": 3,
+        "codeCellIndex": 0,
+        "sourceSha256": "4bf128ccb5c1b043ab078480684f24c49f2e791878efc0d998eb82af053d49a7",
+        "baselineTokenRunCount": 187,
+        "publishedTokenRunCount": 187,
+        "baselineTokenRunsSha256": "fdc5c03cff75d39913044062d5c77388fc22a0e93e7aafd059149d51664eb0c3",
+        "publishedTokenRunsSha256": "fdc5c03cff75d39913044062d5c77388fc22a0e93e7aafd059149d51664eb0c3",
+        "equal": true
+      },
+      {
+        "chapter": "4a",
+        "notebook": "4a - Decision Framing - Six Thinking Hats.ipynb",
+        "file": "chapters/4a-six-thinking-hats.html",
+        "sourceCell": 4,
+        "codeCellIndex": 1,
+        "sourceSha256": "14ab34ba08f42cc82cb96499540a2962227a1196db91362d9c46db6189ea3909",
+        "baselineTokenRunCount": 863,
+        "publishedTokenRunCount": 863,
+        "baselineTokenRunsSha256": "f0f5b7dc52209cb2b1432b7a0b0ed109dcd2d316d83049f9a492dd6eeb467e43",
+        "publishedTokenRunsSha256": "f0f5b7dc52209cb2b1432b7a0b0ed109dcd2d316d83049f9a492dd6eeb467e43",
+        "equal": true
+      },
+      {
+        "chapter": "4a",
+        "notebook": "4a - Decision Framing - Six Thinking Hats.ipynb",
+        "file": "chapters/4a-six-thinking-hats.html",
+        "sourceCell": 8,
+        "codeCellIndex": 2,
+        "sourceSha256": "6e6655dba6e71288a019de8ea7932eaf7bb308b8cb61157e0e5acfc33094b4aa",
+        "baselineTokenRunCount": 209,
+        "publishedTokenRunCount": 209,
+        "baselineTokenRunsSha256": "cc094a76b65aef182f55c7443030a1ca967172d3ce5dbfe6ea3e5f20153bb71a",
+        "publishedTokenRunsSha256": "cc094a76b65aef182f55c7443030a1ca967172d3ce5dbfe6ea3e5f20153bb71a",
+        "equal": true
+      },
+      {
+        "chapter": "4a",
+        "notebook": "4a - Decision Framing - Six Thinking Hats.ipynb",
+        "file": "chapters/4a-six-thinking-hats.html",
+        "sourceCell": 10,
+        "codeCellIndex": 3,
+        "sourceSha256": "0f939ad54f0a656cbb3a83cd92c1a6c44cbc3480a335e48b73dcaee9f7a7cf10",
+        "baselineTokenRunCount": 241,
+        "publishedTokenRunCount": 241,
+        "baselineTokenRunsSha256": "265ee92ea240fc5741ff600c037acf0dce0344b2f73a1062e120a4c2a2e94a02",
+        "publishedTokenRunsSha256": "265ee92ea240fc5741ff600c037acf0dce0344b2f73a1062e120a4c2a2e94a02",
+        "equal": true
+      },
+      {
+        "chapter": "4a",
+        "notebook": "4a - Decision Framing - Six Thinking Hats.ipynb",
+        "file": "chapters/4a-six-thinking-hats.html",
+        "sourceCell": 13,
+        "codeCellIndex": 4,
+        "sourceSha256": "a04911109c9000080fda782fa5e2c5d5cb51d68e4888d49599b0dea00b41f28c",
+        "baselineTokenRunCount": 336,
+        "publishedTokenRunCount": 336,
+        "baselineTokenRunsSha256": "24ce82b5d19499947aecf16c0a0d0ba9c4dd3ff05be210d08c4c95a463ef6204",
+        "publishedTokenRunsSha256": "24ce82b5d19499947aecf16c0a0d0ba9c4dd3ff05be210d08c4c95a463ef6204",
+        "equal": true
+      },
+      {
+        "chapter": "5b",
+        "notebook": "5b - Gathering Intelligence - Collective Intelligence.ipynb",
+        "file": "chapters/5b-collective-intelligence.html",
+        "sourceCell": 5,
+        "codeCellIndex": 0,
+        "sourceSha256": "10513408b5142cf983f63968a54a8e43717ee167ca7c662cc28898dda63216fe",
+        "baselineTokenRunCount": 193,
+        "publishedTokenRunCount": 193,
+        "baselineTokenRunsSha256": "78e8ad2870002e76682b2d575c7f89d127d672acc27e6fb0c82156504acf6691",
+        "publishedTokenRunsSha256": "78e8ad2870002e76682b2d575c7f89d127d672acc27e6fb0c82156504acf6691",
+        "equal": true
+      },
+      {
+        "chapter": "5b",
+        "notebook": "5b - Gathering Intelligence - Collective Intelligence.ipynb",
+        "file": "chapters/5b-collective-intelligence.html",
+        "sourceCell": 6,
+        "codeCellIndex": 1,
+        "sourceSha256": "a9803bb3a36710cec57a28d78af981ea566725be2f44282be87a7118a318182d",
+        "baselineTokenRunCount": 246,
+        "publishedTokenRunCount": 246,
+        "baselineTokenRunsSha256": "6522cf48e7b61b8c2c2dd120d5b3f38cc5a859f1eace988935495167749c19da",
+        "publishedTokenRunsSha256": "6522cf48e7b61b8c2c2dd120d5b3f38cc5a859f1eace988935495167749c19da",
+        "equal": true
+      },
+      {
+        "chapter": "5b",
+        "notebook": "5b - Gathering Intelligence - Collective Intelligence.ipynb",
+        "file": "chapters/5b-collective-intelligence.html",
+        "sourceCell": 11,
+        "codeCellIndex": 2,
+        "sourceSha256": "71b1b0ae1c651d241839dcfadf2fbffe9e43e4e7f8764300f40c09313a41db62",
+        "baselineTokenRunCount": 576,
+        "publishedTokenRunCount": 576,
+        "baselineTokenRunsSha256": "769eb771cf75d0b8d593dea267877b96aec1c5814e483f9c0db63f9d98792013",
+        "publishedTokenRunsSha256": "769eb771cf75d0b8d593dea267877b96aec1c5814e483f9c0db63f9d98792013",
+        "equal": true
+      },
+      {
+        "chapter": "5b",
+        "notebook": "5b - Gathering Intelligence - Collective Intelligence.ipynb",
+        "file": "chapters/5b-collective-intelligence.html",
+        "sourceCell": 14,
+        "codeCellIndex": 3,
+        "sourceSha256": "3eeb9b9ce86e37d25186d68456dbdb1afa1ed3db4d6b41db3ce2bd936e56651d",
+        "baselineTokenRunCount": 1224,
+        "publishedTokenRunCount": 1224,
+        "baselineTokenRunsSha256": "5ed27938b202625c76d638c69957bf65b36165cbb0535124afd499f3eafba197",
+        "publishedTokenRunsSha256": "5ed27938b202625c76d638c69957bf65b36165cbb0535124afd499f3eafba197",
+        "equal": true
+      },
+      {
+        "chapter": "5b",
+        "notebook": "5b - Gathering Intelligence - Collective Intelligence.ipynb",
+        "file": "chapters/5b-collective-intelligence.html",
+        "sourceCell": 17,
+        "codeCellIndex": 4,
+        "sourceSha256": "efdf49151e292e26b163c86ee0e6c8911f85b18317dd18c040b4eca3eb6480b9",
+        "baselineTokenRunCount": 440,
+        "publishedTokenRunCount": 440,
+        "baselineTokenRunsSha256": "89345cba989ef83f35a1d4bd54936ecce6ddb2a9db0fbb4c5a13347fca2eae43",
+        "publishedTokenRunsSha256": "89345cba989ef83f35a1d4bd54936ecce6ddb2a9db0fbb4c5a13347fca2eae43",
+        "equal": true
+      },
+      {
+        "chapter": "5b",
+        "notebook": "5b - Gathering Intelligence - Collective Intelligence.ipynb",
+        "file": "chapters/5b-collective-intelligence.html",
+        "sourceCell": 34,
+        "codeCellIndex": 5,
+        "sourceSha256": "f9c69815c42d123b6894b7c94cf0e7fc83d842962143c9ccb72098b8e1f112ce",
+        "baselineTokenRunCount": 748,
+        "publishedTokenRunCount": 748,
+        "baselineTokenRunsSha256": "020d87a957c4fe3c406f72aa4542a16beaf0f24fd0a41665362e958ab63bfcb8",
+        "publishedTokenRunsSha256": "020d87a957c4fe3c406f72aa4542a16beaf0f24fd0a41665362e958ab63bfcb8",
+        "equal": true
+      },
+      {
+        "chapter": "5b",
+        "notebook": "5b - Gathering Intelligence - Collective Intelligence.ipynb",
+        "file": "chapters/5b-collective-intelligence.html",
+        "sourceCell": 36,
+        "codeCellIndex": 6,
+        "sourceSha256": "7d1f81afb55db182191369a9f31f87f47852ffbc4a0bcbb396e079dedc214476",
+        "baselineTokenRunCount": 1005,
+        "publishedTokenRunCount": 1005,
+        "baselineTokenRunsSha256": "d02f21b0c5e094070c237cbaf1b60e3299227a1dc33c2c16dba03d610d3dae03",
+        "publishedTokenRunsSha256": "d02f21b0c5e094070c237cbaf1b60e3299227a1dc33c2c16dba03d610d3dae03",
+        "equal": true
+      },
+      {
+        "chapter": "5b",
+        "notebook": "5b - Gathering Intelligence - Collective Intelligence.ipynb",
+        "file": "chapters/5b-collective-intelligence.html",
+        "sourceCell": 38,
+        "codeCellIndex": 7,
+        "sourceSha256": "cd8d118982613f25d296d969ed9161489f5652bf3ab9c6b004f006f9633fbcd2",
+        "baselineTokenRunCount": 493,
+        "publishedTokenRunCount": 493,
+        "baselineTokenRunsSha256": "8e535103f0ba1109f9d6d3e47daaeb03de2a79694b98236836a5042bc02fdae3",
+        "publishedTokenRunsSha256": "8e535103f0ba1109f9d6d3e47daaeb03de2a79694b98236836a5042bc02fdae3",
+        "equal": true
+      }
+    ]
+  }
+}

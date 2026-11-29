@@ -1,0 +1,246 @@
+@using Microsoft.Extensions.DependencyInjection
+@using System.Text.RegularExpressions
+@implements IAsyncDisposable
+@inject IServiceProvider Services
+
+<a class="skip-link" href="@FragmentUrl("main-content")">Skip to content</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<button class="nav-toggle" type="button" aria-label="Open chapter navigation" aria-expanded="@(_navOpen ? "true" : "false")" @onclick="ToggleNav">Menu</button>
+<aside class="book-sidebar" aria-label="Book navigation">
+    <a class="book-brand" href="/index.html">
+        <img src="/Images/Logos/DecisionIntelligenceLogo.png" alt="Decision Intelligence logo" />
+        <span class="book-brand-text"><span>@Page.Catalog.Title</span><span class="book-version">Version @Page.Catalog.Version</span></span>
+    </a>
+    <div class="sidebar-actions" data-pagefind-ignore="all">
+        <button class="theme-toggle" type="button" data-theme-toggle
+                aria-label="@(_theme == "dark" ? "Switch to light mode" : "Switch to dark mode")"
+                aria-pressed="@(_theme == "dark" ? "true" : "false")" @onclick="ToggleTheme">
+            <span class="theme-toggle-icon" aria-hidden="true">@(_theme == "dark" ? "☾" : "☀")</span>
+        </button>
+        <a class="source-link" href="https://github.com/bartczernicki/decision-intelligence-with-ai" target="_blank" rel="noopener noreferrer"><span>Source</span><SocialIcon Size="24" /></a>
+    </div>
+    <div class="pagefind-search-shell" data-pagefind-ignore="all">
+        <span class="search-label">Search book</span>
+        <pagefind-modal-trigger button-text="Search the book"></pagefind-modal-trigger>
+        <pagefind-modal></pagefind-modal>
+    </div>
+    <nav class="chapter-nav" aria-label="Chapters">
+        <a class="@(Page.IsHome ? "chapter-link active" : "chapter-link")" href="/index.html" data-title="chapters overview"><span class="chapter-code">TOC</span><span>Chapters</span></a>
+        @{ string? currentGroup = null; }
+        @foreach (var chapter in Page.Catalog.Chapters)
+        {
+            if (chapter.Group != currentGroup)
+            {
+                currentGroup = chapter.Group;
+                <GroupHeading Name="@chapter.Group" Logo="@Logo(chapter.Group)" />
+            }
+            <a class="@(chapter.File == Page.Chapter?.File ? "chapter-link active" : "chapter-link")" href="@ChapterUrl(chapter)"
+               data-title="@($"{chapter.Code} {chapter.Group} {chapter.Title}".ToLowerInvariant())">
+                <span class="chapter-code">@chapter.Code.ToUpperInvariant()</span><span>@chapter.Title</span>
+            </a>
+        }
+    </nav>
+</aside>
+<div class="nav-backdrop" data-close-nav @onclick="CloseNav"></div>
+<main id="main-content" class="book-main">
+    @if (Page.IsHome)
+    {
+        <div data-pagefind-body>
+            <section class="book-hero" aria-labelledby="book-title">
+                <h1 class="hero-title" id="book-title">@Page.Catalog.Title</h1>
+                <div class="author-row" aria-label="Author links">
+                    <span>Authored by Bart Czernicki</span>
+                    <div class="author-links">
+                        <a href="https://www.linkedin.com/in/bartczernicki/" aria-label="Bart Czernicki on LinkedIn" target="_blank" rel="noopener noreferrer"><SocialIcon Name="linkedin" /></a>
+                        <a href="https://github.com/bartczernicki" aria-label="Bart Czernicki on GitHub" target="_blank" rel="noopener noreferrer"><SocialIcon /></a>
+                        <a href="http://twitter.com/bartczernicki" aria-label="Bart Czernicki on X" target="_blank" rel="noopener noreferrer"><SocialIcon Name="x" /></a>
+                    </div>
+                </div>
+                <div class="book-hero-copy">
+                    <p class="lede">Digital version of Decision Intelligence with AI</p>
+                    <div class="hero-actions">
+                        @if (Page.Catalog.Chapters.Count > 0) { <a class="primary-action" href="@ChapterUrl(Page.Catalog.Chapters[0])">Start reading</a> }
+                        <a class="secondary-action" href="/index.html#chapters">Browse chapters</a>
+                    </div>
+                </div>
+                <img class="hero-image" src="/Images/DecisionIntelligenceFramework/DecisionIntelligence-Cover.png" alt="Decision Intelligence Framework" />
+            </section>
+            <section id="chapters" class="book-contents" aria-labelledby="contents-title">
+                <div class="section-heading"><h2 id="contents-title">Table of contents</h2></div>
+                @foreach (var group in ChapterGroups())
+                {
+                    <section class="chapter-group-section" aria-labelledby="@group.Id">
+                        <GroupHeading Name="@group.Name" Logo="@Logo(group.Name)" AsHeading="true" Id="@group.Id" />
+                        <ul class="chapter-list" role="list">
+                            @foreach (var chapter in group.Chapters)
+                            {
+                                <li><a class="contents-link" href="@ChapterUrl(chapter)" data-title="@($"{chapter.Code} {chapter.Title}".ToLowerInvariant())"><span class="contents-code">@chapter.Code.ToUpperInvariant()</span><span>@chapter.Title</span></a></li>
+                            }
+                        </ul>
+                    </section>
+                }
+            </section>
+        </div>
+    }
+    else
+    {
+        <article class="chapter-page">
+            <div data-pagefind-body>
+                <header class="chapter-header">
+                    <a class="back-link" href="/index.html">Back to chapters</a>
+                    <p class="eyebrow">Chapter @Page.Chapter!.Code.ToUpperInvariant()</p>
+                    <h1>@Page.Chapter.Title</h1>
+                </header>
+                @if (Page.Toc.Count > 0)
+                {
+                    <nav class="chapter-toc" aria-label="Chapter table of contents">
+                        <strong>On this page</strong>
+                        @foreach (var item in Page.Toc) { <a class="@($"toc-h{item.Level}")" href="@FragmentUrl(item.Id)">@item.Text</a> }
+                    </nav>
+                }
+                <section class="notebook-content" data-sections-ready="true"><NotebookNodes Nodes="Page.Nodes" State="_state" /></section>
+            </div>
+            <nav class="chapter-pager" aria-label="Chapter navigation">
+                @if (Previous is { } previous)
+                {
+                    <a class="pager-link" data-prev-chapter href="@ChapterUrl(previous)"><span>Previous</span><strong>@previous.Title</strong></a>
+                }
+                else
+                {
+                    <span class="pager-link disabled"><span>Previous</span><strong>Chapters</strong></span>
+                }
+                @if (Next is { } next)
+                {
+                    <a class="pager-link align-right" data-next-chapter href="@ChapterUrl(next)"><span>Next</span><strong>@next.Title</strong></a>
+                }
+                else
+                {
+                    <a class="pager-link align-right" data-next-chapter href="/index.html"><span>Next</span><strong>Back to Chapters</strong></a>
+                }
+            </nav>
+        </article>
+    }
+</main>
+
+@code {
+    [Parameter, EditorRequired] public BookPage Page { get; set; } = new();
+    private readonly ReaderState _state = new();
+    private readonly CancellationTokenSource _lifetime = new();
+    private IJSObjectReference? _module;
+    private DotNetObjectReference<Reader>? _reference;
+    private string _theme = "light";
+    private bool _navOpen;
+    private int ChapterIndex => Page.Catalog.Chapters.FindIndex(chapter => chapter.File == Page.Chapter?.File);
+    private ChapterInfo? Previous => ChapterIndex > 0 ? Page.Catalog.Chapters[ChapterIndex - 1] : null;
+    private ChapterInfo? Next => ChapterIndex >= 0 && ChapterIndex + 1 < Page.Catalog.Chapters.Count ? Page.Catalog.Chapters[ChapterIndex + 1] : null;
+    private string? Logo(string name) => Page.Catalog.Groups.FirstOrDefault(group => group.Name == name)?.Logo;
+    private static string ChapterUrl(ChapterInfo chapter) => "/chapters/" + chapter.File;
+    private string FragmentUrl(string id) => (Page.IsHome ? "/index.html" : ChapterUrl(Page.Chapter!)) + "#" + Uri.EscapeDataString(id);
+    private static string Slugify(string value) => Regex.Replace(value.ToLowerInvariant().Replace("&", " and "), "[^a-z0-9]+", "-").Trim('-');
+
+    private sealed record ChapterGroupRun(string Name, string Id, List<ChapterInfo> Chapters);
+    private List<ChapterGroupRun> ChapterGroups()
+    {
+        var groups = new List<ChapterGroupRun>();
+        var usedIds = new HashSet<string>(StringComparer.Ordinal);
+        foreach (var chapter in Page.Catalog.Chapters)
+        {
+            if (groups.Count == 0 || groups[^1].Name != chapter.Group)
+            {
+                var stem = "group-" + Slugify(chapter.Group);
+                var id = stem;
+                for (var ordinal = 2; !usedIds.Add(id); ordinal++) id = stem + "-" + ordinal;
+                groups.Add(new(chapter.Group, id, []));
+            }
+            groups[^1].Chapters.Add(chapter);
+        }
+        return groups;
+    }
+
+    protected override void OnInitialized()
+    {
+        _state.SetExpanded = SetExpanded;
+        _state.CopyLink = CopyLink;
+    }
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (!firstRender || Services.GetService<IJSRuntime>() is not { } js) return;
+        try
+        {
+            _module = await js.InvokeAsync<IJSObjectReference>("import", "/assets/reader.js");
+            _reference = DotNetObjectReference.Create(this);
+            _theme = await _module.InvokeAsync<string>("initialize", _reference);
+            StateHasChanged();
+            await _module.InvokeVoidAsync("initializeSearch");
+        }
+        catch (JSException error) { Console.Error.WriteLine($"Reader browser initialization failed: {error.Message}"); }
+    }
+
+    private async Task SetExpanded(BookNode node, bool expanded)
+    {
+        if (node.HiddenCellCount == 0) return;
+        await BrowserVoidAsync("prepareSectionFocus", node.BodyId, expanded);
+        if (expanded) _state.Collapsed.Remove(node.BodyId);
+        else _state.Collapsed.Add(node.BodyId);
+        StateHasChanged();
+        await BrowserVoidAsync("refreshProgress");
+    }
+
+    private async Task CopyLink(BookNode node)
+    {
+        if (_module is null) return;
+        try { if (!await _module.InvokeAsync<bool>("copyLink", node.HeadingId)) return; }
+        catch (JSException error) { Console.Error.WriteLine($"Copying the section link failed: {error.Message}"); return; }
+        _state.Copied.Add(node.BodyId);
+        StateHasChanged();
+        try { await Task.Delay(1200, _lifetime.Token); }
+        catch (OperationCanceledException) { return; }
+        _state.Copied.Remove(node.BodyId);
+        StateHasChanged();
+    }
+
+    private async Task ToggleTheme()
+    {
+        _theme = _theme == "dark" ? "light" : "dark";
+        await BrowserVoidAsync("setTheme", _theme);
+    }
+
+    private Task ToggleNav() => SetNav(!_navOpen);
+    private Task CloseNav() => SetNav(false);
+    private async Task SetNav(bool open)
+    {
+        _navOpen = open;
+        await BrowserVoidAsync("setNav", open);
+    }
+
+    private async Task BrowserVoidAsync(string identifier, params object?[] args)
+    {
+        if (_module is null) return;
+        try { await _module.InvokeVoidAsync(identifier, args); }
+        catch (JSException error) { Console.Error.WriteLine($"Reader browser action failed: {error.Message}"); }
+    }
+
+    [JSInvokable]
+    public Task RevealSections(string[] bodyIds, bool reset)
+    {
+        if (reset) _state.Collapsed.Clear();
+        foreach (var bodyId in bodyIds) _state.Collapsed.Remove(bodyId);
+        return InvokeAsync(StateHasChanged);
+    }
+
+    [JSInvokable]
+    public Task CloseNavigation() => InvokeAsync(async () => { await SetNav(false); StateHasChanged(); });
+
+    public async ValueTask DisposeAsync()
+    {
+        await _lifetime.CancelAsync();
+        _lifetime.Dispose();
+        if (_module is not null)
+        {
+            try { await _module.InvokeVoidAsync("dispose"); await _module.DisposeAsync(); }
+            catch (JSException) { }
+        }
+        _reference?.Dispose();
+    }
+}

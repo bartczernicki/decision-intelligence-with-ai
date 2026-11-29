@@ -1,0 +1,143 @@
+{
+  "browser": "Waterfox native computer use",
+  "replacement": "http://127.0.0.1:8765",
+  "checks": [
+    {
+      "check": "theme persistence",
+      "status": "passed",
+      "observed": "Both themes responded in desktop,tablet,mobile; dark mode survived full chapter loads"
+    },
+    {
+      "check": "nested child folding",
+      "status": "passed",
+      "observed": "Taxonomy toggle changed Collapse to Expand and exposed 2cells hidden"
+    },
+    {
+      "check": "parent folding retains child state",
+      "status": "passed",
+      "observed": "Closed parent hid child from accessibility tree; reopening retained collapsed child flag"
+    },
+    {
+      "check": "deep links reveal ancestors",
+      "status": "passed",
+      "observed": "Taxonomy TOC reopened both taxonomy and Actuarial Thinking ancestor"
+    },
+    {
+      "check": "same-fragment links reveal collapsed sections",
+      "status": "passed",
+      "observed": "Clicking current taxonomy fragment reopened it without hashchange"
+    },
+    {
+      "check": "section arrow keys",
+      "status": "passed",
+      "observed": "Right expanded and Left collapsed taxonomy while preserving focus and chapter URL"
+    },
+    {
+      "check": "hidden-cell count focus",
+      "status": "passed",
+      "observed": "2cells hidden reopened taxonomy and transferred focus to toggle"
+    },
+    {
+      "check": "copy section link",
+      "status": "passed",
+      "observed": "Clipboard pasted exactly http://127.0.0.1:8765/chapters/1b-decision-framing.html#Actuarial-Decision-Framing-Taxonomy"
+    },
+    {
+      "check": "Pagefind modal and result link",
+      "status": "passed",
+      "observed": "After startup fix, Laplace produced one result; its section link loaded1C#Gathering-Perfect-Intelligence-(Information)"
+    },
+    {
+      "check": "search input keyboard exclusion",
+      "status": "passed",
+      "observed": "Left moved search caret without changing query or chapter"
+    },
+    {
+      "check": "search keyboard shortcut",
+      "status": "passed",
+      "observed": "CmdK opened search and Escape closed it"
+    },
+    {
+      "check": "mobile drawer and search",
+      "status": "passed",
+      "observed": "390px drawer visibly opened with backdrop; Escape closed drawer; CmdK opened Pagefind"
+    },
+    {
+      "check": "chapter keyboard navigation",
+      "status": "passed",
+      "observed": "Right advanced1C to1D and Left returned1D to1C"
+    },
+    {
+      "check": "browser chapter history",
+      "status": "passed",
+      "observed": "Back restored1B and Forward restored1Csection after following search result"
+    },
+    {
+      "check": "chapter history fold reset",
+      "status": "passed",
+      "observed": "Folded taxonomy, followed Next to1C, Back returned1B with taxonomy expanded"
+    },
+    {
+      "check": "legacy redirect query and fragment",
+      "status": "passed",
+      "observed": "1i Applying redirected to1k preserving ?parity=1#Applying-the-Decision-Intelligence-Framework"
+    },
+    {
+      "check": "direct refresh",
+      "status": "passed",
+      "observed": "Reload of1K retained chapter content, query, and fragment on plain static server"
+    },
+    {
+      "check": "folded print preview",
+      "status": "passed",
+      "observed": "Folded and expanded Actuarial Thinking both previewed18 sheets; PDFs saved for deeper verification"
+    },
+    {
+      "check": "printed folded content retained",
+      "status": "passed",
+      "observed": "Both18-page PDFs have identical normalized text and all18 rendered pages are byte-identical; Taxonomy9-rowtable and finalAIframing paragraphs remain present."
+    }
+  ],
+  "resolvedRegressions": [
+    {
+      "problem": "Pagefind trigger opened detached snapshot modal after WASM mount",
+      "resolution": "Load official Pagefind webcomponents after Reader mounts",
+      "verified": "Native modal,input,result links,keyboard shortcut,Escape tested successfully after full reload"
+    },
+    {
+      "problem": "Code colors differed from original Pygments",
+      "resolution": "Exact.NET port of ordered CSharpLexer rules; all59 original saved-cell token runs match",
+      "verification": "Static token parity passed; corrected screenshot recapture pending"
+    }
+  ],
+  "remaining": [
+    "Transfer corrected exact-URL desktop homepage captures from Downloads (20.19.02/20.19.04)",
+    "Recapture final code scenes after lexer fix and capture scrolled saved outputs on mobile",
+    "Inspect or recapture reading progress top/bottom images (Downloads20.27.54/20.27.56), and observe progress recalculation after folding",
+    "Verify the theme storage-denied fallback if available without changing unrelated browser preferences",
+    "Compare live baseline printing to classify observed illustration page breaks",
+    "Restore live-site theme to initial light and close only task-created browser tab/responsive mode during final teardown"
+  ],
+  "browserConnection": {
+    "state": "unavailable",
+    "lastErrors": [
+      "Sky Computer Use native pipe closed before response",
+      "Sky Computer Use native pipe startup failed after rebinding and runtime reset"
+    ]
+  },
+  "printLayoutObservations": "Several illustrations split over page boundaries. Live baseline print comparison is required before classifying these as a migration regression.",
+  "currentVerification": {
+    "dotnetTests": {
+      "passed": 39,
+      "failed": 0,
+      "skipped": 0
+    },
+    "pagefindEngineChecks": 26,
+    "publishedCodeCellsWithExactBaselineTokens": 59
+  },
+  "artifactTransfer": {
+    "state": "blocked",
+    "source": "browser-created screenshots in Downloads",
+    "error": "Operation not permitted even after approved escalation; native Finder transfer is needed once computer access returns"
+  }
+}

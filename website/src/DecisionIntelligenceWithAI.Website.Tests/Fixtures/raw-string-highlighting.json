@@ -1,0 +1,631 @@
+{
+  "provenance": "Saved pre-migration nbconvert/Pygments CSharpLexer output",
+  "baselineFile": "chapters/3a-simple-decision-prompts.html",
+  "source": "// A new decision prompt to help with describing decision-making frameworks using table Markdown format\nvar simpleDecisionPromptWithMarkdownFormat = \u0022\u0022\u0022\nIdentify and list 5 decision-making frameworks that can enhance the quality of decisions. \nBriefly describe how each decision-making framework supports better analysis and reasoning in various scenarios.\n\nFormat the response using only a Markdown table. Only return a Markdown table. \nDo not enclose the table in triple backticks.\n\u0022\u0022\u0022;\n\n// Execute the prompt against the AI model\nvar simplePromptResponseWithMarkdownFormat = await chatClient.GetResponseAsync(simpleDecisionPromptWithMarkdownFormat);\nvar responseStringWithMarkdownFormat = simplePromptResponseWithMarkdownFormat.Text;\n\n// Display the response string as Markdown\nresponseStringWithMarkdownFormat.DisplayAs(\u0022text/markdown\u0022);",
+  "tokenRuns": [
+    {
+      "css": "c1",
+      "text": "// A new decision prompt to help with describing decision-making frameworks using table Markdown format"
+    },
+    {
+      "css": "",
+      "text": "\n"
+    },
+    {
+      "css": "kt",
+      "text": "var"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "simpleDecisionPromptWithMarkdownFormat"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "o",
+      "text": "="
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "s",
+      "text": "\u0022\u0022\u0022"
+    },
+    {
+      "css": "",
+      "text": "\n"
+    },
+    {
+      "css": "n",
+      "text": "Identify"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "k",
+      "text": "and"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "list"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "mi",
+      "text": "5"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "decision"
+    },
+    {
+      "css": "o",
+      "text": "-"
+    },
+    {
+      "css": "n",
+      "text": "making"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "frameworks"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "that"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "can"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "enhance"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "the"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "quality"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "of"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "decisions"
+    },
+    {
+      "css": "p",
+      "text": "."
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "",
+      "text": "\n"
+    },
+    {
+      "css": "n",
+      "text": "Briefly"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "describe"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "how"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "each"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "decision"
+    },
+    {
+      "css": "o",
+      "text": "-"
+    },
+    {
+      "css": "n",
+      "text": "making"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "framework"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "supports"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "better"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "analysis"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "k",
+      "text": "and"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "reasoning"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "k",
+      "text": "in"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "various"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "scenarios"
+    },
+    {
+      "css": "p",
+      "text": "."
+    },
+    {
+      "css": "",
+      "text": "\n\n"
+    },
+    {
+      "css": "n",
+      "text": "Format"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "the"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "response"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "k",
+      "text": "using"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "nn",
+      "text": "only"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "a"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "Markdown"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "table"
+    },
+    {
+      "css": "p",
+      "text": "."
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "Only"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "k",
+      "text": "return"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "a"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "Markdown"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "table"
+    },
+    {
+      "css": "p",
+      "text": "."
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "",
+      "text": "\n"
+    },
+    {
+      "css": "n",
+      "text": "Do"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "k",
+      "text": "not"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "enclose"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "the"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "table"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "k",
+      "text": "in"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "triple"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "backticks"
+    },
+    {
+      "css": "p",
+      "text": "."
+    },
+    {
+      "css": "",
+      "text": "\n"
+    },
+    {
+      "css": "s",
+      "text": "\u0022\u0022\u0022;"
+    },
+    {
+      "css": "",
+      "text": "\n\n"
+    },
+    {
+      "css": "c1",
+      "text": "// Execute the prompt against the AI model"
+    },
+    {
+      "css": "",
+      "text": "\n"
+    },
+    {
+      "css": "kt",
+      "text": "var"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "simplePromptResponseWithMarkdownFormat"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "o",
+      "text": "="
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "k",
+      "text": "await"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "chatClient"
+    },
+    {
+      "css": "p",
+      "text": "."
+    },
+    {
+      "css": "n",
+      "text": "GetResponseAsync"
+    },
+    {
+      "css": "p",
+      "text": "("
+    },
+    {
+      "css": "n",
+      "text": "simpleDecisionPromptWithMarkdownFormat"
+    },
+    {
+      "css": "p",
+      "text": ");"
+    },
+    {
+      "css": "",
+      "text": "\n"
+    },
+    {
+      "css": "kt",
+      "text": "var"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "responseStringWithMarkdownFormat"
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "o",
+      "text": "="
+    },
+    {
+      "css": "w",
+      "text": " "
+    },
+    {
+      "css": "n",
+      "text": "simplePromptResponseWithMarkdownFormat"
+    },
+    {
+      "css": "p",
+      "text": "."
+    },
+    {
+      "css": "n",
+      "text": "Text"
+    },
+    {
+      "css": "p",
+      "text": ";"
+    },
+    {
+      "css": "",
+      "text": "\n\n"
+    },
+    {
+      "css": "c1",
+      "text": "// Display the response string as Markdown"
+    },
+    {
+      "css": "",
+      "text": "\n"
+    },
+    {
+      "css": "n",
+      "text": "responseStringWithMarkdownFormat"
+    },
+    {
+      "css": "p",
+      "text": "."
+    },
+    {
+      "css": "n",
+      "text": "DisplayAs"
+    },
+    {
+      "css": "p",
+      "text": "("
+    },
+    {
+      "css": "s",
+      "text": "\u0022text/markdown\u0022"
+    },
+    {
+      "css": "p",
+      "text": ");"
+    },
+    {
+      "css": "",
+      "text": "\n"
+    }
+  ]
+}

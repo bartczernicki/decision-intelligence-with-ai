@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DecisionIntelligenceWithAI.Website.Build/DecisionIntelligenceWithAI.Website.Build.csproj" />
+  <Project Path="DecisionIntelligenceWithAI.Website.Client/DecisionIntelligenceWithAI.Website.Client.csproj" />
+  <Project Path="DecisionIntelligenceWithAI.Website.Shared/DecisionIntelligenceWithAI.Website.Shared.csproj" />
+  <Project Path="DecisionIntelligenceWithAI.Website.Tests/DecisionIntelligenceWithAI.Website.Tests.csproj" />
+</Solution>

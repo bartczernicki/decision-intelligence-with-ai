@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>DecisionIntelligenceWithAI.Website.Build</RootNamespace>
+    <AssemblyName>DecisionIntelligenceWithAI.Website.Build</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Markdig" Version="1.6.0" />
+    <PackageReference Include="AngleSharp" Version="1.11.0" />
+    <ProjectReference Include="../DecisionIntelligenceWithAI.Website.Shared/DecisionIntelligenceWithAI.Website.Shared.csproj" />
+  </ItemGroup>
+</Project>
