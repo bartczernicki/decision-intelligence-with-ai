@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="194" viewBox="0 0 400 194" role="img" aria-labelledby="title desc">
+  <title id="title">Same win probability, different expected value</title>
+  <desc id="desc">Both offers have a 60 percent chance of a win and a 40 percent chance of a 100-dollar loss. A 100-dollar win profit gives plus 20 dollars of expected value and breaks even at 50 percent. A 60-dollar win profit gives minus 4 dollars of expected value and breaks even at 62.5 percent.</desc>
+  <style>
+    svg {
+      color-scheme: light dark;
+      --panel: #fbfaf6; --ink: #36342f; --heading: #2c2b27; --muted: #6b685e; --line: #d7d3c8;
+      --accent: #3d6252; --figure-series-a-soft: #e1e9df; --figure-series-b: #8b4a32; --figure-series-b-soft: #f0e1d6;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #35342f; --ink: #e4e0d6; --heading: #f0ece2; --muted: #bab5a9; --line: #514e45;
+        --accent: #a8c5b0; --figure-series-a-soft: #3e4c43; --figure-series-b: #f1b49c; --figure-series-b-soft: #543f35;
+      }
+    }
+    @media print {
+      svg {
+        color-scheme: light;
+        --panel: #fff; --ink: #222; --heading: #111; --muted: #555; --line: #bbb;
+        --accent: #3d6252; --figure-series-a-soft: #e1e9df; --figure-series-b: #8b4a32; --figure-series-b-soft: #f0e1d6;
+      }
+    }
+    text { fill: var(--ink); font-family: var(--sans); font-variant-numeric: tabular-nums; }
+    .figure-heading { fill: var(--heading); font-family: var(--serif); }
+    .figure-note { fill: var(--muted); }
+    .positive { fill: var(--accent); }
+    .negative { fill: var(--figure-series-b); }
+  </style>
+  <path d="M0 0h400v194H0z" fill="var(--panel)"/>
+  <text class="figure-heading" x="200" y="22" text-anchor="middle" font-size="19" font-weight="700">60% to win · 40% to lose</text>
+  <text class="figure-note" x="200" y="42" text-anchor="middle" font-size="14">A loss costs $100 on either offer.</text>
+  <g text-anchor="middle">
+    <rect x="8" y="56" width="186" height="128" rx="4" fill="var(--figure-series-a-soft)" stroke="var(--accent)"/>
+    <text class="figure-heading" x="101" y="80" font-size="17" font-weight="700">$100 win profit</text>
+    <text class="positive" x="101" y="113" font-size="24" font-weight="700">+$20</text>
+    <text x="101" y="132" font-size="14">Expected value per wager</text>
+    <text x="101" y="151" font-size="13">0.60 × $100 − 0.40 × $100</text>
+    <text x="101" y="172" font-size="14">Break-even at 50%</text>
+  </g>
+  <g text-anchor="middle">
+    <rect x="206" y="56" width="186" height="128" rx="4" fill="var(--figure-series-b-soft)" stroke="var(--figure-series-b)" stroke-dasharray="6 4"/>
+    <text class="figure-heading" x="299" y="80" font-size="17" font-weight="700">$60 win profit</text>
+    <text class="negative" x="299" y="113" font-size="24" font-weight="700">−$4</text>
+    <text x="299" y="132" font-size="14">Expected value per wager</text>
+    <text x="299" y="151" font-size="13">0.60 × $60 − 0.40 × $100</text>
+    <text x="299" y="172" font-size="14">Break-even at 62.5%</text>
+  </g>
+</svg>

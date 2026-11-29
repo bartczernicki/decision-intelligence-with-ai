@@ -1,0 +1,71 @@
+{
+  "feature": "Home Three.js cinematic — chapter illustrations and full descriptions",
+  "durationSeconds": 30,
+  "stageSeconds": 4,
+  "threeRevision": "187",
+  "dotnetTests": {
+    "passed": 41,
+    "failed": 0
+  },
+  "nodeTests": {
+    "passed": 55,
+    "failed": 0
+  },
+  "searchChecks": 26,
+  "releaseExport": "passed",
+  "deploymentPackagingDryRun": "passed; no Azure requests",
+  "http": {
+    "requests": 17,
+    "cinematicAssets": 15,
+    "stylesheet": true,
+    "moduleEdges": 10,
+    "status": "passed; HTTP bytes match final published and authored assets, with valid MIME types"
+  },
+  "staticChapterChecks": {
+    "chapters": 24,
+    "status": "passed; cinematic remains home-only"
+  },
+  "illustrations": {
+    "count": 5,
+    "format": "JPEG",
+    "width": 768,
+    "quality": 82,
+    "totalBytes": 789087,
+    "originals": "unchanged",
+    "containment": "whole image, preserved aspect ratio"
+  },
+  "regressionCoverage": [
+    "Exact five descriptions, thirty-second timeline, four-second stages and alternating quotes",
+    "Complete measured-text wrapping, desktop/mobile layout arithmetic and image containment",
+    "Image success, failure, timeout, disposal and ignored late completion",
+    "Initialization suspension during font/image waits and image reuse on re-entry",
+    "Surface activation, playback clock, motion preference intent and render pass ordering",
+    "Accessible hidden transcript and absence of visible controls/overview"
+  ],
+  "browser": {
+    "status": "unverified",
+    "reason": "Browser access host unavailable; native pipe startup failed",
+    "remaining": [
+      "Real WebGL rendering and visual review",
+      "Desktop/tablet/mobile themes, container resizing, image composition and text legibility",
+      "Native playback, visibility, reduced-motion and context-loss interactions"
+    ]
+  },
+  "assetSha256": {
+    "assets/cinematic/activation.js": "a926a5c9251debcce12e39a980485176f16331c38e7bc3a7a1a02b353fce5aa6",
+    "assets/cinematic/composite.js": "71b14abff97238eb3042ec2a9888e25927a22993d7db58314d23aeb2a700a37c",
+    "assets/cinematic/images.js": "57ea70ed0c9d6cdfcfa686808a745250ba985c2d9f51e495c6b5759db9624cce",
+    "assets/cinematic/images/assurance.jpg": "237899090416db08dde4ee4dcb3363fc4a648966131b81532506005445c13e5a",
+    "assets/cinematic/images/communication.jpg": "bdeff54a71616cadac14d2d65e6c679503635533f4a3e57d20df5e37bf84b450",
+    "assets/cinematic/images/execution.jpg": "506555e619aff0f05a2819a622dac8df45d66c3fa65f5686640dfbb31555a01a",
+    "assets/cinematic/images/framing.jpg": "4a3db7fbbbc6c12526a78070b145ed6a1179b89823931630927d48c3314a1e26",
+    "assets/cinematic/images/gathering.jpg": "1b9ed705b8890c22e4ac39e6546aa1753c72608f7d7aadcb831831ae2c1547f6",
+    "assets/cinematic/layout.js": "304ab4c826a5ac00b4c552fd7ceb682532f5dd2f9b0ec388f0364749e14cdc78",
+    "assets/cinematic/player.js": "3591e73800a67f8a6b78e7a30a0ee424e8135a3c4f8ee8adeaec93e7fcfdf7f0",
+    "assets/cinematic/scene.js": "f8b68f6b0e8d947143a0e82a90d5ff4dd058d631f37fe5517000971a398e09f4",
+    "assets/cinematic/story.js": "d6687da466308018c3815d76408f79ddc8116f736f8d84f270a1e195838d1417",
+    "assets/cinematic/vendor/three-r187/LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "assets/cinematic/vendor/three-r187/three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+    "assets/cinematic/vendor/three-r187/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+  }
+}

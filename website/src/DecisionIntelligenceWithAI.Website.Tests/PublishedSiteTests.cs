@@ -7,6 +7,7 @@ using System.Xml.Linq;
 using AngleSharp.Dom;
 using AngleSharp.Html.Parser;
 using DecisionIntelligenceWithAI.Website.Build;
+using DecisionIntelligenceWithAI.Website.Shared;
 using Xunit;
 
 namespace DecisionIntelligenceWithAI.Website.Tests;
@@ -16,6 +17,23 @@ public sealed class PublishedSiteTests
     private static readonly string Root = FindRoot();
     private static readonly string Dist = Path.Combine(Root, "website", "dist");
     private static readonly HtmlParser Parser = new();
+    private static readonly IReadOnlyDictionary<string, ChapterFigure[]> ChapterFigures = new Dictionary<string, ChapterFigure[]>(StringComparer.Ordinal)
+    {
+        ["1a"] = [new("framework-map", "Decision-Intelligence-Framework---Optimize-the-Quality-of-Important-Decisions", false)],
+        ["1c"] = [new("evidence-cost", "Introducing-Gathering-Intelligence", true)],
+        ["1d"] = [new("execution-methods", "Three-Forms-of-Decision-Execution-Compared", false)],
+        ["1e"] = [new("intuition-storyboard", "Intuition---Scenario:-A-Firefighter's-Split-Second-Decision-Making", true)],
+        ["1f"] = [new("oner-returns", "Using-the-One-Rule-(OneR)-Algorithm-to-Create-the-simplest-Decision-Rule", true)],
+        ["1g"] = [new("expected-value", "A-Probabilistic-Sports-Betting-Example", true)],
+        ["1h"] = [new("stakeholder-messages", "Audience-and-Stakeholder-Adaptation", true)],
+        ["1i"] =
+        [
+            new("calibration-comparison", "Compare-Decision-Forecasts-at-70%25", false),
+            new("probability-scores", "Calculating-the-Aggregate-Scores", false)
+        ]
+    };
+
+    private sealed record ChapterFigure(string Id, string SectionId, bool Interactive);
 
     [Fact]
     public void EveryBaselinePageAndAnchorIsPreservedWithItsMetadata()
@@ -82,6 +100,78 @@ public sealed class PublishedSiteTests
             Assert.NotNull(document.QuerySelector("meta[name='twitter:card']"));
         }
         Assert.True(File.Exists(Path.Combine(Dist, "content", "index.json")));
+    }
+
+    [Fact]
+    public void NotebookFiguresKeepTheirPlacementAndFallbackInBothPublishedRepresentations()
+    {
+        var catalog = NotebookConfig.Load(Root);
+        Assert.All(ChapterFigures.Keys, code => Assert.Contains(catalog.Chapters, chapter => chapter.Code == code));
+        foreach (var chapter in catalog.Chapters)
+        {
+            var expected = ChapterFigures.GetValueOrDefault(chapter.Code) ?? [];
+            var document = Parser.ParseDocument(File.ReadAllText(Path.Combine(Dist, "chapters", chapter.File)));
+            var figures = document.QuerySelectorAll("[data-book-figure]").ToArray();
+            Assert.Equal(expected.Select(figure => figure.Id), figures.Select(figure => figure.GetAttribute("data-book-figure")));
+
+            var payloadPath = Path.Combine(Dist, "content", Path.GetFileNameWithoutExtension(chapter.File) + ".json");
+            var page = JsonSerializer.Deserialize(File.ReadAllText(payloadPath), BookJsonContext.Default.BookPage);
+            Assert.NotNull(page);
+            var payloadFigures = NotebookRendererTests.Flatten(page.Nodes)
+                .Where(node => node.Html.Contains("data-book-figure=", StringComparison.Ordinal))
+                .SelectMany(node => Parser.ParseDocument(node.Html).QuerySelectorAll("[data-book-figure]")
+                    .Select(figure => (Node: node, Figure: figure))).ToArray();
+            Assert.Equal(expected.Select(figure => figure.Id),
+                payloadFigures.Select(entry => entry.Figure.GetAttribute("data-book-figure")));
+
+            if (expected.Length == 0) continue;
+            using var notebook = JsonDocument.Parse(File.ReadAllText(Path.Combine(Root, "Notebooks", chapter.Notebook)));
+            var cells = notebook.RootElement.GetProperty("cells");
+            for (var index = 0; index < figures.Length; index++)
+            {
+                var spec = expected[index];
+                var figure = figures[index];
+                Assert.Equal("figure", figure.LocalName);
+                Assert.True(figure.ClassList.Contains("book-figure"));
+                Assert.False(figure.HasAttribute("hidden"));
+                var section = figure.Closest(".notebook-section");
+                Assert.Equal(spec.SectionId, section?.QuerySelector("h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]")?.Id);
+                var caption = Assert.Single(figure.QuerySelectorAll("figcaption"));
+                Assert.False(string.IsNullOrWhiteSpace(caption.TextContent));
+                Assert.Null(caption.Closest("[data-pagefind-ignore]"));
+
+                var fallback = Assert.Single(figure.QuerySelectorAll(".book-figure-fallback"));
+                Assert.False(fallback.HasAttribute("hidden"));
+                var image = Assert.Single(fallback.QuerySelectorAll("img"));
+                var asset = $"Images/BookFigures/{spec.Id}.svg";
+                Assert.Equal("/" + asset, image.GetAttribute("src"));
+                Assert.False(string.IsNullOrWhiteSpace(image.GetAttribute("alt")));
+                var svg = XDocument.Load(Path.Combine(Dist, asset));
+                Assert.Equal(XName.Get("svg", "http://www.w3.org/2000/svg"), svg.Root?.Name);
+                Assert.NotNull(svg.Root?.Attribute("viewBox"));
+
+                var container = figure.QuerySelector(".book-figure-interactive");
+                if (spec.Interactive)
+                {
+                    Assert.NotNull(container);
+                    Assert.True(container.HasAttribute("hidden"));
+                    Assert.Equal("all", container.GetAttribute("data-pagefind-ignore"));
+                }
+                else Assert.Null(container);
+
+                var (node, payloadFigure) = payloadFigures[index];
+                Assert.Equal(figure.OuterHtml, payloadFigure.OuterHtml);
+                Assert.Equal(node.SourceCell.ToString(), figure.Closest("[data-source-cell]")?.GetAttribute("data-source-cell"));
+                var cell = cells[node.SourceCell];
+                Assert.Equal("markdown", cell.GetProperty("cell_type").GetString());
+                var source = cell.GetProperty("source");
+                var markdown = source.ValueKind == JsonValueKind.Array
+                    ? string.Concat(source.EnumerateArray().Select(line => line.GetString()))
+                    : source.GetString();
+                Assert.Contains($"data-book-figure=\"{spec.Id}\"", markdown);
+                Assert.Contains("../" + asset, markdown);
+            }
+        }
     }
 
     [Fact]
@@ -179,7 +269,15 @@ public sealed class PublishedSiteTests
             var document = Parser.ParseDocument(File.ReadAllText(Path.Combine(Dist, relative)));
             var content = document.QuerySelector(".notebook-content");
             Assert.NotNull(content);
+            var actualIds = content.QuerySelectorAll("[id]").Select(element => element.Id!)
+                .Where(id => !id.StartsWith("di-section-body-", StringComparison.Ordinal)).Order(StringComparer.Ordinal).ToArray();
             foreach (var control in content.QuerySelectorAll(".prompt, .section-toggle, .section-hidden-count, .section-copy").ToArray()) control.Remove();
+            var code = Path.GetFileName(relative).Split('-', 2)[0];
+            var figures = ChapterFigures.GetValueOrDefault(code) ?? [];
+            // The authored figure additions are verified separately. Keep the
+            // original text hash and anchor baseline strict for everything else.
+            foreach (var figure in figures)
+                content.QuerySelector($"figure.book-figure[data-book-figure='{figure.Id}']")?.Remove();
             var text = string.Concat(content.TextContent.Where(character => !char.IsWhiteSpace(character)));
             var hash = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(text))).ToLowerInvariant();
             Assert.True(hash == chapter.GetProperty("baselineVisibleTextSha256").GetString(),
@@ -187,8 +285,6 @@ public sealed class PublishedSiteTests
 
             var originalIds = baselinePages[relative].GetProperty("ids").EnumerateArray()
                 .Select(id => WebUtility.HtmlDecode(id.GetString()!)).Where(id => id != "main-content").Order(StringComparer.Ordinal).ToArray();
-            var actualIds = content.QuerySelectorAll("[id]").Select(element => element.Id!)
-                .Where(id => !id.StartsWith("di-section-body-", StringComparison.Ordinal)).Order(StringComparer.Ordinal).ToArray();
             Assert.Equal(originalIds, actualIds);
             Assert.Equal(chapter.GetProperty("baselineIdCount").GetInt32(), actualIds.Distinct(StringComparer.Ordinal).Count());
         }

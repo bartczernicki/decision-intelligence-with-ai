@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 438" width="420" height="438" role="img" aria-labelledby="title description">
+  <title id="title">Three ways to execute a decision</title>
+  <desc id="description">Intuition rates low overall for quality, high for speed, and low for explainability. Decision rules rate medium, high, and medium to high. Quantitative methods rate high for quality and low to high on each of the other two dimensions. Each rating depends on the decision context.</desc>
+  <style>
+    svg {
+      color-scheme: light dark;
+      --panel: #fbfaf6;
+      --ink: #36342f;
+      --heading: #2c2b27;
+      --muted: #6b685e;
+      --line: #d7d3c8;
+      --accent: #3d6252;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #35342f;
+        --ink: #e4e0d6;
+        --heading: #f0ece2;
+        --muted: #bab5a9;
+        --line: #514e45;
+        --accent: #a8c5b0;
+      }
+    }
+    @media print {
+      svg {
+        color-scheme: light;
+        --panel: #fff;
+        --ink: #222;
+        --heading: #111;
+        --muted: #555;
+        --line: #999;
+        --accent: #333;
+      }
+    }
+    .canvas { fill: var(--panel); }
+    text { font-family: var(--sans); fill: var(--ink); }
+    .title { font-family: var(--serif); font-size: 20px; fill: var(--heading); }
+    .detail { font-size: 14px; fill: var(--muted); }
+    .card { fill: var(--panel); stroke: var(--line); }
+    .label { font-size: 15px; font-weight: 700; fill: var(--accent); }
+    .body { font-size: 15px; }
+  </style>
+  <rect class="canvas" width="420" height="438"/>
+  <g>
+    <rect class="card" x="8" y="8" width="404" height="130" rx="4"/>
+    <text class="title" x="22" y="35">Intuition</text>
+    <text class="label" x="22" y="62">Quality</text>
+    <text class="label" x="147" y="62">Speed</text>
+    <text class="label" x="270" y="62">Explainability</text>
+    <text class="body" x="22" y="82">Low overall</text>
+    <text class="body" x="147" y="82">High</text>
+    <text class="body" x="270" y="82">Low</text>
+    <text class="detail" x="22" y="108">Fast in familiar situations. Reliability drops when</text>
+    <text class="detail" x="22" y="126">conditions change or feedback is weak.</text>
+  </g>
+  <g>
+    <rect class="card" x="8" y="154" width="404" height="130" rx="4"/>
+    <text class="title" x="22" y="181">Decision rules</text>
+    <text class="label" x="22" y="208">Quality</text>
+    <text class="label" x="147" y="208">Speed</text>
+    <text class="label" x="270" y="208">Explainability</text>
+    <text class="body" x="22" y="228">Medium</text>
+    <text class="body" x="147" y="228">High</text>
+    <text class="body" x="270" y="228">Medium–high</text>
+    <text class="detail" x="22" y="254">Consistent for repeatable decisions when the</text>
+    <text class="detail" x="22" y="272">rule is current and documented.</text>
+  </g>
+  <g>
+    <rect class="card" x="8" y="300" width="404" height="130" rx="4"/>
+    <text class="title" x="22" y="327">Quantitative methods</text>
+    <text class="label" x="22" y="354">Quality</text>
+    <text class="label" x="147" y="354">Speed</text>
+    <text class="label" x="270" y="354">Explainability</text>
+    <text class="body" x="22" y="374">High</text>
+    <text class="body" x="147" y="374">Low–high</text>
+    <text class="body" x="270" y="374">Low–high</text>
+    <text class="detail" x="22" y="400">Valid inputs and models matter. Setup can be slow.</text>
+    <text class="detail" x="22" y="418">Explainability depends on how the model works.</text>
+  </g>
+</svg>

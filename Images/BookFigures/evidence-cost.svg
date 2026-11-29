@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="253" viewBox="0 0 400 253" role="img" aria-labelledby="title">
+  <title id="title">Illustrative evidence value falls below a 30-point cost after four pieces</title>
+  <style>
+    svg {
+      color-scheme: light dark;
+      --panel: #fbfaf6; --ink: #36342f; --heading: #2c2b27; --muted: #6b685e; --line: #d7d3c8;
+      --accent: #3d6252; --figure-series-a-soft: #e1e9df; --figure-series-b: #8b4a32; --figure-series-b-soft: #f0e1d6;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #35342f; --ink: #e4e0d6; --heading: #f0ece2; --muted: #bab5a9; --line: #514e45;
+        --accent: #a8c5b0; --figure-series-a-soft: #3e4c43; --figure-series-b: #f1b49c; --figure-series-b-soft: #543f35;
+      }
+    }
+    @media print {
+      svg {
+        color-scheme: light;
+        --panel: #fff; --ink: #222; --heading: #111; --muted: #555; --line: #bbb;
+        --accent: #3d6252; --figure-series-a-soft: #e1e9df; --figure-series-b: #8b4a32; --figure-series-b-soft: #f0e1d6;
+      }
+    }
+    text { fill: var(--ink); font-family: var(--sans); font-variant-numeric: tabular-nums; }
+    .figure-heading { fill: var(--heading); font-family: var(--serif); }
+    .figure-note { fill: var(--muted); }
+  </style>
+  <path d="M0 0h400v253H0z" fill="var(--panel)"/>
+  <text x="49" y="16" font-size="14">Value or cost (points)</text>
+  <path d="M49 24h325m-325 33.75h325m-325 33.75h325m-325 33.75h325" stroke="var(--line)"/>
+  <path d="M49 24v135h325" fill="none" stroke="var(--ink)"/>
+  <path d="M49 37.5L89.63 67.88 130.25 90.66 170.88 107.74 211.5 120.56 252.13 130.17 292.75 137.38 333.38 142.78 374 146.84" fill="none" stroke="var(--accent)" stroke-width="3"/>
+  <path d="M49 118.5h325" stroke="var(--figure-series-b)" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M211.5 114.56l6 6-6 6-6-6z" fill="var(--figure-series-b)" stroke="var(--panel)" stroke-width="1.5"/>
+  <g font-size="13" text-anchor="end">
+    <text x="43" y="28">100</text><text x="43" y="62">75</text><text x="43" y="95">50</text>
+    <text x="43" y="129">25</text><text x="43" y="163">0</text>
+  </g>
+  <g font-size="14" text-anchor="middle">
+    <text x="49" y="176">0</text><text x="130.25" y="176">2</text><text x="211.5" y="176">4</text>
+    <text x="292.75" y="176">6</text><text x="374" y="176">8</text>
+    <text x="211.5" y="196">Pieces already gathered</text>
+  </g>
+  <path d="M39 217h17" stroke="var(--accent)" stroke-width="3"/>
+  <text x="62" y="221" font-size="14">Value of next piece</text>
+  <path d="M214 217h17" stroke="var(--figure-series-b)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="237" y="221" font-size="14">30-point cost</text>
+  <path d="M47.5 232l5.5 5.5-5.5 5.5-5.5-5.5z" fill="var(--figure-series-b)"/>
+  <text x="62" y="243" font-size="14" font-weight="700">Stop after 4 pieces</text>
+</svg>

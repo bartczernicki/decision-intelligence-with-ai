@@ -1,0 +1,81 @@
+@using Microsoft.Extensions.DependencyInjection
+@implements IAsyncDisposable
+@inject IServiceProvider Services
+
+<section class="home-cinematic" aria-label="A thirty-second tour of Decision Intelligence" data-pagefind-ignore="all" @ref="_root">
+    <div class="cinematic-viewport">
+        <div class="cinematic-runtime" data-cinematic-host></div>
+        <div class="cinematic-poster" aria-hidden="true">
+            <span class="cinematic-eyebrow">A question opens the journey</span>
+            <p class="cinematic-question">What will I learn about Decision Intelligence?</p>
+            <ol class="cinematic-map">
+                <li>Frame</li><li>Gather</li><li>Execute</li><li>Communicate</li><li>Assure</li>
+            </ol>
+            <p class="cinematic-poster-note">Better questions. Stronger evidence. Clearer choices.</p>
+        </div>
+    </div>
+    <p id="home-cinematic-instructions" class="cinematic-sr-only">Click or tap the animation to pause or resume. When focused, press Enter or Space.</p>
+    <section class="cinematic-transcript cinematic-sr-only" aria-label="Animation transcript">
+        <p>An automatic, silent tour starts with the question: <strong>What will I learn about Decision Intelligence?</strong></p>
+        <ol>
+            <li>
+                <strong>Decision Framing:</strong>
+                <p class="cinematic-stage-description">Create decision reference points and uncover choices</p>
+                <p class="cinematic-illustration-description">Illustration: A person on an island sees a boat; the rower sees land.</p>
+            </li>
+            <li>
+                <strong>Gathering Intelligence:</strong>
+                <p class="cinematic-stage-description">Acquire data, create information to understand the situation</p>
+                <p class="cinematic-illustration-description">Illustration: Uncertainty decreases as more data and intelligence are gathered.</p>
+            </li>
+            <li>
+                <strong>Decision Execution:</strong>
+                <p class="cinematic-stage-description">Arrive at a conclusion and proceed to action</p>
+                <p class="cinematic-illustration-description">Illustration: Intuition, decision rules, and quantitative methods shown as three approaches.</p>
+            </li>
+            <li>
+                <strong>Decision Communication:</strong>
+                <p class="cinematic-stage-description">Articulate the decision reasoning and expected outcome</p>
+                <p class="cinematic-illustration-description">Illustration: The Minto Pyramid connects a main message to supporting points and evidence.</p>
+            </li>
+            <li>
+                <strong>Decision Assurance:</strong>
+                <p class="cinematic-stage-description">Build justified confidence through evidence, review and feedback</p>
+                <p class="cinematic-illustration-description">Illustration: A sailor adjusts toward a goal using evidence, review, and feedback.</p>
+            </li>
+        </ol>
+        <p>Apply the process with AI through prompts, frameworks, and agents.</p>
+        <blockquote><p>“Your most important decision is how you make decisions.”</p><cite>Doug Hubbard</cite></blockquote>
+        <blockquote><p>“We don't want to make decisions because the AI said so!”</p><cite>Bart Czernicki</cite></blockquote>
+    </section>
+</section>
+
+@code {
+    private ElementReference _root;
+    private readonly string _instanceId = Guid.NewGuid().ToString("N");
+    private IJSObjectReference? _module;
+    private bool _disposed;
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (!firstRender || Services.GetService<IJSRuntime>() is not { } js) return;
+        try
+        {
+            var module = await js.InvokeAsync<IJSObjectReference>("import", "/assets/cinematic/player.js");
+            if (_disposed) { await module.DisposeAsync(); return; }
+            _module = module;
+            await module.InvokeVoidAsync("mount", _root, _instanceId);
+        }
+        catch (JSException error) { Console.Error.WriteLine($"Home animation could not start: {error.Message}"); }
+        catch (OperationCanceledException) when (_disposed) { }
+    }
+
+    public async ValueTask DisposeAsync()
+    {
+        _disposed = true;
+        if (_module is null) return;
+        try { await _module.InvokeVoidAsync("dispose", _instanceId); await _module.DisposeAsync(); }
+        catch (JSException) { }
+        catch (OperationCanceledException) { }
+    }
+}

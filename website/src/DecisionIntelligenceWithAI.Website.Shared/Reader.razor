@@ -56,14 +56,11 @@
                         <a href="http://twitter.com/bartczernicki" aria-label="Bart Czernicki on X" target="_blank" rel="noopener noreferrer"><SocialIcon Name="x" /></a>
                     </div>
                 </div>
-                <div class="book-hero-copy">
-                    <p class="lede">Digital version of Decision Intelligence with AI</p>
-                    <div class="hero-actions">
-                        @if (Page.Catalog.Chapters.Count > 0) { <a class="primary-action" href="@ChapterUrl(Page.Catalog.Chapters[0])">Start reading</a> }
-                        <a class="secondary-action" href="/index.html#chapters">Browse chapters</a>
-                    </div>
+                <div class="hero-actions">
+                    @if (Page.Catalog.Chapters.Count > 0) { <a class="primary-action" href="@ChapterUrl(Page.Catalog.Chapters[0])">Start reading</a> }
+                    <a class="secondary-action" href="/index.html#chapters">Browse chapters</a>
                 </div>
-                <img class="hero-image" src="/Images/DecisionIntelligenceFramework/DecisionIntelligence-Cover.png" alt="Decision Intelligence Framework" />
+                <HomeCinematic />
             </section>
             <section id="chapters" class="book-contents" aria-labelledby="contents-title">
                 <div class="section-heading"><h2 id="contents-title">Table of contents</h2></div>

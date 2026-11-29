@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" width="420" height="360" role="img" aria-labelledby="title description">
+  <title id="title">From cues to action</title>
+  <desc id="description">The firefighter observes a blocked stairwell, recognizes a pattern from a prior response, and leads a search for another entrance. If time and evidence permit, compare options with a structured method.</desc>
+  <style>
+    svg {
+      color-scheme: light dark;
+      --panel: #fbfaf6;
+      --ink: #36342f;
+      --heading: #2c2b27;
+      --muted: #6b685e;
+      --line: #d7d3c8;
+      --accent: #3d6252;
+      --figure-series-a-soft: #e1e9df;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #35342f;
+        --ink: #e4e0d6;
+        --heading: #f0ece2;
+        --muted: #bab5a9;
+        --line: #514e45;
+        --accent: #a8c5b0;
+        --figure-series-a-soft: #3e4c43;
+      }
+    }
+    @media print {
+      svg {
+        color-scheme: light;
+        --panel: #fff;
+        --ink: #222;
+        --heading: #111;
+        --muted: #555;
+        --line: #999;
+        --accent: #333;
+        --figure-series-a-soft: #ededed;
+      }
+    }
+    .canvas { fill: var(--panel); }
+    text { font-family: var(--sans); fill: var(--ink); }
+    .title { font-family: var(--serif); font-size: 20px; fill: var(--heading); }
+    .detail { font-size: 14px; fill: var(--muted); }
+    .card { fill: var(--panel); stroke: var(--line); }
+    .label { font-size: 15px; font-weight: 700; fill: var(--accent); }
+    .highlight { fill: var(--figure-series-a-soft); stroke: var(--accent); }
+    .highlighted-panel .detail { fill: var(--ink); }
+    .accent-line { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+  </style>
+  <rect class="canvas" width="420" height="360"/>
+  <path class="accent-line" d="M30 32v267"/>
+  <g>
+    <rect class="card" x="54" y="8" width="358" height="74" rx="4"/>
+    <circle class="highlight" cx="30" cy="33" r="13"/>
+    <text class="label" x="30" y="38" text-anchor="middle">1</text>
+    <text class="title" x="69" y="36">Observe the cues</text>
+    <text class="detail" x="69" y="58">The main stairwell is blocked and people</text>
+    <text class="detail" x="69" y="75">are trapped upstairs.</text>
+  </g>
+  <g>
+    <rect class="card" x="54" y="97" width="358" height="74" rx="4"/>
+    <circle class="highlight" cx="30" cy="122" r="13"/>
+    <text class="label" x="30" y="127" text-anchor="middle">2</text>
+    <text class="title" x="69" y="125">Recognize a pattern</text>
+    <text class="detail" x="69" y="147">A similar response suggests the building</text>
+    <text class="detail" x="69" y="164">might have another entrance.</text>
+  </g>
+  <g>
+    <rect class="card" x="54" y="186" width="358" height="74" rx="4"/>
+    <circle class="highlight" cx="30" cy="211" r="13"/>
+    <text class="label" x="30" y="216" text-anchor="middle">3</text>
+    <text class="title" x="69" y="214">Act on the pattern</text>
+    <text class="detail" x="69" y="236">The firefighter leads the team to search</text>
+    <text class="detail" x="69" y="253">for an alternate entry point.</text>
+  </g>
+  <g class="highlighted-panel">
+    <rect class="highlight" x="54" y="275" width="358" height="74" rx="4"/>
+    <circle class="highlight" cx="30" cy="300" r="13"/>
+    <text class="label" x="30" y="305" text-anchor="middle">4</text>
+    <text class="title" x="69" y="303">Know when to check</text>
+    <text class="detail" x="69" y="325">When time and evidence allow, check</text>
+    <text class="detail" x="69" y="342">options with rules or analysis.</text>
+  </g>
+</svg>

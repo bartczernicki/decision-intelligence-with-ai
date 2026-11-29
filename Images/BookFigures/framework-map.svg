@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 534" width="420" height="534" role="img" aria-labelledby="title description">
+  <title id="title">Five stages of Decision Intelligence</title>
+  <desc id="description">Decision framing, gathering intelligence, execution, and communication show how a decision moves forward. Decision assurance spans that work: check readiness before action, integrity during execution, and outcomes afterward. Use the lessons to frame the next decision.</desc>
+  <style>
+    svg {
+      color-scheme: light dark;
+      --panel: #fbfaf6;
+      --ink: #36342f;
+      --heading: #2c2b27;
+      --muted: #6b685e;
+      --line: #d7d3c8;
+      --accent: #3d6252;
+      --figure-series-a-soft: #e1e9df;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #35342f;
+        --ink: #e4e0d6;
+        --heading: #f0ece2;
+        --muted: #bab5a9;
+        --line: #514e45;
+        --accent: #a8c5b0;
+        --figure-series-a-soft: #3e4c43;
+      }
+    }
+    @media print {
+      svg {
+        color-scheme: light;
+        --panel: #fff;
+        --ink: #222;
+        --heading: #111;
+        --muted: #555;
+        --line: #999;
+        --accent: #333;
+        --figure-series-a-soft: #ededed;
+      }
+    }
+    .canvas { fill: var(--panel); }
+    text { font-family: var(--sans); fill: var(--ink); }
+    .title { font-family: var(--serif); font-size: 20px; fill: var(--heading); }
+    .detail { font-size: 14px; fill: var(--muted); }
+    .card { fill: var(--panel); stroke: var(--line); }
+    .label { font-size: 15px; font-weight: 700; fill: var(--accent); }
+    .highlight { fill: var(--figure-series-a-soft); stroke: var(--accent); }
+    .highlighted-panel .detail { fill: var(--ink); }
+    .accent-line { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+    .checkpoint { font-size: 15px; font-weight: 700; }
+    .accent-fill { fill: var(--accent); }
+  </style>
+  <rect class="canvas" width="420" height="534"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path class="accent-fill" d="M0 0 L8 4 L0 8 Z"/>
+    </marker>
+  </defs>
+  <path class="accent-line" marker-end="url(#arrow)" d="M42 66v14"/>
+  <path class="accent-line" marker-end="url(#arrow)" d="M42 142v14"/>
+  <path class="accent-line" marker-end="url(#arrow)" d="M42 218v14"/>
+  <path class="accent-line" marker-end="url(#arrow)" d="M394 316V50q0-14-14-14h-72"/>
+  <g>
+    <rect class="card" x="8" y="7" width="298" height="58" rx="4"/>
+    <text class="label" x="22" y="33">01</text>
+    <text class="title" x="57" y="33">Decision framing</text>
+    <text class="detail" x="57" y="53">Define the decision and the options.</text>
+  </g>
+  <g>
+    <rect class="card" x="8" y="83" width="298" height="58" rx="4"/>
+    <text class="label" x="22" y="109">02</text>
+    <text class="title" x="57" y="109">Gathering intelligence</text>
+    <text class="detail" x="57" y="129">Collect and analyze evidence.</text>
+  </g>
+  <g>
+    <rect class="card" x="8" y="159" width="298" height="58" rx="4"/>
+    <text class="label" x="22" y="185">03</text>
+    <text class="title" x="57" y="185">Decision execution</text>
+    <text class="detail" x="57" y="205">Select and carry out an action.</text>
+  </g>
+  <g>
+    <rect class="card" x="8" y="235" width="298" height="58" rx="4"/>
+    <text class="label" x="22" y="261">04</text>
+    <text class="title" x="57" y="261">Decision communication</text>
+    <text class="detail" x="57" y="281">Explain the rationale and trade-offs.</text>
+  </g>
+  <g class="highlighted-panel">
+    <rect class="highlight" x="8" y="316" width="404" height="210" rx="4"/>
+    <text class="label" x="22" y="342">05</text>
+    <text class="title" x="57" y="342">Decision assurance</text>
+    <text class="detail" x="57" y="364">Check the decision throughout its life.</text>
+    <path d="M22 378h376m-376 47h376m-376 47h376" fill="none" stroke="var(--line)"/>
+    <text class="label" x="22" y="400">Before action</text>
+    <text class="checkpoint" x="155" y="400">Decision readiness</text>
+    <text class="detail" x="155" y="417">Check evidence and assumptions.</text>
+    <text class="label" x="22" y="447">During execution</text>
+    <text class="checkpoint" x="155" y="447">Execution integrity</text>
+    <text class="detail" x="155" y="464">Check that the plan is followed.</text>
+    <text class="label" x="22" y="494">Afterward</text>
+    <text class="checkpoint" x="155" y="494">Outcome validation and learning</text>
+    <text class="detail" x="155" y="511">Compare results with expectations.</text>
+  </g>
+  <text class="label" text-anchor="middle" x="348" y="155">
+    <tspan x="348">Use what</tspan><tspan x="348" dy="19">you learn</tspan>
+    <tspan x="348" dy="19">to frame</tspan><tspan x="348" dy="19">the next</tspan><tspan x="348" dy="19">decision</tspan>
+  </text>
+</svg>

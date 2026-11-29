@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="195" viewBox="0 0 400 195" role="img" aria-labelledby="title">
+  <title id="title">Product Type makes 2 errors and Price Range makes 3 errors across 10 product returns</title>
+  <style>
+    svg {
+      color-scheme: light dark;
+      --panel: #fbfaf6; --ink: #36342f; --heading: #2c2b27; --muted: #6b685e; --line: #d7d3c8;
+      --accent: #3d6252; --figure-series-a-soft: #e1e9df; --figure-series-b: #8b4a32; --figure-series-b-soft: #f0e1d6;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #35342f; --ink: #e4e0d6; --heading: #f0ece2; --muted: #bab5a9; --line: #514e45;
+        --accent: #a8c5b0; --figure-series-a-soft: #3e4c43; --figure-series-b: #f1b49c; --figure-series-b-soft: #543f35;
+      }
+    }
+    @media print {
+      svg {
+        color-scheme: light;
+        --panel: #fff; --ink: #222; --heading: #111; --muted: #555; --line: #bbb;
+        --accent: #3d6252; --figure-series-a-soft: #e1e9df; --figure-series-b: #8b4a32; --figure-series-b-soft: #f0e1d6;
+      }
+    }
+    text { fill: var(--ink); font-family: var(--sans); font-variant-numeric: tabular-nums; }
+    .figure-heading { fill: var(--heading); font-family: var(--serif); }
+    .figure-note { fill: var(--muted); }
+  </style>
+  <defs>
+    <path id="check" d="M7 13l4 4 7-9" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="cross" d="M8 8l9 9M8 17l9-9" stroke="var(--figure-series-b)" stroke-width="2" stroke-linecap="round"/>
+    <g id="correct">
+      <rect width="25" height="25" rx="3" fill="var(--figure-series-a-soft)" stroke="var(--accent)"/>
+      <use href="#check"/>
+    </g>
+    <g id="error">
+      <rect width="25" height="25" rx="3" fill="var(--figure-series-b-soft)" stroke="var(--figure-series-b)"/>
+      <use href="#cross"/>
+    </g>
+  </defs>
+  <path d="M0 0h400v195H0z" fill="var(--panel)"/>
+  <text class="figure-heading" x="19" y="25" font-size="18" font-weight="700">Product Type</text>
+  <text x="381" y="25" font-size="15" text-anchor="end">2 errors · 8/10 on training data</text>
+  <g transform="translate(19 35)">
+    <use href="#correct"/><use href="#correct" x="37"/><use href="#correct" x="74"/><use href="#correct" x="111"/><use href="#error" x="148"/>
+    <use href="#correct" x="185"/><use href="#correct" x="222"/><use href="#error" x="259"/><use href="#correct" x="296"/><use href="#correct" x="333"/>
+  </g>
+  <path d="M19 76h362" stroke="var(--line)"/>
+  <text class="figure-heading" x="19" y="102" font-size="18" font-weight="700">Price Range</text>
+  <text x="381" y="102" font-size="15" text-anchor="end">3 errors · 7/10 on training data</text>
+  <g transform="translate(19 112)">
+    <use href="#correct"/><use href="#correct" x="37"/><use href="#error" x="74"/><use href="#error" x="111"/><use href="#correct" x="148"/>
+    <use href="#correct" x="185"/><use href="#correct" x="222"/><use href="#correct" x="259"/><use href="#error" x="296"/><use href="#correct" x="333"/>
+  </g>
+  <use href="#check" x="12" y="147"/>
+  <text x="39" y="164" font-size="14">Correct prediction</text>
+  <use href="#cross" x="164" y="147"/>
+  <text x="190" y="164" font-size="14">Error</text>
+  <text class="figure-note" x="19" y="184" font-size="14">Medium price ties at 2 Yes and 2 No.</text>
+</svg>

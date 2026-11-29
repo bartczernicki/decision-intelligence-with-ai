@@ -32,8 +32,35 @@ public sealed class ReaderRenderingTests
             document.QuerySelectorAll(".chapter-nav .chapter-link:not([href='/index.html'])").Select(n => n.GetAttribute("href")));
         Assert.Equal("Version " + catalog.Version, document.QuerySelector(".book-version")?.TextContent);
         Assert.Equal("/Images/Logos/framework.png", document.QuerySelector(".chapter-group img")?.GetAttribute("src"));
-        Assert.Equal("/Images/DecisionIntelligenceFramework/DecisionIntelligence-Cover.png",
-            document.QuerySelector("img.hero-image")?.GetAttribute("src"));
+        Assert.Null(document.QuerySelector("img.hero-image"));
+        var cinematic = Assert.Single(document.QuerySelectorAll(".home-cinematic"));
+        Assert.Equal("A thirty-second tour of Decision Intelligence", cinematic.GetAttribute("aria-label"));
+        Assert.Equal("all", cinematic.GetAttribute("data-pagefind-ignore"));
+        Assert.NotNull(cinematic.QuerySelector("[data-cinematic-host]"));
+        Assert.Contains("What will I learn about Decision Intelligence?", cinematic.QuerySelector(".cinematic-poster")!.TextContent);
+        Assert.Equal(5, cinematic.QuerySelectorAll(".cinematic-transcript ol li").Length);
+        Assert.NotNull(cinematic.QuerySelector(".cinematic-transcript.cinematic-sr-only"));
+        Assert.Equal([
+            "Create decision reference points and uncover choices",
+            "Acquire data, create information to understand the situation",
+            "Arrive at a conclusion and proceed to action",
+            "Articulate the decision reasoning and expected outcome",
+            "Build justified confidence through evidence, review and feedback"
+        ], cinematic.QuerySelectorAll(".cinematic-transcript .cinematic-stage-description").Select(node => node.TextContent));
+        Assert.Equal([
+            "Illustration: A person on an island sees a boat; the rower sees land.",
+            "Illustration: Uncertainty decreases as more data and intelligence are gathered.",
+            "Illustration: Intuition, decision rules, and quantitative methods shown as three approaches.",
+            "Illustration: The Minto Pyramid connects a main message to supporting points and evidence.",
+            "Illustration: A sailor adjusts toward a goal using evidence, review, and feedback."
+        ], cinematic.QuerySelectorAll(".cinematic-transcript .cinematic-illustration-description").Select(node => node.TextContent));
+        Assert.All(cinematic.QuerySelectorAll(".cinematic-stage-description, .cinematic-illustration-description"), node =>
+            Assert.NotNull(node.Closest(".cinematic-transcript.cinematic-sr-only")));
+        Assert.NotNull(cinematic.QuerySelector("#home-cinematic-instructions.cinematic-sr-only"));
+        Assert.Empty(cinematic.QuerySelectorAll("button, details, summary, .cinematic-controls"));
+        Assert.DoesNotContain("Read the animation overview", cinematic.TextContent);
+        Assert.Contains("Doug Hubbard", cinematic.TextContent);
+        Assert.Contains("Bart Czernicki", cinematic.TextContent);
         Assert.Equal(ChapterUrl(catalog.Chapters[0]), document.QuerySelector("a.primary-action")?.GetAttribute("href"));
         Assert.Equal("/index.html#chapters", document.QuerySelector("a.secondary-action")?.GetAttribute("href"));
         Assert.Equal("/index.html", Assert.Single(document.QuerySelectorAll(".chapter-link.active")).GetAttribute("href"));

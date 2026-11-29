@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="217" viewBox="0 0 400 217" role="img" aria-labelledby="title">
+  <title id="title">Three groups forecast 70 percent, with observed on-time rates of 69, 60, and 95 percent</title>
+  <style>
+    svg {
+      color-scheme: light dark;
+      --panel: #fbfaf6; --ink: #36342f; --heading: #2c2b27; --muted: #6b685e; --line: #d7d3c8;
+      --accent: #3d6252; --figure-series-a-soft: #e1e9df; --figure-series-b: #8b4a32; --figure-series-b-soft: #f0e1d6;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #35342f; --ink: #e4e0d6; --heading: #f0ece2; --muted: #bab5a9; --line: #514e45;
+        --accent: #a8c5b0; --figure-series-a-soft: #3e4c43; --figure-series-b: #f1b49c; --figure-series-b-soft: #543f35;
+      }
+    }
+    @media print {
+      svg {
+        color-scheme: light;
+        --panel: #fff; --ink: #222; --heading: #111; --muted: #555; --line: #bbb;
+        --accent: #3d6252; --figure-series-a-soft: #e1e9df; --figure-series-b: #8b4a32; --figure-series-b-soft: #f0e1d6;
+      }
+    }
+    text { fill: var(--ink); font-family: var(--sans); font-variant-numeric: tabular-nums; }
+    .figure-heading { fill: var(--heading); font-family: var(--serif); }
+    .figure-note { fill: var(--muted); }
+  </style>
+  <path d="M0 0h400v217H0z" fill="var(--panel)"/>
+  <text class="figure-note" x="16" y="24" font-size="14">100 projects per group</text>
+  <text x="226.4" y="24" text-anchor="middle" font-size="15" font-weight="700">70% forecast</text>
+  <path d="M226.4 31v131" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M136 59h39m41 0h146M175 95h187M136 131h211" stroke="var(--line)"/>
+  <path d="M221.88 59h4.52M181.2 95h45.2m0 36h113" stroke="var(--figure-series-b)" stroke-width="2"/>
+  <circle cx="221.88" cy="59" r="5" fill="var(--ink)" stroke="var(--panel)"/>
+  <circle cx="181.2" cy="95" r="5" fill="var(--ink)" stroke="var(--panel)"/>
+  <circle cx="339.4" cy="131" r="5" fill="var(--ink)" stroke="var(--panel)"/>
+  <g font-size="15">
+    <text x="16" y="64">Calibrated</text><text x="211" y="64" text-anchor="end" font-weight="700">69%</text>
+    <text x="16" y="100">Overconfident</text><text x="170" y="100" text-anchor="end" font-weight="700">60%</text>
+    <text x="16" y="136">Underconfident</text><text x="351" y="136" font-weight="700">95%</text>
+  </g>
+  <path d="M136 162h226m-226 0v4m45.2-4v4m45.2-4v4m45.2-4v4m45.2-4v4m45.2-4v4" stroke="var(--ink)"/>
+  <g font-size="13" text-anchor="middle">
+    <text x="136" y="182">50%</text><text x="181.2" y="182">60%</text><text x="226.4" y="182">70%</text>
+    <text x="271.6" y="182">80%</text><text x="316.8" y="182">90%</text><text x="362" y="182">100%</text>
+    <text x="249" y="203" font-size="14">Observed on-time delivery rate</text>
+  </g>
+</svg>

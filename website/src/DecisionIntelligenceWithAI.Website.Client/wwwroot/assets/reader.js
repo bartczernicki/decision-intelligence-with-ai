@@ -82,6 +82,7 @@ export function initialize(reference) {
     }
     if (event.composedPath().some(element => element.isContentEditable
       || /^(INPUT|TEXTAREA|SELECT)$/.test(element.tagName)
+      || element.classList?.contains('book-figure-interactive')
       || element.localName?.startsWith('pagefind-') || element.getAttribute?.('role') === 'dialog')) return;
     const next = document.querySelector(event.key === 'ArrowLeft' ? '[data-prev-chapter]' : '[data-next-chapter]');
     if (next) location.href = next.href;
@@ -90,6 +91,15 @@ export function initialize(reference) {
     reveal(location.hash);
     document.body.dataset.readerReady = 'true';
   });
+  const figures = [...document.querySelectorAll('.notebook-content figure[data-book-figure]')]
+    .filter(figure => figure.querySelector(':scope > .book-figure-interactive'));
+  if (figures.length) {
+    import('./figures/index.js').then(async ({ mountFigures }) => {
+      if (dotnet !== reference) return;
+      await mountFigures(figures);
+      refreshProgress();
+    }).catch(error => console.warn('Book figures could not start.', error));
+  }
   updateProgress();
   return theme;
 }

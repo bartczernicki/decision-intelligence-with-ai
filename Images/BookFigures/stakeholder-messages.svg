@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 369" width="420" height="369" role="img" aria-labelledby="title description">
+  <title id="title">One decision, three stakeholder messages</title>
+  <desc id="description">A product launch is delayed four weeks after reliability testing found critical issues. Executives hear about business impact, risk, and review timing. Managers hear about ownership and handoffs. Affected stakeholders hear what changes and what to expect.</desc>
+  <style>
+    svg {
+      color-scheme: light dark;
+      --panel: #fbfaf6;
+      --ink: #36342f;
+      --heading: #2c2b27;
+      --muted: #6b685e;
+      --line: #d7d3c8;
+      --accent: #3d6252;
+      --figure-series-a-soft: #e1e9df;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #35342f;
+        --ink: #e4e0d6;
+        --heading: #f0ece2;
+        --muted: #bab5a9;
+        --line: #514e45;
+        --accent: #a8c5b0;
+        --figure-series-a-soft: #3e4c43;
+      }
+    }
+    @media print {
+      svg {
+        color-scheme: light;
+        --panel: #fff;
+        --ink: #222;
+        --heading: #111;
+        --muted: #555;
+        --line: #999;
+        --accent: #333;
+        --figure-series-a-soft: #ededed;
+      }
+    }
+    .canvas { fill: var(--panel); }
+    text { font-family: var(--sans); fill: var(--ink); }
+    .title { font-family: var(--serif); font-size: 20px; fill: var(--heading); }
+    .detail { font-size: 14px; fill: var(--muted); }
+    .card { fill: var(--panel); stroke: var(--line); }
+    .highlight { fill: var(--figure-series-a-soft); stroke: var(--accent); }
+    .highlighted-panel .detail { fill: var(--ink); }
+    .accent-line { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+  </style>
+  <rect class="canvas" width="420" height="369"/>
+  <g class="highlighted-panel">
+    <rect class="highlight" x="8" y="8" width="404" height="76" rx="4"/>
+    <text class="title" x="22" y="39">Delay the launch by four weeks</text>
+    <text class="detail" x="22" y="65">Reliability testing found critical issues.</text>
+  </g>
+  <path class="accent-line" d="M34 84v226m0-174h17m-17 86h17m-17 88h17"/>
+  <g>
+    <rect class="card" x="51" y="99" width="361" height="74" rx="4"/>
+    <text class="title" x="65" y="127">Executives</text>
+    <text class="detail" x="65" y="149">Lead with the decision, the business impact,</text>
+    <text class="detail" x="65" y="166">the risk it addresses, and the next review.</text>
+  </g>
+  <g>
+    <rect class="card" x="51" y="185" width="361" height="74" rx="4"/>
+    <text class="title" x="65" y="213">Managers</text>
+    <text class="detail" x="65" y="235">Show who owns recovery actions, what teams</text>
+    <text class="detail" x="65" y="252">depend on, and how the handoffs change.</text>
+  </g>
+  <g>
+    <rect class="card" x="51" y="271" width="361" height="78" rx="4"/>
+    <text class="title" x="65" y="299">Affected stakeholders</text>
+    <text class="detail" x="65" y="321">Explain the change, acknowledge the impact,</text>
+    <text class="detail" x="65" y="338">and say what support and updates to expect.</text>
+  </g>
+</svg>

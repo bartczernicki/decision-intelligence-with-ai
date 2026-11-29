@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="392" viewBox="0 0 400 392" role="img" aria-labelledby="title description">
+  <title id="title">Equal classification accuracy and different probability scores</title>
+  <desc id="description">Both forecasters had 80 percent classification accuracy across eight on-time and two late projects. A forecast an 80 percent on-time chance and B forecast 95 percent. The two late projects were assigned a 20 percent chance of lateness by A and a 5 percent chance by B. A's Brier score was 0.1600 and log loss was 0.5004. B's Brier score was 0.1825 and log loss was 0.6402. Lower scores are better.</desc>
+  <style>
+    svg {
+      color-scheme: light dark;
+      --panel: #fbfaf6; --ink: #36342f; --heading: #2c2b27; --muted: #6b685e; --line: #d7d3c8;
+      --accent: #3d6252; --figure-series-a-soft: #e1e9df; --figure-series-b: #8b4a32; --figure-series-b-soft: #f0e1d6;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #35342f; --ink: #e4e0d6; --heading: #f0ece2; --muted: #bab5a9; --line: #514e45;
+        --accent: #a8c5b0; --figure-series-a-soft: #3e4c43; --figure-series-b: #f1b49c; --figure-series-b-soft: #543f35;
+      }
+    }
+    @media print {
+      svg {
+        color-scheme: light;
+        --panel: #fff; --ink: #222; --heading: #111; --muted: #555; --line: #bbb;
+        --accent: #3d6252; --figure-series-a-soft: #e1e9df; --figure-series-b: #8b4a32; --figure-series-b-soft: #f0e1d6;
+      }
+    }
+    text { fill: var(--ink); font-family: var(--sans); font-variant-numeric: tabular-nums; }
+    .figure-heading { fill: var(--heading); font-family: var(--serif); }
+    .figure-note { fill: var(--muted); }
+  </style>
+  <path d="M0 0h400v392H0z" fill="var(--panel)"/>
+  <text class="figure-heading" x="16" y="26" font-size="19" font-weight="700">Classification accuracy: 80% each</text>
+  <text class="figure-note" x="16" y="48" font-size="14">10 projects · 8 on time, 2 late · 50% cutoff</text>
+  <path d="M16 62h368m-368 82h368m-368 190h368" stroke="var(--line)"/>
+  <g font-size="15">
+    <g font-weight="700">
+      <text x="16" y="82">Forecaster</text>
+      <text x="242" y="82" text-anchor="middle">A</text>
+      <text x="340" y="82" text-anchor="middle">B</text>
+    </g>
+    <text x="16" y="106">On-time forecast</text>
+    <text x="16" y="128">Assigned chance of lateness</text>
+    <g text-anchor="middle">
+      <text x="242" y="106">80%</text><text x="340" y="106">95%</text>
+      <text x="242" y="128">20%</text><text x="340" y="128">5%</text>
+    </g>
+  </g>
+  <text class="figure-heading" x="16" y="168" font-size="18" font-weight="700">Probability scores</text>
+  <text x="384" y="168" text-anchor="end" font-size="14" font-weight="700">Lower is better</text>
+  <g transform="translate(0 195)">
+    <text x="16" y="0" font-size="15" font-weight="700">Brier score</text>
+    <text class="figure-note" x="384" y="0" text-anchor="end" font-size="13">Chart scale: 0 to 0.20</text>
+    <text x="16" y="23" font-size="15">A</text><text x="16" y="45" font-size="15">B</text>
+    <rect x="37" y="11" width="216" height="14" rx="1" fill="var(--accent)"/>
+    <rect x="37" y="33" width="246.375" height="14" rx="1" fill="var(--figure-series-b-soft)" stroke="var(--figure-series-b)" stroke-dasharray="5 3"/>
+    <text x="261" y="23" font-size="15" font-weight="700">0.1600</text>
+    <text x="291" y="45" font-size="15" font-weight="700">0.1825</text>
+  </g>
+  <g transform="translate(0 269)">
+    <text x="16" y="0" font-size="15" font-weight="700">Log loss</text>
+    <text class="figure-note" x="384" y="0" text-anchor="end" font-size="13">Chart scale: 0 to 0.70</text>
+    <text x="16" y="23" font-size="15">A</text><text x="16" y="45" font-size="15">B</text>
+    <rect x="37" y="11" width="193.01" height="14" rx="1" fill="var(--accent)"/>
+    <rect x="37" y="33" width="246.93" height="14" rx="1" fill="var(--figure-series-b-soft)" stroke="var(--figure-series-b)" stroke-dasharray="5 3"/>
+    <text x="238" y="23" font-size="15" font-weight="700">0.5004</text>
+    <text x="292" y="45" font-size="15" font-weight="700">0.6402</text>
+  </g>
+  <text x="16" y="357" font-size="14">B’s larger penalties on the two late projects</text>
+  <text x="16" y="377" font-size="14">outweigh its gains on the eight on-time projects.</text>
+</svg>
