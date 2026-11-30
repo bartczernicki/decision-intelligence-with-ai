@@ -52,7 +52,7 @@ The search check runs the published Pagefind WebAssembly search engine against t
 
 ## Home Cinematic
 
-The home page replaces the cover image with a frameless Three.js cinematic that blends into the book background and automatically repeats a 30-second story while visible. It opens with the typed question “What will I learn about Decision Intelligence?”, introduces the five framework stages in illustrated scenes lasting four seconds each, and connects them to the practical AI workshop. The two locally sourced quotes alternate between loops.
+The home page replaces the cover image with a Three.js cinematic that blends into the book background and automatically repeats a 30-second story while visible. The opening shows “What makes a decision worth trusting?” from the first frame as an animated diagram traces a route to a decision. The tour introduces the five framework stages in illustrated scenes lasting four seconds each and connects them to the practical AI workshop. The two locally sourced quotes alternate between loops.
 
 On wide screens, each framework description and its original book illustration appear side by side. When the player is narrower than 620 pixels, they stack in a taller 4:5 viewport, keeping the illustration uncropped and its description readable, including beside the desktop sidebar.
 

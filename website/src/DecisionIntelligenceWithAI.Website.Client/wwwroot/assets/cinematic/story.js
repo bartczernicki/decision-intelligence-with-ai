@@ -8,11 +8,14 @@ export const TIMELINE = Object.freeze({
   overviewStart: 28.2,
   returnStart: 29,
   duration: 30,
-  typingStart: 0.25,
-  typingEnd: 2.75,
+  introRevealDuration: 1.4,
 });
 export const DURATION = TIMELINE.duration;
-export const QUESTION = 'What will I learn about Decision Intelligence?';
+export const INTRO = Object.freeze({
+  label: '30-second tour',
+  question: Object.freeze(['What makes a', 'decision worth', 'trusting?']),
+  detail: 'A practical framework for tough choices with evidence and AI.',
+});
 
 // Exact local appendix quotations: 10b, hubbard-process-quote and bart-ai-quote.
 // Bart's quotation is the complete final sentence of the longer local quote.
@@ -60,8 +63,8 @@ const validTime = value => typeof value === 'number' && Number.isFinite(value);
 
 /**
  * Resolve a deterministic frame from elapsed active playback time in seconds.
- * Invalid and negative inputs resolve to the opening frame. The question starts
- * typing at 0.25s, completes at 2.75s and stays complete until the next loop.
+ * Invalid and negative inputs resolve to the opening frame. The route draws
+ * in under the opening question and resets while the camera is still distant.
  */
 export function frameAt(elapsedSeconds) {
   const elapsed = validTime(elapsedSeconds) ? Math.max(0, elapsedSeconds) : 0;
@@ -90,13 +93,12 @@ export function frameAt(elapsedSeconds) {
     phaseProgress = (time - TIMELINE.returnStart) / (DURATION - TIMELINE.returnStart);
   }
 
-  const typedCharacters = Math.floor(QUESTION.length * clamp01((time - TIMELINE.typingStart) / (TIMELINE.typingEnd - TIMELINE.typingStart)));
   return {
     time,
     loop,
     phase,
     phaseProgress: clamp01(phaseProgress),
-    typedText: QUESTION.slice(0, typedCharacters),
+    introProgress: time >= TIMELINE.returnStart ? 0 : clamp01(time / TIMELINE.introRevealDuration),
     quote: QUOTES[loop % QUOTES.length],
     stage,
     loopProgress: time / DURATION,

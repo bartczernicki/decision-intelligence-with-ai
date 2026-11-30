@@ -1,5 +1,5 @@
 import * as THREE from './vendor/three-r187/three.module.js';
-import { STAGES, TIMELINE, DURATION } from './story.js';
+import { INTRO, STAGES, TIMELINE, DURATION } from './story.js';
 import { renderComposite } from './composite.js';
 import { containImage, layoutStageCard } from './layout.js';
 
@@ -10,6 +10,10 @@ const PANEL_WIDTH = 13.4;
 const PANEL_HEIGHT = 10.05;
 const TEXTURE_WIDTH = 1024;
 const TEXTURE_HEIGHT = 768;
+const INTRO_STEPS = 24;
+const INTRO_WIDE = { width: 1440, height: 810 };
+const INTRO_COMPACT = { width: 960, height: 1200 };
+const OPENING_FLIGHT_SECONDS = 0.6;
 const STATIONS = [
   [0, 0, 4],             // The opening question.
   [-18, 5, -7],          // A decision-making quotation.
@@ -80,8 +84,7 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
   let palette = normalizedPalette(initialPalette);
   let compact = (Number(width) || canvas.clientWidth || 800) < 620;
   let themeRevision = 0;
-  let lastFrame = { time: 0, phase: 'question', phaseProgress: 0, typedText: '', loop: 0, loopProgress: 0 };
-  let questionText = '';
+  let lastFrame = { time: 0, introProgress: 0, loop: 0 };
   let quotation = { text: 'Better decisions begin with better questions.', author: '' };
   const stages = STAGES.map(stage => ({ ...stage }));
   const stageImages = new Map(images);
@@ -193,7 +196,7 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
   function paint(layer, key) {
     const nextKey = `${themeRevision}:${key}`;
     if (layer.key === nextKey) return;
-    layer.painter(layer.ctx);
+    layer.painter(layer.ctx, key);
     layer.texture.needsUpdate = true;
     layer.key = nextKey;
   }
@@ -214,29 +217,84 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
     return face;
   }
 
-  function paintQuestion(ctx) {
-    base(ctx, 'A BETTER DECISION STARTS HERE');
-    paragraph(ctx, 'Start with a question.', 60, compact ? 178 : 205, 900, { size: 76, family: 'serif', color: palette.heading, maxLines: 2, lineHeight: 84 });
-    roundedPath(ctx, 60, compact ? 242 : 260, 904, compact ? 340 : 302, 22);
-    ctx.fillStyle = palette.paper;
+  function paintQuestion(ctx, step) {
+    const { width, height } = ctx.canvas;
+    ctx.clearRect(0, 0, width, height);
+    const wash = ctx.createLinearGradient(0, 0, width, height);
+    wash.addColorStop(0, palette.panel);
+    wash.addColorStop(1, tint(palette.panel, palette.accent, 0.075));
+    roundedPath(ctx, 1, 1, width - 2, height - 2, compact ? 28 : 30);
+    ctx.fillStyle = wash;
     ctx.fill();
-    stroke(ctx, tint(palette.line, palette.accent, 0.32), 2);
+    stroke(ctx, tint(palette.line, palette.accent, 0.12), 2);
     ctx.stroke();
-    if (!compact) label(ctx, 'YOUR QUESTION', 92, 313, 25, palette.muted, { weight: 600 });
-    const questionSize = compact ? 70 : 57;
-    const questionY = compact ? 335 : 392;
-    const questionLeading = compact ? 78 : 67;
-    font(ctx, questionSize, 'serif');
-    const typedLines = linesFor(ctx, questionText, 826).slice(0, 3);
-    ctx.fillStyle = palette.heading;
-    ctx.textAlign = 'left';
-    typedLines.forEach((line, index) => ctx.fillText(line, 92, questionY + index * questionLeading));
-    const last = typedLines.at(-1) || '';
-    const cursorX = Math.min(916, 96 + ctx.measureText(last).width);
-    const cursorY = questionY - questionSize * 0.82 + (Math.max(1, typedLines.length) - 1) * questionLeading;
-    ctx.fillStyle = palette.accent;
-    ctx.fillRect(cursorX, cursorY, 3, questionSize);
-    if (!compact) label(ctx, 'Follow the framework. Put AI to work.', 60, 623, 38, palette.muted, { family: 'serif' });
+
+    const textX = compact ? 78 : 92;
+    label(ctx, INTRO.label, textX, compact ? 148 : 168, compact ? 48 : 32, palette.accent, { weight: 600 });
+    INTRO.question.forEach((line, index) => {
+      const color = index === INTRO.question.length - 1 ? palette.accent : palette.heading;
+      label(ctx, line, textX, (compact ? 278 : 286) + index * (compact ? 102 : 99), compact ? 103 : 100,
+        color, { family: 'serif', weight: 400 });
+    });
+    paragraph(ctx, INTRO.detail, textX, compact ? 602 : 588, compact ? 804 : 620, {
+      size: compact ? 51 : 37, lineHeight: compact ? 67 : 49, color: palette.ink,
+    });
+
+    ctx.beginPath();
+    ctx.moveTo(compact ? 78 : 816, compact ? 800 : 116);
+    ctx.lineTo(compact ? 882 : 816, compact ? 800 : 694);
+    stroke(ctx, tint(palette.line, palette.panel, 0.3), 2);
+    ctx.stroke();
+    paintDecisionRoute(ctx, smooth(step / INTRO_STEPS));
+  }
+
+  function paintDecisionRoute(ctx, progress) {
+    const left = compact ? 166 : 900;
+    const right = compact ? 742 : 1254;
+    const middle = compact ? 988 : 405;
+    const spread = compact ? 98 : 132;
+    const merge = right - (compact ? 122 : 87);
+    const routeColor = tint(palette.line, palette.accent, 0.44);
+
+    ctx.beginPath();
+    for (const offset of [-spread, 0, spread]) {
+      ctx.moveTo(left, middle + offset);
+      ctx.bezierCurveTo(left + (merge - left) * 0.58, middle + offset, left + (merge - left) * 0.58, middle, merge, middle);
+    }
+    ctx.lineTo(right, middle);
+    stroke(ctx, routeColor, compact ? 4 : 3);
+    ctx.stroke();
+
+    const leadingEdge = mix(left, right, progress);
+    ctx.beginPath();
+    ctx.moveTo(left, middle);
+    ctx.lineTo(leadingEdge, middle);
+    stroke(ctx, palette.accent, compact ? 7 : 5);
+    ctx.stroke();
+
+    for (const offset of [-spread, 0, spread]) {
+      ctx.beginPath();
+      ctx.arc(left, middle + offset, compact ? 13 : 11, 0, TWO_PI);
+      ctx.fillStyle = offset === 0 ? palette.accent : palette.panel;
+      ctx.fill();
+      stroke(ctx, offset === 0 ? palette.accent : routeColor, compact ? 4 : 3);
+      ctx.stroke();
+    }
+
+    ctx.beginPath();
+    ctx.arc(right, middle, compact ? 62 : 58, 0, TWO_PI);
+    stroke(ctx, tint(palette.line, palette.accent, 0.33), 2);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(right, middle, compact ? 38 : 34, 0, TWO_PI);
+    ctx.fillStyle = palette.panel;
+    ctx.fill();
+    stroke(ctx, palette.accent, compact ? 4 : 3);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(right, middle, compact ? 15 : 14, 0, TWO_PI);
+    ctx.fillStyle = tint(palette.line, palette.accent, 0.35 + 0.65 * progress);
+    ctx.fill();
   }
 
   function paintQuote(ctx) {
@@ -269,20 +327,16 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
     });
   }
 
-  function updateStageLayout(index) {
-    const layout = stageLayout(index);
-    stageLayouts[index] = layout;
-    const layer = cards[index + 2]?.face;
-    if (!layer) return layout;
-    if (layer.surface.width !== layout.width || layer.surface.height !== layout.height) {
+  function resizeCard(layer, { width, height }) {
+    if (layer.surface.width !== width || layer.surface.height !== height) {
       const previousTexture = layer.texture;
-      Object.assign(layer, createSurface(layout.width, layout.height));
+      Object.assign(layer, createSurface(width, height));
       layer.mesh.material.map = layer.texture;
       layer.mesh.material.needsUpdate = true;
       resources.delete(previousTexture);
       previousTexture.dispose();
     }
-    const worldHeight = PANEL_WIDTH * layout.height / layout.width;
+    const worldHeight = PANEL_WIDTH * height / width;
     if (layer.worldWidth !== PANEL_WIDTH || layer.worldHeight !== worldHeight) {
       const previousGeometry = layer.mesh.geometry;
       layer.mesh.geometry = keep(new THREE.PlaneGeometry(PANEL_WIDTH, worldHeight));
@@ -292,6 +346,13 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
       layer.worldHeight = worldHeight;
     }
     layer.key = null;
+  }
+
+  function updateStageLayout(index) {
+    const layout = stageLayout(index);
+    stageLayouts[index] = layout;
+    const layer = cards[index + 2]?.face;
+    if (layer) resizeCard(layer, layout);
     return layout;
   }
 
@@ -354,7 +415,7 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
     let to = 0;
     let amount = 0;
     const flights = [
-      [TIMELINE.quoteStart, TIMELINE.quoteStart + 0.6, 0, 1],
+      [TIMELINE.quoteStart, TIMELINE.quoteStart + OPENING_FLIGHT_SECONDS, 0, 1],
       ...STAGES.map((stage, index) => {
         const start = TIMELINE.stagesStart + index * TIMELINE.stageDuration;
         return [start, start + 0.58, index + 1, index + 2];
@@ -410,6 +471,30 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
     return { from, to, amount };
   }
 
+  function revealSurroundings(time) {
+    const opacity = time < TIMELINE.returnStart
+      ? smooth((time - TIMELINE.quoteStart) / OPENING_FLIGHT_SECONDS)
+      : 1 - smooth((time - TIMELINE.returnStart) / (DURATION - TIMELINE.returnStart));
+    backgroundScene.visible = opacity > 0.05;
+    for (let index = 1; index < cards.length; index++) {
+      const { group, face } = cards[index];
+      group.visible = opacity > 0.001;
+      if (!group.visible) continue;
+      const material = face.mesh.material;
+      const fading = opacity < 1;
+      if (material.transparent !== fading) {
+        // Only the transition uses blending. Reading scenes keep their
+        // original opaque depth pass once the camera arrives.
+        material.transparent = fading;
+        material.depthWrite = !fading;
+        material.alphaToCoverage = !fading;
+        material.alphaTest = fading ? 0.001 : 0.5;
+        material.needsUpdate = true;
+      }
+      material.opacity = opacity;
+    }
+  }
+
   function themeMaterials() {
     backgroundScene.fog = new THREE.FogExp2(palette.paper, 0.0105);
     renderer.setClearColor(palette.paper, 1);
@@ -424,6 +509,7 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
     if (compact !== (w < 620)) {
       compact = w < 620;
       themeRevision++;
+      resizeCard(cards[0].face, compact ? INTRO_COMPACT : INTRO_WIDE);
       STAGES.forEach((stage, index) => updateStageLayout(index));
     }
     renderer.setPixelRatio(clamp(nextPixelRatio, 0.5, 1.5));
@@ -438,8 +524,6 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
     if (renderer.getContext().isContextLost()) throw new Error('The cinematic graphics context was lost.');
     lastFrame = frame || lastFrame;
     const time = clamp(lastFrame.time, 0, DURATION);
-    if (lastFrame.phase === 'question') questionText = String(lastFrame.typedText || '');
-    else if (lastFrame.phase === 'return') questionText = '';
     if (lastFrame.quote?.text) quotation = { text: String(lastFrame.quote.text), author: String(lastFrame.quote.author || '') };
     if (lastFrame.stage) {
       const index = stageIndex(lastFrame.stage);
@@ -447,7 +531,7 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
       stages[index] = { ...stages[index], ...lastFrame.stage };
       if (previous.title !== stages[index].title || previous.detail !== stages[index].detail) updateStageLayout(index);
     }
-    paint(cards[0].face, questionText);
+    paint(cards[0].face, Math.floor(clamp(lastFrame.introProgress) * INTRO_STEPS));
     paint(cards[1].face, `${lastFrame.loop}:${quotation.text}:${quotation.author}`);
     for (let index = 0; index < STAGES.length; index++) paint(cards[index + 2].face, `${stages[index].title}:${stages[index].detail}:${stageImage(index)?.src || 'text'}`);
     paint(cards[STAGES.length + 2].face, 'ai');
@@ -464,8 +548,7 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
       group.rotation.y = Math.sin(phase + index * 0.41) * 0.012;
       group.rotation.x = Math.sin(phase * 2 + index * 0.27) * 0.006;
     });
-    // A brief, restrained confirmation pulse ends the automatically typed prompt.
-    cards[0].group.scale.setScalar(1 + 0.015 * Math.sin(Math.PI * clamp((time - TIMELINE.typingEnd) / (TIMELINE.quoteStart - TIMELINE.typingEnd))));
+    revealSurroundings(time);
     const pathProgress = clamp((time - TIMELINE.stagesStart) / (TIMELINE.aiStart - TIMELINE.stagesStart));
     const segmentCount = activeConnectorGeometry.index.count;
     activeConnectorGeometry.setDrawRange(0, Math.floor(segmentCount * pathProgress / 6) * 6);
@@ -517,7 +600,7 @@ export function createScene(canvas, { width, height, pixelRatio = 1, palette: in
     renderer.toneMapping = THREE.NoToneMapping;
     measurementContext = document.createElement('canvas').getContext('2d');
     if (!measurementContext) throw new Error('The tour needs a text measurement context.');
-    createCard(STATIONS[0], paintQuestion, 0);
+    createCard(STATIONS[0], paintQuestion, 0, compact ? INTRO_COMPACT : INTRO_WIDE);
     createCard(STATIONS[1], paintQuote, 1);
     for (let index = 0; index < STAGES.length; index++) {
       const layout = updateStageLayout(index);

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import {
-  DURATION, TIMELINE, QUESTION, QUOTES, STAGES, frameAt, PlaybackClock, PlaybackIntent,
+  DURATION, TIMELINE, INTRO, QUOTES, STAGES, frameAt, PlaybackClock, PlaybackIntent,
 } from '../src/DecisionIntelligenceWithAI.Website.Client/wwwroot/assets/cinematic/story.js';
 
 const close = (actual, expected) => assert(Math.abs(actual - expected) < 1e-9, `${actual} != ${expected}`);
@@ -42,24 +42,24 @@ test('explicit Play permits reduced motion and a later preference change resets 
   assert.equal(intent.wantsPlayback, false);
 });
 
-test('the opening question types once per loop and then holds its exact wording', () => {
-  assert.equal(DURATION, 30);
-  assert.equal(QUESTION, 'What will I learn about Decision Intelligence?');
-  assert.equal(frameAt(0).typedText, '');
-  assert.equal(frameAt(0.25).typedText, '');
-  assert.equal(frameAt(1.5).typedText, QUESTION.slice(0, Math.floor(QUESTION.length / 2)));
-  assert.equal(frameAt(2.75).typedText, QUESTION);
-  assert.equal(frameAt(2.999).typedText, QUESTION);
-  assert.equal(frameAt(29.999).typedText, QUESTION);
-  assert.equal(frameAt(30).typedText, '');
-  assert.equal(frameAt(60).typedText, '');
+test('the opening question is fixed and its route starts fresh on every loop', () => {
+  assert.equal(INTRO.question.join(' '), 'What makes a decision worth trusting?');
+  assert.equal(frameAt(0).introProgress, 0);
+  close(frameAt(0.7).introProgress, 0.5);
+  assert.equal(frameAt(1.4).introProgress, 1);
+  assert.equal(frameAt(2.999).introProgress, 1);
+  assert.equal(frameAt(28.999).introProgress, 1);
+  assert.equal(frameAt(29).introProgress, 0);
+  assert.equal(frameAt(29.999).introProgress, 0);
+  assert.equal(frameAt(30).introProgress, 0);
+  close(frameAt(30.7).introProgress, 0.5);
 });
 
 test('one shared thirty-second timeline reserves four seconds for every learning stage', () => {
   assert.deepEqual(TIMELINE, {
     questionStart: 0, quoteStart: 3, stagesStart: 6.5, stageDuration: 4,
     aiStart: 26.5, overviewStart: 28.2, returnStart: 29, duration: 30,
-    typingStart: 0.25, typingEnd: 2.75,
+    introRevealDuration: 1.4,
   });
   assert.equal(TIMELINE.duration, DURATION);
   assert.equal(TIMELINE.stagesStart + STAGES.length * TIMELINE.stageDuration, TIMELINE.aiStart);
@@ -172,7 +172,7 @@ test('frame progress remains bounded and frame resolution is deterministic', () 
     assert(frame.time >= 0 && frame.time < DURATION);
     assert(frame.phaseProgress >= 0 && frame.phaseProgress <= 1);
     assert(frame.loopProgress >= 0 && frame.loopProgress < 1);
-    assert(QUESTION.startsWith(frame.typedText));
+    assert(frame.introProgress >= 0 && frame.introProgress <= 1);
     assert.deepEqual(frame, frameAt(elapsed));
   }
   close(frameAt(4.75).phaseProgress, 0.5);

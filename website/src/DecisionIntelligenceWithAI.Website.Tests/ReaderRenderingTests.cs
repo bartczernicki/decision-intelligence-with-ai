@@ -37,7 +37,11 @@ public sealed class ReaderRenderingTests
         Assert.Equal("A thirty-second tour of Decision Intelligence", cinematic.GetAttribute("aria-label"));
         Assert.Equal("all", cinematic.GetAttribute("data-pagefind-ignore"));
         Assert.NotNull(cinematic.QuerySelector("[data-cinematic-host]"));
-        Assert.Contains("What will I learn about Decision Intelligence?", cinematic.QuerySelector(".cinematic-poster")!.TextContent);
+        const string openingQuestion = "What makes a decision worth trusting?";
+        const string openingDetail = "A practical framework for tough choices with evidence and AI.";
+        Assert.Equal(openingQuestion, cinematic.QuerySelector(".cinematic-question")?.TextContent);
+        Assert.Equal(openingDetail, cinematic.QuerySelector(".cinematic-poster-note")?.TextContent);
+        Assert.Equal(openingQuestion + " " + openingDetail, cinematic.QuerySelector(".cinematic-transcript > p")?.TextContent);
         Assert.Equal(5, cinematic.QuerySelectorAll(".cinematic-transcript ol li").Length);
         Assert.NotNull(cinematic.QuerySelector(".cinematic-transcript.cinematic-sr-only"));
         Assert.Equal([
