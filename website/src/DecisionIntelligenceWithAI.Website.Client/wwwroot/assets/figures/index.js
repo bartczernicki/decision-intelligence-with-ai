@@ -1,8 +1,10 @@
 const renderers = {
   framing: () => import('./framing.js'),
+  'six-thinking-hats': () => import('./six-thinking-hats.js'),
   'evidence-cost': () => import('./evidence-cost.js'),
   'intuition-storyboard': () => import('./intuition-storyboard.js'),
   'oner-returns': () => import('./oner-returns.js'),
+  'perceptions-of-probability': () => import('./perceptions-of-probability.js'),
   'expected-value': () => import('./expected-value.js'),
   'stakeholder-messages': () => import('./stakeholder-messages.js'),
 };

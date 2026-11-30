@@ -20,11 +20,16 @@ public sealed class PublishedSiteTests
     private static readonly IReadOnlyDictionary<string, ChapterFigure[]> ChapterFigures = new Dictionary<string, ChapterFigure[]>(StringComparer.Ordinal)
     {
         ["1a"] = [new("framework-map", "Decision-Intelligence-Framework---Optimize-the-Quality-of-Important-Decisions", false)],
+        ["1b"] = [new("six-thinking-hats", null, true)],
         ["1c"] = [new("evidence-cost", "Introducing-Gathering-Intelligence", true)],
         ["1d"] = [new("execution-methods", "Three-Forms-of-Decision-Execution-Compared", false)],
         ["1e"] = [new("intuition-storyboard", "Intuition---Scenario:-A-Firefighter's-Split-Second-Decision-Making", true)],
         ["1f"] = [new("oner-returns", "Using-the-One-Rule-(OneR)-Algorithm-to-Create-the-simplest-Decision-Rule", true)],
-        ["1g"] = [new("expected-value", "A-Probabilistic-Sports-Betting-Example", true)],
+        ["1g"] =
+        [
+            new("perceptions-of-probability", "Quantifying-Uncertainty-(Working-with-Probabilities)", true),
+            new("expected-value", "A-Probabilistic-Sports-Betting-Example", true)
+        ],
         ["1h"] = [new("stakeholder-messages", "Audience-and-Stakeholder-Adaptation", true)],
         ["1i"] =
         [
@@ -33,7 +38,7 @@ public sealed class PublishedSiteTests
         ]
     };
 
-    private sealed record ChapterFigure(string Id, string SectionId, bool Interactive);
+    private sealed record ChapterFigure(string Id, string? SectionId, bool Interactive);
 
     [Fact]
     public void EveryBaselinePageAndAnchorIsPreservedWithItsMetadata()
@@ -134,21 +139,41 @@ public sealed class PublishedSiteTests
                 Assert.Equal("figure", figure.LocalName);
                 Assert.True(figure.ClassList.Contains("book-figure"));
                 Assert.False(figure.HasAttribute("hidden"));
-                var section = figure.Closest(".notebook-section");
-                Assert.Equal(spec.SectionId, section?.QuerySelector("h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]")?.Id);
+                if (spec.SectionId is not null)
+                {
+                    var section = figure.Closest(".notebook-section");
+                    Assert.Equal(spec.SectionId, section?.QuerySelector("h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]")?.Id);
+                }
                 var caption = Assert.Single(figure.QuerySelectorAll("figcaption"));
                 Assert.False(string.IsNullOrWhiteSpace(caption.TextContent));
                 Assert.Null(caption.Closest("[data-pagefind-ignore]"));
 
                 var fallback = Assert.Single(figure.QuerySelectorAll(".book-figure-fallback"));
                 Assert.False(fallback.HasAttribute("hidden"));
-                var image = Assert.Single(fallback.QuerySelectorAll("img"));
-                var asset = $"Images/BookFigures/{spec.Id}.svg";
-                Assert.Equal("/" + asset, image.GetAttribute("src"));
-                Assert.False(string.IsNullOrWhiteSpace(image.GetAttribute("alt")));
-                var svg = XDocument.Load(Path.Combine(Dist, asset));
-                Assert.Equal(XName.Get("svg", "http://www.w3.org/2000/svg"), svg.Root?.Name);
-                Assert.NotNull(svg.Root?.Attribute("viewBox"));
+                string? asset = null;
+                if (spec.Id == "six-thinking-hats")
+                {
+                    var frames = fallback.QuerySelectorAll("dl > div[data-hat]");
+                    Assert.Equal(new[] { "white", "red", "black", "yellow", "green", "blue" },
+                        frames.Select(frame => frame.GetAttribute("data-hat")));
+                    Assert.Equal(new[] { "White Hat", "Red Hat", "Black Hat", "Yellow Hat", "Green Hat", "Blue Hat" },
+                        frames.Select(frame => frame.QuerySelector("dt")?.TextContent));
+                    Assert.All(frames, frame =>
+                    {
+                        Assert.False(string.IsNullOrWhiteSpace(frame.QuerySelector("dd > strong")?.TextContent));
+                        Assert.False(string.IsNullOrWhiteSpace(frame.QuerySelector("dd > p")?.TextContent));
+                    });
+                }
+                else
+                {
+                    asset = $"Images/BookFigures/{spec.Id}.svg";
+                    var image = Assert.Single(fallback.QuerySelectorAll("img"));
+                    Assert.Equal("/" + asset, image.GetAttribute("src"));
+                    Assert.False(string.IsNullOrWhiteSpace(image.GetAttribute("alt")));
+                    var svg = XDocument.Load(Path.Combine(Dist, asset));
+                    Assert.Equal(XName.Get("svg", "http://www.w3.org/2000/svg"), svg.Root?.Name);
+                    Assert.NotNull(svg.Root?.Attribute("viewBox"));
+                }
 
                 var container = figure.QuerySelector(".book-figure-interactive");
                 if (spec.Interactive)
@@ -161,6 +186,16 @@ public sealed class PublishedSiteTests
 
                 var (node, payloadFigure) = payloadFigures[index];
                 Assert.Equal(figure.OuterHtml, payloadFigure.OuterHtml);
+                if (spec.Id == "perceptions-of-probability")
+                {
+                    foreach (var representation in new[] { figure, payloadFigure })
+                    {
+                        Assert.Equal("p", representation.PreviousElementSibling?.LocalName);
+                        Assert.StartsWith("Sherman Kent encountered this problem", representation.PreviousElementSibling?.TextContent);
+                        Assert.Equal("p", representation.NextElementSibling?.LocalName);
+                        Assert.StartsWith("For quantitative decision-making", representation.NextElementSibling?.TextContent);
+                    }
+                }
                 Assert.Equal(node.SourceCell.ToString(), figure.Closest("[data-source-cell]")?.GetAttribute("data-source-cell"));
                 var cell = cells[node.SourceCell];
                 Assert.Equal("markdown", cell.GetProperty("cell_type").GetString());
@@ -169,7 +204,12 @@ public sealed class PublishedSiteTests
                     ? string.Concat(source.EnumerateArray().Select(line => line.GetString()))
                     : source.GetString();
                 Assert.Contains($"data-book-figure=\"{spec.Id}\"", markdown);
-                Assert.Contains("../" + asset, markdown);
+                if (asset is not null) Assert.Contains("../" + asset, markdown);
+                if (spec.Id == "six-thinking-hats")
+                {
+                    Assert.StartsWith("<figure ", markdown?.Trim());
+                    Assert.EndsWith("</figure>", markdown?.Trim());
+                }
             }
         }
     }

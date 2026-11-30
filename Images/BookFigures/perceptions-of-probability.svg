@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="188" viewBox="0 0 400 188" role="img" aria-labelledby="title desc">
+  <title id="title">Probable · estimated 95% range 36%–76%</title>
+  <desc id="desc">The shaded middle of the curve for Probable runs from about 36 percent to 76 percent perceived probability.</desc>
+  <style>
+    svg {
+      color-scheme: light dark;
+      --panel: #fbfaf6; --ink: #36342f; --muted: #6b685e;
+      --accent: #3d6252; --figure-series-a-soft: #e1e9df; --tail: #f2efe8;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #35342f; --ink: #e4e0d6; --muted: #bab5a9;
+        --accent: #a8c5b0; --figure-series-a-soft: #3e4c43; --tail: #403f39;
+      }
+    }
+    @media print {
+      svg {
+        color-scheme: light;
+        --panel: #fff; --ink: #222; --muted: #555;
+        --accent: #3d6252; --figure-series-a-soft: #e1e9df; --tail: #f2efe8;
+      }
+    }
+    text { fill: var(--ink); font-family: var(--sans, system-ui, sans-serif); }
+  </style>
+  <defs>
+    <polygon id="area" points="32,142 116,142 124.4,139.78 132.8,138.67 141.2,136.44 149.6,129.78 158,122 166.4,116.44 174.8,116.44 183.2,116.44 191.6,113.11 200,102 208.4,83.11 216.8,63.11 225.2,48.67 233.6,42 242,42 250.4,49.78 258.8,65.33 267.2,89.78 275.6,109.78 284,124.22 292.4,132 300.8,136.44 309.2,138.67 317.6,139.78 326,142 368,142 368,142 32,142"/>
+    <clipPath id="range"><rect x="152.99" y="42" width="134.77" height="100"/></clipPath>
+  </defs>
+  <rect width="400" height="188" fill="var(--panel)"/>
+  <text x="200" y="24" text-anchor="middle" font-size="16" font-weight="600">Probable · estimated 95% range 36%–76%</text>
+  <use href="#area" fill="var(--tail)"/>
+  <use href="#area" fill="var(--figure-series-a-soft)" clip-path="url(#range)"/>
+  <path d="M152.99,42V142 M287.76,42V142" fill="none" stroke="var(--accent)" stroke-dasharray="3 3"/>
+  <polyline points="32,142 116,142 124.4,139.78 132.8,138.67 141.2,136.44 149.6,129.78 158,122 166.4,116.44 174.8,116.44 183.2,116.44 191.6,113.11 200,102 208.4,83.11 216.8,63.11 225.2,48.67 233.6,42 242,42 250.4,49.78 258.8,65.33 267.2,89.78 275.6,109.78 284,124.22 292.4,132 300.8,136.44 309.2,138.67 317.6,139.78 326,142 368,142" fill="none" stroke="var(--accent)" stroke-width="2"/>
+  <path d="M32,142H368 M32,142v6 M116,142v6 M200,142v6 M284,142v6 M368,142v6" fill="none" stroke="var(--muted)"/>
+  <g text-anchor="middle" font-size="16">
+    <text x="32" y="164">0%</text>
+    <text x="116" y="164">25%</text>
+    <text x="200" y="164">50%</text>
+    <text x="284" y="164">75%</text>
+    <text x="368" y="164">100%</text>
+  </g>
+  <text x="200" y="184" text-anchor="middle" font-size="16" font-weight="600">Perceived probability</text>
+</svg>

@@ -585,6 +585,16 @@ body[data-page="10c-glossary.html"] .chapter-toc a:hover { border-color: var(--a
   white-space: nowrap;
 }
 .figure-controls .figure-range input { min-width: 0; }
+.probability-phrase-controls > label {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  min-width: 0;
+  max-width: 100%;
+}
+.probability-phrase-controls :is(select, input) { min-width: 0; }
+.probability-phrase-controls input { width: 12rem; margin: 0; }
 .book-figure button, .book-figure select {
   min-height: 44px;
   max-width: 100%;
@@ -637,6 +647,49 @@ body[data-page="10c-glossary.html"] .chapter-toc a:hover { border-color: var(--a
 .figure-chart .unit-profit { fill: var(--accent); }
 .figure-chart .unit-loss { fill: var(--figure-series-b-soft); stroke: var(--figure-series-b); }
 .figure-chart .unit-loss-dot { fill: var(--figure-series-b); }
+
+.six-thinking-hats [data-hat="white"] { --hat-color: #fff; }
+.six-thinking-hats [data-hat="red"] { --hat-color: #c84e52; }
+.six-thinking-hats [data-hat="black"] { --hat-color: #232323; }
+.six-thinking-hats [data-hat="yellow"] { --hat-color: #e4b63e; }
+.six-thinking-hats [data-hat="green"] { --hat-color: #57a36c; }
+.six-thinking-hats [data-hat="blue"] { --hat-color: #4b8bc5; }
+.six-thinking-hats button, .six-thinking-hats-frames dt {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+}
+.six-thinking-hats button::before, .six-thinking-hats-frames dt::before {
+  content: "";
+  flex: none;
+  width: 0.78em;
+  height: 0.78em;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: var(--hat-color);
+}
+.six-thinking-hats .figure-readout {
+  padding: 8px 16px;
+  border-inline-start: 3px solid var(--accent);
+  background: var(--panel-subtle);
+}
+.six-thinking-hats-frames {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 12px 20px;
+  margin: 0;
+}
+.six-thinking-hats-frames > div {
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  break-inside: avoid;
+}
+.six-thinking-hats-frames dt {
+  margin-bottom: 4px;
+  font: 650 0.875rem/1.4 var(--sans);
+}
+.six-thinking-hats-frames dd { margin: 0; }
+.six-thinking-hats-frames dd p { margin: 4px 0 0; }
 
 .notebook-content code,
 .notebook-content pre { font-family: var(--mono); }
